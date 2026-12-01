@@ -1,0 +1,15 @@
+{
+  "assessed_at": "2026-12-01T13:29:27.568564+00:00",
+  "chapter": 1,
+  "decision": "revise",
+  "hashes": {
+    "review": "0156ffab7f22b0ba1bb8de9efdd16f20a168a5d538854d88fd5dae8096e2caad",
+    "text": "68735dec7f395e01b017c5e4efe618f9cf6b2f8625f676aedbc33166929290f4"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "returned_drafts": [
+    "68735dec7f395e01b017c5e4efe618f9cf6b2f8625f676aedbc33166929290f4"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
