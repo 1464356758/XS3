@@ -12,15 +12,23 @@
       "sha256": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd",
       "text_path": "book/chapters/CH001_c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd.txt",
       "title": "我输给谁了"
+    },
+    {
+      "han_count": 9763,
+      "number": 2,
+      "publication_status": "unconfirmed",
+      "sha256": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce",
+      "text_path": "book/chapters/CH002_04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce.txt",
+      "title": "蒲姨，你坐着"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-01T13:32:57.006030+00:00",
+  "generated_at": "2026-12-01T14:08:59.910102+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 9774,
-    "adopted_chapters": 1,
+    "actual_han": 19537,
+    "adopted_chapters": 2,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -28,12 +36,12 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "b3a3f711e34bf8e3e46767cf712ab15ebf8e9dd68c84bf8841ae05cd51849fbe"
+    "state_sha256": "d40fb952b9648c07313c79599fe91793acf45398f1d30146c181038672c07c47"
   },
   "task": {
-    "label": "接续草稿",
+    "label": "等待作者指令",
     "next_action": "读取WORKFLOW.md并按当前作品继续",
-    "phase": "WRITING"
+    "phase": "WAITING_NEXT"
   },
   "version": "7.0.1"
 }

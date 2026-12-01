@@ -17,6 +17,17 @@
       "text_path": "chapters/CH001_c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd.txt",
       "text_sha256": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd",
       "title": "我输给谁了"
+    },
+    "2": {
+      "frozen_at": "2026-12-01T14:08:59.910102+00:00",
+      "han_count": 9763,
+      "number": 2,
+      "record_path": "objects/d25359f7b611d1ccaad8a7acb45a1b12ec954af88351f28aa3b289c077258f7d.json",
+      "record_sha256": "d25359f7b611d1ccaad8a7acb45a1b12ec954af88351f28aa3b289c077258f7d",
+      "request_id": "XS3-long-CH002-20261201",
+      "text_path": "chapters/CH002_04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce.txt",
+      "text_sha256": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce",
+      "title": "蒲姨，你坐着"
     }
   },
   "edition": "novel-a7",
@@ -24,10 +35,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 1,
+  "revision": 2,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-01T13:32:57.006030+00:00",
+  "updated_at": "2026-12-01T14:08:59.910102+00:00",
   "version": "7.0.1"
 }

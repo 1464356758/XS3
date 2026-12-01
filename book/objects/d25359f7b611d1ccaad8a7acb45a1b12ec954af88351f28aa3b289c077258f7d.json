@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/cc84d655213b74412a6dd277dbc8507c3aa176e2145a736039cb83a6b7e419e4.json",
+  "assessment_sha256": "cc84d655213b74412a6dd277dbc8507c3aa176e2145a736039cb83a6b7e419e4",
+  "attachments": {
+    "memory": "book/objects/028f094853de2a46e06f8059126ab9dee61dbb26f0fa443dde887ec26f4130a3.md",
+    "plan": "book/objects/d46907e24b9e0ab9d80466d11685f0e650bff6c581f4d22e77290873e77f49d0.md",
+    "review": "book/objects/6eaa5f4a112cba57f536ed88ddf37deb6397d78489bc7326e6e8afbb15d3a00c.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-01T14:08:59.910102+00:00",
+  "han_count": 9763,
+  "hashes": {
+    "memory": "028f094853de2a46e06f8059126ab9dee61dbb26f0fa443dde887ec26f4130a3",
+    "plan": "d46907e24b9e0ab9d80466d11685f0e650bff6c581f4d22e77290873e77f49d0",
+    "review": "6eaa5f4a112cba57f536ed88ddf37deb6397d78489bc7326e6e8afbb15d3a00c",
+    "text": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce"
+  },
+  "number": 2,
+  "previous_record_sha256": "e763a09c73fcbfea03a91cfe7500d1508bf96714716f49f7611479fdf175c644",
+  "request_id": "XS3-long-CH002-20261201",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH002_04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce.txt",
+  "text_sha256": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce",
+  "title": "蒲姨，你坐着"
+}

@@ -1,0 +1,48 @@
+{
+  "assessed_at": "2026-12-01T14:08:59.725943+00:00",
+  "chapter": 2,
+  "decision": "ready",
+  "hashes": {
+    "memory": "028f094853de2a46e06f8059126ab9dee61dbb26f0fa443dde887ec26f4130a3",
+    "plan": "d46907e24b9e0ab9d80466d11685f0e650bff6c581f4d22e77290873e77f49d0",
+    "review": "6eaa5f4a112cba57f536ed88ddf37deb6397d78489bc7326e6e8afbb15d3a00c",
+    "text": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "整张拉直不是得把那两根柱子都立河沿上？",
+      "why": "弯网、柱子和席棚挤在一处，方位最容易失去耐心。保留九号不肯换裤子、曲苗伸手一推还能看见人，用两个人的实际需要决定网往哪儿挂。"
+    },
+    "next": "梁月教了白荻叫她的名字，却挑明连一球也没合过。明天两人遇到同时能够到的球，白荻开得了口吗？",
+    "payoff": {
+      "quote": "曲苗！这球你都能踢偏！",
+      "why": "同一个往渠口去的球，早晨蒲姨为捞它丢了一只鞋，后来只欠了欠身便坐回去，她总算能看清是谁踢歪，也来得及张嘴骂。"
+    },
+    "previous": {
+      "quote": "见了我姐别说我赢了才有衣裳穿。",
+      "why": "白荻在饭桌上亲口说小芹输了，又差点替对方解释得太多。到赛前换班，终于咽下了替妈妈开口的请求。"
+    },
+    "verdict": "ready",
+    "window": {
+      "delivery": {
+        "chapter": 2,
+        "quote": "追上了。她穿蓝的，我穿黄的。",
+        "why": "东西归还给借车的女人；白荻把擅自替妈妈定球队的后果，答成了两个人身上的不同颜色。"
+      },
+      "effect": "白荻一条腿还架在横梁上：“追上了。她穿蓝的，我穿黄的。”",
+      "order": "setup_first",
+      "promise": {
+        "chapter": 1,
+        "quote": "她要在东棉守门。你们不用等了。",
+        "why": "白荻擅自把妈妈留给东棉，过后还得把自己赶走的西机队追回来。"
+      }
+    }
+  },
+  "returned_drafts": [
+    "239eb568b5001ddbb9e581d48333a00e1eb6ad2caca6b4a221b013d98484f23a"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
