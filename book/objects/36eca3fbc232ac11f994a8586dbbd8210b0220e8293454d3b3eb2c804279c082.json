@@ -1,0 +1,48 @@
+{
+  "assessed_at": "2026-12-01T13:32:56.892135+00:00",
+  "chapter": 1,
+  "decision": "ready",
+  "hashes": {
+    "memory": "8b5bcb8cf25b62bf58510ff58872b87704ba6141321c28af70abc4e257c64f6d",
+    "plan": "9542411381e769b50937834e31ffe660cd52d317a4cd9e6a5baf32c9c4d05014",
+    "review": "87a69ef0b410eb5c2a4c478524bc1ea9bad7c5a410bebfc25e3722a7b848f524",
+    "text": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "那不行，你脑袋过得去，我妈的屁股过不去",
+      "why": "读者正等着追西机，此处钥匙的笑话会叫人着急。留下小满替母亲维护面子的半句，其后立刻让小芹自己开口。"
+    },
+    "front": {
+      "quote": "白荻坐了两个月替补。",
+      "why": "久坐板凳的二十岁女儿忽然被十八岁的妈妈招手喊进场。一个首发给自己或给妈妈，眼前只能选一次。"
+    },
+    "next": "小芹有了回西机的车，白荻还得把借来的车送还。那截花袖口到底是谁？没人安排这个赢家今晚住在哪儿。",
+    "payoff": {
+      "quote": "我想让她上东棉。我还想让她以为是自己挑的。",
+      "why": "白荻向曲苗说清假答复是谁的主意，随即被留在门外。她已拿到东棉首发，却要承受妈妈走另一条路。"
+    },
+    "verdict": "ready",
+    "window": {
+      "delivery": {
+        "chapter": 1,
+        "quote": "另外一个白色的一在蓝布上晃动。",
+        "why": "黄衣白荻拿下东棉，穿蓝的小芹已从西机领到另一个一号。她们对着玻璃看见了彼此的选择。"
+      },
+      "effect": "看见倒影里十八岁的小芹也转过了身，另外一个白色的一在蓝布上晃动。",
+      "order": "setup_first",
+      "promise": {
+        "chapter": 1,
+        "quote": "她要在东棉守门。你们不用等了。",
+        "why": "选拔都没踢，白荻就替妈妈推掉另一队的出场机会。"
+      }
+    }
+  },
+  "returned_drafts": [
+    "68735dec7f395e01b017c5e4efe618f9cf6b2f8625f676aedbc33166929290f4"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

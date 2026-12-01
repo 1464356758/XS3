@@ -4,14 +4,23 @@
     "platform": "七猫中文网",
     "title": "我妈十八岁，非要跟我争首发"
   },
-  "chapters": [],
+  "chapters": [
+    {
+      "han_count": 9774,
+      "number": 1,
+      "publication_status": "unconfirmed",
+      "sha256": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd",
+      "text_path": "book/chapters/CH001_c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd.txt",
+      "title": "我输给谁了"
+    }
+  ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-01T13:16:13.151031+00:00",
+  "generated_at": "2026-12-01T13:32:57.006030+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 0,
-    "adopted_chapters": 0,
+    "actual_han": 9774,
+    "adopted_chapters": 1,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -19,12 +28,12 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "8fc5349bf131f4c67dca4013a21ba64306c3b6905bb0027b4947096d94525515"
+    "state_sha256": "b3a3f711e34bf8e3e46767cf712ab15ebf8e9dd68c84bf8841ae05cd51849fbe"
   },
   "task": {
-    "label": "接续草稿",
+    "label": "等待作者指令",
     "next_action": "读取WORKFLOW.md并按当前作品继续",
-    "phase": "WRITING"
+    "phase": "WAITING_NEXT"
   },
   "version": "7.0.1"
 }

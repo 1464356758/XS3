@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/36eca3fbc232ac11f994a8586dbbd8210b0220e8293454d3b3eb2c804279c082.json",
+  "assessment_sha256": "36eca3fbc232ac11f994a8586dbbd8210b0220e8293454d3b3eb2c804279c082",
+  "attachments": {
+    "memory": "book/objects/8b5bcb8cf25b62bf58510ff58872b87704ba6141321c28af70abc4e257c64f6d.md",
+    "plan": "book/objects/9542411381e769b50937834e31ffe660cd52d317a4cd9e6a5baf32c9c4d05014.md",
+    "review": "book/objects/87a69ef0b410eb5c2a4c478524bc1ea9bad7c5a410bebfc25e3722a7b848f524.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-01T13:32:57.006030+00:00",
+  "han_count": 9774,
+  "hashes": {
+    "memory": "8b5bcb8cf25b62bf58510ff58872b87704ba6141321c28af70abc4e257c64f6d",
+    "plan": "9542411381e769b50937834e31ffe660cd52d317a4cd9e6a5baf32c9c4d05014",
+    "review": "87a69ef0b410eb5c2a4c478524bc1ea9bad7c5a410bebfc25e3722a7b848f524",
+    "text": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd"
+  },
+  "number": 1,
+  "previous_record_sha256": null,
+  "request_id": "XS3-long-20261201-CH001",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH001_c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd.txt",
+  "text_sha256": "c6295cf36998783a8409bca9ed3f16d0df193ab19fcaf7061dc5abe6307879dd",
+  "title": "我输给谁了"
+}
