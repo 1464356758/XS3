@@ -70,7 +70,7 @@ def branch_name(value):
     return value
 
 
-def validate_materials(files):
+def validate_materials(files, chapter_han):
     try:
         texts = {key: data.decode("utf-8") for key, data in files.items()}
     except UnicodeDecodeError as e:
@@ -78,7 +78,8 @@ def validate_materials(files):
     require(all(text.replace("\ufeff", "").strip() for text in texts.values()), "正文、编辑意见、章后记忆和计划都应有真实内容")
     require(len(texts["review"]) <= 3000, "编辑意见过长：只保留具体问题、修改和遗留风险")
     n = han(texts["text"])
-    require(5500 <= n <= 6500, f"正文{n}汉字，目标5500—6500")
+    low, high = chapter_han
+    require(low <= n <= high, f"正文{n}汉字，目标{low}—{high}")
     opening.check_repeated_text(texts["text"])
     return n
 
@@ -150,7 +151,7 @@ class Book:
         require(type(s.get("revision")) is int and 0 <= s["revision"] <= 2000 and isinstance(s.get("chapters"), dict)
                 and set(s["chapters"]) == {str(n) for n in range(1, s["revision"] + 1)}, "状态版本与章序不符")
         require(type(s.get("target_chapters")) is int and 1 <= s["target_chapters"] <= 2000
-                and s["revision"] <= s["target_chapters"] and s.get("chapter_han") == [5500, 6500], "目标配置无效")
+                and s["revision"] <= s["target_chapters"] and s.get("chapter_han") in ([5500, 6500], [8000, 10000]), "目标配置无效")
         require(isinstance(s.get("book_id"), str) and bool(re.fullmatch(r"[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}", s["book_id"])), "作品身份无效")
         require(isinstance(s.get("title"), str) and len(s["title"]) <= 300
                 and isinstance(s.get("platform"), str) and len(s["platform"]) <= 80, "书名或平台配置无效")
@@ -198,6 +199,8 @@ class Book:
             return s
 
     def work_path(self, number):
+        if self.state().get("manuscript") == "long-20261201":
+            return f"book/work-long/CH{number:03}"
         return f"book/work/CH{number:03}"
 
     def pending(self, s):
@@ -279,7 +282,7 @@ class Book:
         files = {key: self.read(name) for key, name in {
             "text": work + "/draft.txt", "review": work + "/editorial.md",
             "memory": work + "/memory.md", "plan": "book/plan.md"}.items()}
-        validate_materials(files)
+        validate_materials(files, self.state()["chapter_han"])
         return files
 
     def object(self, data, suffix):
@@ -382,7 +385,7 @@ class Book:
                 data = self.read(name)
                 require(name == f"book/objects/{r['hashes'][key]}.md" and digest(data) == r["hashes"][key], "章后记忆或计划快照被改动")
                 files[key] = data
-            require(validate_materials(files) == c["han_count"], "冻结字数与实际正文不符")
+            require(validate_materials(files, s["chapter_han"]) == c["han_count"], "冻结字数与实际正文不符")
             previous = c["record_sha256"]
         return {"status": "integrity_ok", "chapters": s["revision"], "book_id": s["book_id"],
                 "scope": "文件完整性；文学质量由editorial.md说明"}
@@ -409,7 +412,7 @@ class Book:
         result = {"schema_version": 1, "engine": SCHEMA, "edition": EDITION, "version": VERSION, "initialized": True,
                   "book": {"id": s["book_id"], "title": s["title"] or "待选题新书", "platform": s["platform"]},
                   "progress": {"adopted_chapters": s["revision"], "actual_han": sum(c["han_count"] for c in chapters),
-                               "target_chapters": s["target_chapters"], "target_han": 6000 * s["target_chapters"]},
+                               "target_chapters": s["target_chapters"], "target_han": (sum(s["chapter_han"]) // 2) * s["target_chapters"]},
                   "task": {"phase": phase, "label": "接续草稿" if pending else "等待作者指令", "next_action": "读取WORKFLOW.md并按当前作品继续"},
                   "source": {"repository_url": s["repository_url"], "branch": s["branch"], "state_sha256": baseline},
                   "chapters": chapters, "generated_at": s["updated_at"]}

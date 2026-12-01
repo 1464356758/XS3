@@ -1,3 +1,5 @@
+本书当前连载为 2026-12-01 长章重写版，沿用原 book_id。每章 8000—10000 汉字，150 章。使用 book/work-long/CHxxx，下一章从当前 state 与 index 接续。原四章可在 archive/2026-11-four-chapters 分支连同原引擎回读。以下通用示例中的原版章长、原工作目录对本稿以此条为准。
+
 # A7 从开书到远端回读
 
 命令由 GPT 在解包后的目录执行。可使用 python3 novel.py --root 小说目录 子命令。示例中的值须从实际任务取得。恢复先读目标仓库的默认分支、book/state.json、最新冻结记录、online/index.json 和在途目录，核对书名、book_id、edition、版本和仓库链接。
