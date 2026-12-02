@@ -44,15 +44,23 @@
       "sha256": "357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311",
       "text_path": "book/chapters/CH005_357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311.txt",
       "title": "五点一刻"
+    },
+    {
+      "han_count": 8748,
+      "number": 6,
+      "publication_status": "unconfirmed",
+      "sha256": "ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5",
+      "text_path": "book/chapters/CH006_ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5.txt",
+      "title": "你自己的半场呢"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-02T13:36:51.129610+00:00",
+  "generated_at": "2026-12-02T23:23:57.106354+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 48677,
-    "adopted_chapters": 5,
+    "actual_han": 57425,
+    "adopted_chapters": 6,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -60,7 +68,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "65bc1b5af007534d062bd6af2ebff6ddb545fe5f2b35c6f735689ac526067e8d"
+    "state_sha256": "dc55a625ecb638dbf1eea293794685ccae126446b469e7ad592dde08c84700a8"
   },
   "task": {
     "label": "等待作者指令",

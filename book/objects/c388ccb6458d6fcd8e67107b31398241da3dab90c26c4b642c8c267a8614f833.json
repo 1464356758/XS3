@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/e56d5e5bfc030ea99abba72a383c137d08bdf88aad8732636fc056e86fd7e295.json",
+  "assessment_sha256": "e56d5e5bfc030ea99abba72a383c137d08bdf88aad8732636fc056e86fd7e295",
+  "attachments": {
+    "memory": "book/objects/d1e267a8053e45ec81611d135eab0a8a1c32d56384e04d90a9d5633cf3d72fd4.md",
+    "plan": "book/objects/09a4af9bccf1ec7adc03ee19b149f567cfd8e7fa9d921226cd20218892a48522.md",
+    "review": "book/objects/2f55cb6b297c7e8158e0a58755b55e79388324ce69650f15d90cff113a4bb139.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-02T23:23:57.106354+00:00",
+  "han_count": 8748,
+  "hashes": {
+    "memory": "d1e267a8053e45ec81611d135eab0a8a1c32d56384e04d90a9d5633cf3d72fd4",
+    "plan": "09a4af9bccf1ec7adc03ee19b149f567cfd8e7fa9d921226cd20218892a48522",
+    "review": "2f55cb6b297c7e8158e0a58755b55e79388324ce69650f15d90cff113a4bb139",
+    "text": "ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5"
+  },
+  "number": 6,
+  "previous_record_sha256": "1659d258cb3fbaafbec3fe0358193e2ef6ef396f39a8ca8e8cba113d862108e1",
+  "request_id": "XS3-long-CH006-20261203",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH006_ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5.txt",
+  "text_sha256": "ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5",
+  "title": "你自己的半场呢"
+}
