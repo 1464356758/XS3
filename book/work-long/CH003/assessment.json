@@ -1,12 +1,31 @@
 {
-  "assessed_at": "2026-12-02T05:49:38.973013+00:00",
+  "assessed_at": "2026-12-02T05:52:19.674043+00:00",
   "chapter": 3,
-  "decision": "revise",
+  "decision": "ready",
   "hashes": {
-    "review": "d3c9e70a0d395f9d18e0514a4014223b9189b1feaedbab6586c2d74b5daefb6e",
-    "text": "606081eaed88231b209db2ab91979a90c2d6740e82337472c0edec4ee5f9c1fd"
+    "memory": "7db994049f830c2beafd3ac539088403a7d166672b01dcfd1f1f9c81cf1e9cab",
+    "plan": "72e1ea167f2c3a980345ddd39443ea5e6400377320f22cd84e73c7854468d254",
+    "review": "4bfb8dafa44ea0cb56ee6916307680d3578317e12e7cb248bad8f5473dc1047a",
+    "text": "e20e40670cac8e97309ba76eb5cfeb4f3c8c129bd2c10b44d99be6237f114fab"
   },
   "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "谁往里头放盐了？",
+      "why": "换边时的水桶把比赛按了暂停。留下两人喝错同一只杯子和小芹吐出番茄皮，保住白荻第一次敢贴近对手问她是否害怕的机会。"
+    },
+    "next": "胶卷里到底有梁月挡到的第一脚，还是两个东棉人都跑向近柱的第二步？孩子要到子校亲自找。",
+    "payoff": {
+      "quote": "今天不想给你看。",
+      "why": "母亲来请教自己最后一脚，白荻既想得到她称赞，又刚刚输给她，容许自己今天不当一个懂事的人。于是一方可以懊恼，另一方也可以高兴。"
+    },
+    "previous": {
+      "quote": "我这手里一脚没开，你也别指望明天我听见就真能给你让出来。",
+      "why": "赛前只试过口令，喊了并不等于防守队员听到了。角球上的假默契到曲苗横传时没能救她们。"
+    },
+    "verdict": "ready"
+  },
   "returned_drafts": [
     "606081eaed88231b209db2ab91979a90c2d6740e82337472c0edec4ee5f9c1fd"
   ],

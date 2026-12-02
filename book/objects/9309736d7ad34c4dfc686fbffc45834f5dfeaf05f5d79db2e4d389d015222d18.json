@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/28b25745fdeeaf6672ba12144e2a6264f63985cbf1393da3e1b08af3ff68b403.json",
+  "assessment_sha256": "28b25745fdeeaf6672ba12144e2a6264f63985cbf1393da3e1b08af3ff68b403",
+  "attachments": {
+    "memory": "book/objects/7db994049f830c2beafd3ac539088403a7d166672b01dcfd1f1f9c81cf1e9cab.md",
+    "plan": "book/objects/72e1ea167f2c3a980345ddd39443ea5e6400377320f22cd84e73c7854468d254.md",
+    "review": "book/objects/4bfb8dafa44ea0cb56ee6916307680d3578317e12e7cb248bad8f5473dc1047a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-02T05:52:19.784004+00:00",
+  "han_count": 9948,
+  "hashes": {
+    "memory": "7db994049f830c2beafd3ac539088403a7d166672b01dcfd1f1f9c81cf1e9cab",
+    "plan": "72e1ea167f2c3a980345ddd39443ea5e6400377320f22cd84e73c7854468d254",
+    "review": "4bfb8dafa44ea0cb56ee6916307680d3578317e12e7cb248bad8f5473dc1047a",
+    "text": "e20e40670cac8e97309ba76eb5cfeb4f3c8c129bd2c10b44d99be6237f114fab"
+  },
+  "number": 3,
+  "previous_record_sha256": "d25359f7b611d1ccaad8a7acb45a1b12ec954af88351f28aa3b289c077258f7d",
+  "request_id": "XS3-long-CH003-20261202",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH003_e20e40670cac8e97309ba76eb5cfeb4f3c8c129bd2c10b44d99be6237f114fab.txt",
+  "text_sha256": "e20e40670cac8e97309ba76eb5cfeb4f3c8c129bd2c10b44d99be6237f114fab",
+  "title": "先让我高兴会儿"
+}
