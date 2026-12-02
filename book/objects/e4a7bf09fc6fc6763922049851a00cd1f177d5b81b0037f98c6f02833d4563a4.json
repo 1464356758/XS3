@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/43c16b449e7b33a8b8865e5b676858367b606a52052ab17db24ba1192235be88.json",
+  "assessment_sha256": "43c16b449e7b33a8b8865e5b676858367b606a52052ab17db24ba1192235be88",
+  "attachments": {
+    "memory": "book/objects/f21526074e034a7188097c80ba697916407f635f97dca610e4a581cb02411e54.md",
+    "plan": "book/objects/e92b84dceeb3b72e9b22d54600374905b7f3b67fc5ef6400d6a142216dec99c5.md",
+    "review": "book/objects/6c073e702d23e8bcd0010788a0703b4cd0b4742ba44aa8f74d044907db50ef90.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-02T07:14:24.242054+00:00",
+  "han_count": 9750,
+  "hashes": {
+    "memory": "f21526074e034a7188097c80ba697916407f635f97dca610e4a581cb02411e54",
+    "plan": "e92b84dceeb3b72e9b22d54600374905b7f3b67fc5ef6400d6a142216dec99c5",
+    "review": "6c073e702d23e8bcd0010788a0703b4cd0b4742ba44aa8f74d044907db50ef90",
+    "text": "f240517abebf385776a94ee96b153e326544aa6cbdb44c15049ebf9f7e28e961"
+  },
+  "number": 4,
+  "previous_record_sha256": "9309736d7ad34c4dfc686fbffc45834f5dfeaf05f5d79db2e4d389d015222d18",
+  "request_id": "XS3-long-CH004-20261202",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH004_f240517abebf385776a94ee96b153e326544aa6cbdb44c15049ebf9f7e28e961.txt",
+  "text_sha256": "f240517abebf385776a94ee96b153e326544aa6cbdb44c15049ebf9f7e28e961",
+  "title": "我妈的脚呢"
+}
