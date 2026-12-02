@@ -1,12 +1,31 @@
 {
-  "assessed_at": "2026-12-02T07:31:00.391292+00:00",
+  "assessed_at": "2026-12-02T13:36:51.026341+00:00",
   "chapter": 5,
-  "decision": "revise",
+  "decision": "ready",
   "hashes": {
-    "review": "77d36a3883345bf6f9464cf1b5c31253582a11ac532cb1a6d7fe9a8949fe02f6",
-    "text": "c9d188b345fe926a57333eb774a7ac5214d503ceb473cc050d9d98b9b9bde85d"
+    "memory": "9b2aab609f709d79997f29a65dee080f8f3573193bfb14e95eb2e9a1cc5589bf",
+    "plan": "a9b33c6570a91742c4038647d753c43e008c9eb7798c5b309d463af90e94b35d",
+    "review": "ccad5327bf210826303813859dedbfaf524108e960488c1c21c6e9b589308f32",
+    "text": "357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311"
   },
   "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "怎么还不盛酱油去？",
+      "why": "球场和理发店之间已经来回两趟，继续逗趣会耽误小芹与邹老师见面。这里让何棠拎起壶，临走只问下回还可以踢别的位置么。"
+    },
+    "next": "下周三的机会在小芹手里，东棉首发却也很想被邹老师看见。等严桂兰换人，白荻还肯高高兴兴去看别人练吗？",
+    "payoff": {
+      "quote": "我问最后一班，是想知道我最晚能在门上待到什么时候。",
+      "why": "白荻以为妈妈先问车是怕回不了家，想替她找更早的一班。小芹拿了自己的介绍条，揭晓那点惜时惜的是站在门里的工夫。"
+    },
+    "previous": {
+      "quote": "围墙那面轻轻响，隔了半天又响一声",
+      "why": "上一章隔墙听到的回声是来娣踢袜子球。她当面开口，隔天带人跨进门，在纸球场外也有了一次真跑。"
+    },
+    "verdict": "ready"
+  },
   "returned_drafts": [
     "c9d188b345fe926a57333eb774a7ac5214d503ceb473cc050d9d98b9b9bde85d"
   ],

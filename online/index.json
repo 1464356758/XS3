@@ -36,15 +36,23 @@
       "sha256": "f240517abebf385776a94ee96b153e326544aa6cbdb44c15049ebf9f7e28e961",
       "text_path": "book/chapters/CH004_f240517abebf385776a94ee96b153e326544aa6cbdb44c15049ebf9f7e28e961.txt",
       "title": "我妈的脚呢"
+    },
+    {
+      "han_count": 9442,
+      "number": 5,
+      "publication_status": "unconfirmed",
+      "sha256": "357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311",
+      "text_path": "book/chapters/CH005_357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311.txt",
+      "title": "五点一刻"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-02T07:14:24.242054+00:00",
+  "generated_at": "2026-12-02T13:36:51.129610+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 39235,
-    "adopted_chapters": 4,
+    "actual_han": 48677,
+    "adopted_chapters": 5,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -52,7 +60,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "0e2dbe5eb7a79b2aa36400ddb4b4525eea4a1f1162c5bfa9cce4c2d88f0717f9"
+    "state_sha256": "65bc1b5af007534d062bd6af2ebff6ddb545fe5f2b35c6f735689ac526067e8d"
   },
   "task": {
     "label": "等待作者指令",

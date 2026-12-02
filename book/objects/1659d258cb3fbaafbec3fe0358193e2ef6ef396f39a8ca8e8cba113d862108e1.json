@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/342e3a08acf08e2765ccfcd09cb62f0b98ab37eea31e8225e89cd3a77f094249.json",
+  "assessment_sha256": "342e3a08acf08e2765ccfcd09cb62f0b98ab37eea31e8225e89cd3a77f094249",
+  "attachments": {
+    "memory": "book/objects/9b2aab609f709d79997f29a65dee080f8f3573193bfb14e95eb2e9a1cc5589bf.md",
+    "plan": "book/objects/a9b33c6570a91742c4038647d753c43e008c9eb7798c5b309d463af90e94b35d.md",
+    "review": "book/objects/ccad5327bf210826303813859dedbfaf524108e960488c1c21c6e9b589308f32.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-02T13:36:51.129610+00:00",
+  "han_count": 9442,
+  "hashes": {
+    "memory": "9b2aab609f709d79997f29a65dee080f8f3573193bfb14e95eb2e9a1cc5589bf",
+    "plan": "a9b33c6570a91742c4038647d753c43e008c9eb7798c5b309d463af90e94b35d",
+    "review": "ccad5327bf210826303813859dedbfaf524108e960488c1c21c6e9b589308f32",
+    "text": "357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311"
+  },
+  "number": 5,
+  "previous_record_sha256": "e4a7bf09fc6fc6763922049851a00cd1f177d5b81b0037f98c6f02833d4563a4",
+  "request_id": "XS3-long-CH005-20261202",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH005_357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311.txt",
+  "text_sha256": "357b9ccf9226dae5b0cdab52891cafa1f0d9232b1ed7012f95d9570c8b070311",
+  "title": "五点一刻"
+}
