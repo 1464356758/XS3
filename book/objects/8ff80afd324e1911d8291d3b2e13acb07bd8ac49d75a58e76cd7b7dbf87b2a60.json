@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/d3c5ff0faa406b73283e0fbc9563b77776186c66ea3baa6a0bf4351ea8dcd8e8.json",
+  "assessment_sha256": "d3c5ff0faa406b73283e0fbc9563b77776186c66ea3baa6a0bf4351ea8dcd8e8",
+  "attachments": {
+    "memory": "book/objects/c7939a0d91b96b0d6414d3a8ce8b0a107032c1b2e045a2c06f94251d361e8ea5.md",
+    "plan": "book/objects/d75b1056e8f90c0976fc1f6e6568d2f33855875e55264fee1892da9aeb029493.md",
+    "review": "book/objects/c05664b6a16eb340f331e6d64b9736994c8dc6f831f39e0b13196ff413acb101.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-02T23:46:56.360916+00:00",
+  "han_count": 9699,
+  "hashes": {
+    "memory": "c7939a0d91b96b0d6414d3a8ce8b0a107032c1b2e045a2c06f94251d361e8ea5",
+    "plan": "d75b1056e8f90c0976fc1f6e6568d2f33855875e55264fee1892da9aeb029493",
+    "review": "c05664b6a16eb340f331e6d64b9736994c8dc6f831f39e0b13196ff413acb101",
+    "text": "2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04"
+  },
+  "number": 7,
+  "previous_record_sha256": "c388ccb6458d6fcd8e67107b31398241da3dab90c26c4b642c8c267a8614f833",
+  "request_id": "XS3-long-CH007-20261203",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH007_2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04.txt",
+  "text_sha256": "2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04",
+  "title": "你别给我占座了"
+}

@@ -72,6 +72,17 @@
       "text_path": "chapters/CH006_ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5.txt",
       "text_sha256": "ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5",
       "title": "你自己的半场呢"
+    },
+    "7": {
+      "frozen_at": "2026-12-02T23:46:56.360916+00:00",
+      "han_count": 9699,
+      "number": 7,
+      "record_path": "objects/8ff80afd324e1911d8291d3b2e13acb07bd8ac49d75a58e76cd7b7dbf87b2a60.json",
+      "record_sha256": "8ff80afd324e1911d8291d3b2e13acb07bd8ac49d75a58e76cd7b7dbf87b2a60",
+      "request_id": "XS3-long-CH007-20261203",
+      "text_path": "chapters/CH007_2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04.txt",
+      "text_sha256": "2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04",
+      "title": "你别给我占座了"
     }
   },
   "edition": "novel-a7",
@@ -79,10 +90,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 6,
+  "revision": 7,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-02T23:23:57.106354+00:00",
+  "updated_at": "2026-12-02T23:46:56.360916+00:00",
   "version": "7.0.1"
 }

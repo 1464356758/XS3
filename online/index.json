@@ -52,15 +52,23 @@
       "sha256": "ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5",
       "text_path": "book/chapters/CH006_ae9392de34961bf9a8230dc58ec9f660ab99eb1d47913287bb960a1cfa0041a5.txt",
       "title": "你自己的半场呢"
+    },
+    {
+      "han_count": 9699,
+      "number": 7,
+      "publication_status": "unconfirmed",
+      "sha256": "2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04",
+      "text_path": "book/chapters/CH007_2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04.txt",
+      "title": "你别给我占座了"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-02T23:23:57.106354+00:00",
+  "generated_at": "2026-12-02T23:46:56.360916+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 57425,
-    "adopted_chapters": 6,
+    "actual_han": 67124,
+    "adopted_chapters": 7,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -68,7 +76,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "dc55a625ecb638dbf1eea293794685ccae126446b469e7ad592dde08c84700a8"
+    "state_sha256": "4c069021b1aa1c196777e675ebb09658bb003a10d436901d35639ab7baeeea5c"
   },
   "task": {
     "label": "等待作者指令",
