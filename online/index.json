@@ -68,15 +68,23 @@
       "sha256": "fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829",
       "text_path": "book/chapters/CH008_fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829.txt",
       "title": "我就想要个好球"
+    },
+    {
+      "han_count": 8519,
+      "number": 9,
+      "publication_status": "unconfirmed",
+      "sha256": "0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326",
+      "text_path": "book/chapters/CH009_0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326.txt",
+      "title": "妈，手给我"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-03T04:39:23.107140+00:00",
+  "generated_at": "2026-12-03T05:07:32.131979+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 76061,
-    "adopted_chapters": 8,
+    "actual_han": 84580,
+    "adopted_chapters": 9,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -84,7 +92,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "4dea1ff54be70b09e7df038576fc318ed3a1b0ed681e3ccb39704d13eacf30fd"
+    "state_sha256": "b5212e350d3534d21938a703e2a1a8a15de68f0484732b78d17eab3926cd7598"
   },
   "task": {
     "label": "等待作者指令",

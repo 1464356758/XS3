@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5378f182b466019795ff6b81a106e44efa603f959152638b81d066268b179adb.json",
+  "assessment_sha256": "5378f182b466019795ff6b81a106e44efa603f959152638b81d066268b179adb",
+  "attachments": {
+    "memory": "book/objects/7c137d5e5daf0f23dd38d02d6def290e3306b977a599271e2a30d935543038a0.md",
+    "plan": "book/objects/8a645faf447265ccbd9f8824c72e6e9e5cc9f0047005a67e5fa0a90ee37e6bb1.md",
+    "review": "book/objects/b650fd4ed5beff869cd146fbbb1b3758150d17e4bfb3d89b7f67b8e1bf6a3671.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-03T05:07:32.131979+00:00",
+  "han_count": 8519,
+  "hashes": {
+    "memory": "7c137d5e5daf0f23dd38d02d6def290e3306b977a599271e2a30d935543038a0",
+    "plan": "8a645faf447265ccbd9f8824c72e6e9e5cc9f0047005a67e5fa0a90ee37e6bb1",
+    "review": "b650fd4ed5beff869cd146fbbb1b3758150d17e4bfb3d89b7f67b8e1bf6a3671",
+    "text": "0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326"
+  },
+  "number": 9,
+  "previous_record_sha256": "bb2fb134d0ca01413730751a1bff4e0b0e3b7dcbd331fdb184645c0e9c61b4bc",
+  "request_id": "XS3-long-CH009-20261203",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH009_0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326.txt",
+  "text_sha256": "0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326",
+  "title": "妈，手给我"
+}

@@ -94,6 +94,17 @@
       "text_path": "chapters/CH008_fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829.txt",
       "text_sha256": "fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829",
       "title": "我就想要个好球"
+    },
+    "9": {
+      "frozen_at": "2026-12-03T05:07:32.131979+00:00",
+      "han_count": 8519,
+      "number": 9,
+      "record_path": "objects/ef7891e2238af80534100ea9283a22950347d71154ff4c90e2e6663f54a76490.json",
+      "record_sha256": "ef7891e2238af80534100ea9283a22950347d71154ff4c90e2e6663f54a76490",
+      "request_id": "XS3-long-CH009-20261203",
+      "text_path": "chapters/CH009_0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326.txt",
+      "text_sha256": "0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326",
+      "title": "妈，手给我"
     }
   },
   "edition": "novel-a7",
@@ -101,10 +112,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 8,
+  "revision": 9,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-03T04:39:23.107140+00:00",
+  "updated_at": "2026-12-03T05:07:32.131979+00:00",
   "version": "7.0.1"
 }
