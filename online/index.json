@@ -76,15 +76,23 @@
       "sha256": "0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326",
       "text_path": "book/chapters/CH009_0e466256cf501f9184f5d8026a364232d0453a6efbbc4042c30dae7fbe2e9326.txt",
       "title": "妈，手给我"
+    },
+    {
+      "han_count": 9560,
+      "number": 10,
+      "publication_status": "unconfirmed",
+      "sha256": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4",
+      "text_path": "book/chapters/CH010_0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4.txt",
+      "title": "这一脚是你罚"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-03T05:07:32.131979+00:00",
+  "generated_at": "2026-12-03T09:23:05.750510+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 84580,
-    "adopted_chapters": 9,
+    "actual_han": 94140,
+    "adopted_chapters": 10,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -92,7 +100,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "b5212e350d3534d21938a703e2a1a8a15de68f0484732b78d17eab3926cd7598"
+    "state_sha256": "ff0f5fc13bf982466af6858bc6e99ce2aa28242aead9d7fa1747e48d1ce306fc"
   },
   "task": {
     "label": "等待作者指令",

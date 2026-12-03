@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/53e63c3aa3dd482b0108a47427fd760e7eb5f58d1e7646373b436135dfd01050.json",
+  "assessment_sha256": "53e63c3aa3dd482b0108a47427fd760e7eb5f58d1e7646373b436135dfd01050",
+  "attachments": {
+    "memory": "book/objects/67123706186cde83edb9510fa34e42f74f7690cac9d0b3076add7793f4d81fdc.md",
+    "plan": "book/objects/aef862eabc87fe774f35412842394069906f19f5bb474759f6e5f14a64883875.md",
+    "review": "book/objects/7d5b0daf4f498268fd0f43adf5cf81b69524784e3f2e4f8ef31795871f11c56f.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-03T09:23:05.750510+00:00",
+  "han_count": 9560,
+  "hashes": {
+    "memory": "67123706186cde83edb9510fa34e42f74f7690cac9d0b3076add7793f4d81fdc",
+    "plan": "aef862eabc87fe774f35412842394069906f19f5bb474759f6e5f14a64883875",
+    "review": "7d5b0daf4f498268fd0f43adf5cf81b69524784e3f2e4f8ef31795871f11c56f",
+    "text": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4"
+  },
+  "number": 10,
+  "previous_record_sha256": "ef7891e2238af80534100ea9283a22950347d71154ff4c90e2e6663f54a76490",
+  "request_id": "XS3-long-CH010-20261203",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH010_0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4.txt",
+  "text_sha256": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4",
+  "title": "这一脚是你罚"
+}

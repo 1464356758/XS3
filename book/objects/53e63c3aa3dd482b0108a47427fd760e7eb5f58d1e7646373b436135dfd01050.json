@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-03T09:23:05.605303+00:00",
+  "chapter": 10,
+  "decision": "ready",
+  "hashes": {
+    "memory": "67123706186cde83edb9510fa34e42f74f7690cac9d0b3076add7793f4d81fdc",
+    "plan": "aef862eabc87fe774f35412842394069906f19f5bb474759f6e5f14a64883875",
+    "review": "7d5b0daf4f498268fd0f43adf5cf81b69524784e3f2e4f8ef31795871f11c56f",
+    "text": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "一个人咬两口，轮换，谁坏了规矩谁负责啃那堆苦皮。",
+      "why": "两场中间又分吃的，停得略长。留下这块瓜，只因为白荻等母亲替她拿主意的时候，对方一直伸着手，其实在讨瓜皮。"
+    },
+    "next": "周三两名东棉门将头一回要一个在前一个在后，来球时白荻还能忍住伸手吗？双喜答应互换以后也站到她前头去。",
+    "payoff": {
+      "quote": "她踢得最好的一脚，偏没进。",
+      "why": "小芹这次亲眼见她发力，最后一脚失手也没要她去补。头奖真给了梁月和双喜，白荻还肯主动问妈妈听没听见那一响。"
+    },
+    "previous": {
+      "quote": "你带。我就退这一步，还能叫你踩坏了脚？",
+      "why": "上章白荻领舞，先踩中了年轻妈妈的鞋。这个周日小芹还记得她怎么落的脚，也看见她盯住罚球点的样子，才把自己想踢的第一脚让出来。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "f1357ec539562de228686d6493ee116497aae3814aeaa4e0a1a32f615a0d2a38"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
