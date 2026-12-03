@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/cf06d235ae3db6955d53a52492ff249f22c9969ae170d76c7fa393b72f0def29.json",
+  "assessment_sha256": "cf06d235ae3db6955d53a52492ff249f22c9969ae170d76c7fa393b72f0def29",
+  "attachments": {
+    "memory": "book/objects/39cf88373bd3454d75c402c132d4f7b295966c166bde06d249444cbbf9b72aa5.md",
+    "plan": "book/objects/46e541439acb0dd489e3b37f1d98de040191b4bd3a263cf1eb7dbe1a072fac4b.md",
+    "review": "book/objects/dc55f28954655d7158e42f697a73e05e227fcc4d66ef65e0dfbe77cc80e19b2a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-03T04:39:23.107140+00:00",
+  "han_count": 8937,
+  "hashes": {
+    "memory": "39cf88373bd3454d75c402c132d4f7b295966c166bde06d249444cbbf9b72aa5",
+    "plan": "46e541439acb0dd489e3b37f1d98de040191b4bd3a263cf1eb7dbe1a072fac4b",
+    "review": "dc55f28954655d7158e42f697a73e05e227fcc4d66ef65e0dfbe77cc80e19b2a",
+    "text": "fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829"
+  },
+  "number": 8,
+  "previous_record_sha256": "8ff80afd324e1911d8291d3b2e13acb07bd8ac49d75a58e76cd7b7dbf87b2a60",
+  "request_id": "XS3-long-CH008-20261203",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH008_fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829.txt",
+  "text_sha256": "fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829",
+  "title": "我就想要个好球"
+}
