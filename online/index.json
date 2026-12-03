@@ -84,15 +84,23 @@
       "sha256": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4",
       "text_path": "book/chapters/CH010_0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4.txt",
       "title": "这一脚是你罚"
+    },
+    {
+      "han_count": 9255,
+      "number": 11,
+      "publication_status": "unconfirmed",
+      "sha256": "61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546",
+      "text_path": "book/chapters/CH011_61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546.txt",
+      "title": "别问进的哪个门"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-03T09:23:05.750510+00:00",
+  "generated_at": "2026-12-03T23:32:12.900048+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 94140,
-    "adopted_chapters": 10,
+    "actual_han": 103395,
+    "adopted_chapters": 11,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -100,7 +108,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "ff0f5fc13bf982466af6858bc6e99ce2aa28242aead9d7fa1747e48d1ce306fc"
+    "state_sha256": "c5fe5d2c941b8c018ba3c2f1c6f66b31e120746217a05c6c40a531953367245d"
   },
   "task": {
     "label": "等待作者指令",

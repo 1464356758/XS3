@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/bd89d3c67730d30eb55715965f86990b55da4b9f4457bb1ded55deeae36b78db.json",
+  "assessment_sha256": "bd89d3c67730d30eb55715965f86990b55da4b9f4457bb1ded55deeae36b78db",
+  "attachments": {
+    "memory": "book/objects/280ed2ac9e5243ecbf82f70e750f5f7d85ba267bc4b1f658a2af0736035efc35.md",
+    "plan": "book/objects/bc7328ea96edad649ce0566698a7559e15789f9c2c98314a7e8a329e38ad990a.md",
+    "review": "book/objects/5ebf59bc5fbca244e9ec24579bf2b07d544719cb27a064db5e221eeb41f2511a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-03T23:32:12.900048+00:00",
+  "han_count": 9255,
+  "hashes": {
+    "memory": "280ed2ac9e5243ecbf82f70e750f5f7d85ba267bc4b1f658a2af0736035efc35",
+    "plan": "bc7328ea96edad649ce0566698a7559e15789f9c2c98314a7e8a329e38ad990a",
+    "review": "5ebf59bc5fbca244e9ec24579bf2b07d544719cb27a064db5e221eeb41f2511a",
+    "text": "61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546"
+  },
+  "number": 11,
+  "previous_record_sha256": "d6871bb9e1bc37b9985f05166cf4b39d2491137ed29f269f7478180d5d1acb41",
+  "request_id": "XS3-long-CH011-20261204",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH011_61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546.txt",
+  "text_sha256": "61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546",
+  "title": "别问进的哪个门"
+}

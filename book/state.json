@@ -29,6 +29,17 @@
       "text_sha256": "0e302c0f2a99eb70a0896735f21c39abe3d0ed4a589fa16b8b93b61f32b5a3c4",
       "title": "这一脚是你罚"
     },
+    "11": {
+      "frozen_at": "2026-12-03T23:32:12.900048+00:00",
+      "han_count": 9255,
+      "number": 11,
+      "record_path": "objects/0970c9948651060d074181c26ec84a76e742a26d0ff05e95645bf214beb8e1c1.json",
+      "record_sha256": "0970c9948651060d074181c26ec84a76e742a26d0ff05e95645bf214beb8e1c1",
+      "request_id": "XS3-long-CH011-20261204",
+      "text_path": "chapters/CH011_61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546.txt",
+      "text_sha256": "61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546",
+      "title": "别问进的哪个门"
+    },
     "2": {
       "frozen_at": "2026-12-01T14:08:59.910102+00:00",
       "han_count": 9763,
@@ -123,10 +134,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 10,
+  "revision": 11,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-03T09:23:05.750510+00:00",
+  "updated_at": "2026-12-03T23:32:12.900048+00:00",
   "version": "7.0.1"
 }
