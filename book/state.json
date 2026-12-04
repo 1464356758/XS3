@@ -40,6 +40,17 @@
       "text_sha256": "61fe04c10e8a557f2b6d40d4c1d4e3bc98530fa2a1672c08f168d91f3dfec546",
       "title": "别问进的哪个门"
     },
+    "12": {
+      "frozen_at": "2026-12-04T01:32:57.415515+00:00",
+      "han_count": 9165,
+      "number": 12,
+      "record_path": "objects/9f1c0d4a88c840bae0a45850ef4288c3737508fba529eca19a1f5f44218b0510.json",
+      "record_sha256": "9f1c0d4a88c840bae0a45850ef4288c3737508fba529eca19a1f5f44218b0510",
+      "request_id": "XS3-long-CH012-20261204",
+      "text_path": "chapters/CH012_ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f.txt",
+      "text_sha256": "ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f",
+      "title": "那半声好"
+    },
     "2": {
       "frozen_at": "2026-12-01T14:08:59.910102+00:00",
       "han_count": 9763,
@@ -134,10 +145,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 11,
+  "revision": 12,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-03T23:32:12.900048+00:00",
+  "updated_at": "2026-12-04T01:32:57.415515+00:00",
   "version": "7.0.1"
 }

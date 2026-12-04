@@ -1,12 +1,16 @@
 {
-  "assessed_at": "2026-12-04T01:27:01.923556+00:00",
+  "assessed_at": "2026-12-04T01:32:57.246305+00:00",
   "chapter": 12,
-  "decision": "revise",
+  "decision": "ready",
   "hashes": {
-    "review": "45cd3dd1f8776d9c50c27ae45b9d7514fee12c1cf9a34f330289a5deb424f7a5",
-    "text": "f95d4f3e98dba219ef000d4e0636ee8fea59699d604563ec778218230a6887c6"
+    "memory": "435a0ed3dc98fc548023f37b97624070c5ad0331e8ed9f5b0a0216b12223d518",
+    "plan": "83ba19fecd52cc8b178d77099ae10b1292be681be0ee27022236597b490b5b63",
+    "review": "733f5de6cb8dbddd4d14a63b4d18fdd83cdef65f7d0cd4ab363b055c0e587d02",
+    "text": "ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f"
   },
   "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": null,
   "returned_drafts": [
     "f95d4f3e98dba219ef000d4e0636ee8fea59699d604563ec778218230a6887c6"
   ],
