@@ -108,15 +108,23 @@
       "sha256": "1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a",
       "text_path": "book/chapters/CH013_1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a.txt",
       "title": "我想占你的地方"
+    },
+    {
+      "han_count": 8690,
+      "number": 14,
+      "publication_status": "unconfirmed",
+      "sha256": "36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5",
+      "text_path": "book/chapters/CH014_36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5.txt",
+      "title": "那头还有个门"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-04T14:14:20.365620+00:00",
+  "generated_at": "2026-12-04T15:06:21.779923+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 121302,
-    "adopted_chapters": 13,
+    "actual_han": 129992,
+    "adopted_chapters": 14,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -124,7 +132,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "eab049f7d483c3230a84a56a4badfc78b46a374b3eabea7543a65569c444a9ca"
+    "state_sha256": "8deba4ec3d6907329b868915967624fb3466c14c0d505c6beb06bf03d1e64879"
   },
   "task": {
     "label": "等待作者指令",

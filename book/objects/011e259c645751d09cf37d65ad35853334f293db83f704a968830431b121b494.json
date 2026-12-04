@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5c539478e94b58fa61dd51f8fc7fe4c4bd024a1cbc77bd4fb23a4f864d28f566.json",
+  "assessment_sha256": "5c539478e94b58fa61dd51f8fc7fe4c4bd024a1cbc77bd4fb23a4f864d28f566",
+  "attachments": {
+    "memory": "book/objects/6a56abbbfae8a47d3709309c571c521883be7f2006e31ec35c5b2315a9522365.md",
+    "plan": "book/objects/44f3f24d11f5e6ac0eb323fffcdad0125dc0ad86953918fab0b5683d41192a23.md",
+    "review": "book/objects/ec9096ab2ed42c06214a1b3a9e16ff7db821bd9c23a1a714adfbac9506769345.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-04T15:06:21.779923+00:00",
+  "han_count": 8690,
+  "hashes": {
+    "memory": "6a56abbbfae8a47d3709309c571c521883be7f2006e31ec35c5b2315a9522365",
+    "plan": "44f3f24d11f5e6ac0eb323fffcdad0125dc0ad86953918fab0b5683d41192a23",
+    "review": "ec9096ab2ed42c06214a1b3a9e16ff7db821bd9c23a1a714adfbac9506769345",
+    "text": "36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5"
+  },
+  "number": 14,
+  "previous_record_sha256": "b253d66f6015baad92ae43cf6fda913b08cf946830fbaad42904e7de5856c525",
+  "request_id": "XS3-long-CH014-20261204",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH014_36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5.txt",
+  "text_sha256": "36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5",
+  "title": "那头还有个门"
+}
