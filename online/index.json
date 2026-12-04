@@ -100,15 +100,23 @@
       "sha256": "ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f",
       "text_path": "book/chapters/CH012_ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f.txt",
       "title": "那半声好"
+    },
+    {
+      "han_count": 8742,
+      "number": 13,
+      "publication_status": "unconfirmed",
+      "sha256": "1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a",
+      "text_path": "book/chapters/CH013_1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a.txt",
+      "title": "我想占你的地方"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-04T01:32:57.415515+00:00",
+  "generated_at": "2026-12-04T14:14:20.365620+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 112560,
-    "adopted_chapters": 12,
+    "actual_han": 121302,
+    "adopted_chapters": 13,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -116,7 +124,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "a73dd55a6052e26581aa83fe035cd6919999033f98b20c6e4c0b923264203587"
+    "state_sha256": "eab049f7d483c3230a84a56a4badfc78b46a374b3eabea7543a65569c444a9ca"
   },
   "task": {
     "label": "等待作者指令",

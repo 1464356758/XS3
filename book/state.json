@@ -51,6 +51,17 @@
       "text_sha256": "ac4418be227cd03666d915fa8d0e4a2734b12aec7a0cd3b5111e03110dd5ee6f",
       "title": "那半声好"
     },
+    "13": {
+      "frozen_at": "2026-12-04T14:14:20.365620+00:00",
+      "han_count": 8742,
+      "number": 13,
+      "record_path": "objects/b253d66f6015baad92ae43cf6fda913b08cf946830fbaad42904e7de5856c525.json",
+      "record_sha256": "b253d66f6015baad92ae43cf6fda913b08cf946830fbaad42904e7de5856c525",
+      "request_id": "XS3-long-CH013-handoff",
+      "text_path": "chapters/CH013_1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a.txt",
+      "text_sha256": "1e5f983b446cf08e3431b4f6ebad30ad738dc76d8c57d3905de4e0a5d4aeb96a",
+      "title": "我想占你的地方"
+    },
     "2": {
       "frozen_at": "2026-12-01T14:08:59.910102+00:00",
       "han_count": 9763,
@@ -145,10 +156,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 12,
+  "revision": 13,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-04T01:32:57.415515+00:00",
+  "updated_at": "2026-12-04T14:14:20.365620+00:00",
   "version": "7.0.1"
 }
