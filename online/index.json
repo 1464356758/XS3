@@ -116,15 +116,23 @@
       "sha256": "36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5",
       "text_path": "book/chapters/CH014_36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5.txt",
       "title": "那头还有个门"
+    },
+    {
+      "han_count": 8671,
+      "number": 15,
+      "publication_status": "unconfirmed",
+      "sha256": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f",
+      "text_path": "book/chapters/CH015_b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f.txt",
+      "title": "你替的是我"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-04T15:06:21.779923+00:00",
+  "generated_at": "2026-12-05T04:44:17.360601+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 129992,
-    "adopted_chapters": 14,
+    "actual_han": 138663,
+    "adopted_chapters": 15,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -132,7 +140,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "8deba4ec3d6907329b868915967624fb3466c14c0d505c6beb06bf03d1e64879"
+    "state_sha256": "5b2da3c886864d69631ab3fe4d1681b2d1e97e7ff7d3eac90008be7857164ffc"
   },
   "task": {
     "label": "等待作者指令",

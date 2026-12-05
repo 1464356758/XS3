@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-05T04:44:17.214789+00:00",
+  "chapter": 15,
+  "decision": "ready",
+  "hashes": {
+    "memory": "c13e98ecaabd89f72ed1952ec2f811649d7e2946681e7f98605bc42f0cdcf1cd",
+    "plan": "fdd7b217d8298e2561d7d4a2802ac2b3afe4e776909060ce4a30fc0c05ec7f4f",
+    "review": "84f615cf4eafa1b21783970137d7471ae2dd59db8acd32ebfe170fe03462d232",
+    "text": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "还球到廿二号仓，孟蓉正在拆一道缝错了的麻袋边。",
+      "why": "刚丢球就走回周四，读者在等比赛重开。保留借球还到本人手上和白荻关于丢球的一句担心，把筛房等人、仓里闲谈都收短。"
+    },
+    "next": "汤梨想亲自问秀秀，周一能不能给她一个最难追回来的球。秀秀自己愿意怎么踢？",
+    "payoff": {
+      "quote": "都高兴啊。行，准给你们两个发点糖。我可没那么高兴。",
+      "why": "两个想守门的人终于能认领自己那一下高兴，刚刚被换下来的人却没有附和。她让秀秀自己射，也有权说自己本来追得上。"
+    },
+    "previous": {
+      "quote": "礼拜四我来。有事我提前到筛房去讲。",
+      "why": "白荻周四带着球来找人，又将球还回仓里。到了周六，蜂拥着等她上场的人里面少了一个真愿意下场的人。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

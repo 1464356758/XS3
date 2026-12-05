@@ -73,6 +73,17 @@
       "text_sha256": "36d02d78073e67e14cab5443a5ad160aaa635d0b88bc7bd10cb58aadc1c664c5",
       "title": "那头还有个门"
     },
+    "15": {
+      "frozen_at": "2026-12-05T04:44:17.360601+00:00",
+      "han_count": 8671,
+      "number": 15,
+      "record_path": "objects/7fb2fa5297822ebda5b7ed493b74c0b95e4fe8300f42f791a97305234f83e95d.json",
+      "record_sha256": "7fb2fa5297822ebda5b7ed493b74c0b95e4fe8300f42f791a97305234f83e95d",
+      "request_id": "XS3-long-CH015-20261205",
+      "text_path": "chapters/CH015_b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f.txt",
+      "text_sha256": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f",
+      "title": "你替的是我"
+    },
     "2": {
       "frozen_at": "2026-12-01T14:08:59.910102+00:00",
       "han_count": 9763,
@@ -167,10 +178,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 14,
+  "revision": 15,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-04T15:06:21.779923+00:00",
+  "updated_at": "2026-12-05T04:44:17.360601+00:00",
   "version": "7.0.1"
 }

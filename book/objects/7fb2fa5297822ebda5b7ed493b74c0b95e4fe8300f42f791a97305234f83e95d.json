@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/567685c57a16bb67fad2ae8275290e459a370e55aa302bd9aa7f7e9381c457a1.json",
+  "assessment_sha256": "567685c57a16bb67fad2ae8275290e459a370e55aa302bd9aa7f7e9381c457a1",
+  "attachments": {
+    "memory": "book/objects/c13e98ecaabd89f72ed1952ec2f811649d7e2946681e7f98605bc42f0cdcf1cd.md",
+    "plan": "book/objects/fdd7b217d8298e2561d7d4a2802ac2b3afe4e776909060ce4a30fc0c05ec7f4f.md",
+    "review": "book/objects/84f615cf4eafa1b21783970137d7471ae2dd59db8acd32ebfe170fe03462d232.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-05T04:44:17.360601+00:00",
+  "han_count": 8671,
+  "hashes": {
+    "memory": "c13e98ecaabd89f72ed1952ec2f811649d7e2946681e7f98605bc42f0cdcf1cd",
+    "plan": "fdd7b217d8298e2561d7d4a2802ac2b3afe4e776909060ce4a30fc0c05ec7f4f",
+    "review": "84f615cf4eafa1b21783970137d7471ae2dd59db8acd32ebfe170fe03462d232",
+    "text": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f"
+  },
+  "number": 15,
+  "previous_record_sha256": "011e259c645751d09cf37d65ad35853334f293db83f704a968830431b121b494",
+  "request_id": "XS3-long-CH015-20261205",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH015_b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f.txt",
+  "text_sha256": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f",
+  "title": "你替的是我"
+}
