@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/21f47e3134f8728286ca9c08195bc0005246fe994dd3599b547ef49eedf77886.json",
+  "assessment_sha256": "21f47e3134f8728286ca9c08195bc0005246fe994dd3599b547ef49eedf77886",
+  "attachments": {
+    "memory": "book/objects/257752df8175d7d59de02777613ebedf33d32ffb1d9f2ec1e653e8dfdedeabbd.md",
+    "plan": "book/objects/d078b7ccd190e80558f5f38bd42675f02de59a0a891bae08ab5eda90b37e7dd6.md",
+    "review": "book/objects/133453f41d8833527b0b9d0b62bf156429541a5a5428f6901c636027b36dda1e.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-06T06:08:04.773819+00:00",
+  "han_count": 9513,
+  "hashes": {
+    "memory": "257752df8175d7d59de02777613ebedf33d32ffb1d9f2ec1e653e8dfdedeabbd",
+    "plan": "d078b7ccd190e80558f5f38bd42675f02de59a0a891bae08ab5eda90b37e7dd6",
+    "review": "133453f41d8833527b0b9d0b62bf156429541a5a5428f6901c636027b36dda1e",
+    "text": "1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623"
+  },
+  "number": 16,
+  "previous_record_sha256": "7fb2fa5297822ebda5b7ed493b74c0b95e4fe8300f42f791a97305234f83e95d",
+  "request_id": "XS3-long-CH016-20261206",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH016_1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623.txt",
+  "text_sha256": "1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623",
+  "title": "给我喊一声呗"
+}

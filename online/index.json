@@ -124,15 +124,23 @@
       "sha256": "b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f",
       "text_path": "book/chapters/CH015_b31a4d0d9f76679549ff28ef8d652330c876c16f1d2c9f65e8a3b8c245dcac8f.txt",
       "title": "你替的是我"
+    },
+    {
+      "han_count": 9513,
+      "number": 16,
+      "publication_status": "unconfirmed",
+      "sha256": "1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623",
+      "text_path": "book/chapters/CH016_1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623.txt",
+      "title": "给我喊一声呗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-05T04:44:17.360601+00:00",
+  "generated_at": "2026-12-06T06:08:04.773819+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 138663,
-    "adopted_chapters": 15,
+    "actual_han": 148176,
+    "adopted_chapters": 16,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -140,7 +148,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "5b2da3c886864d69631ab3fe4d1681b2d1e97e7ff7d3eac90008be7857164ffc"
+    "state_sha256": "e947b1e500789987b28f97a2cfe4e6b087932603bc938d49e3ba7b16933a5da0"
   },
   "task": {
     "label": "等待作者指令",
