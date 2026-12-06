@@ -140,15 +140,23 @@
       "sha256": "7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04",
       "text_path": "book/chapters/CH017_7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04.txt",
       "title": "春天的春，桃子的桃"
+    },
+    {
+      "han_count": 9232,
+      "number": 18,
+      "publication_status": "unconfirmed",
+      "sha256": "1846d108b14663dbf308ce45238ec4deabbe93ce38eac0631ade23429b49af31",
+      "text_path": "book/chapters/CH018_1846d108b14663dbf308ce45238ec4deabbe93ce38eac0631ade23429b49af31.txt",
+      "title": "你出了大门才算放学"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-06T06:41:41.531193+00:00",
+  "generated_at": "2026-12-06T12:25:50.282932+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 157045,
-    "adopted_chapters": 17,
+    "actual_han": 166277,
+    "adopted_chapters": 18,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -156,7 +164,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "a8005c7964695586189e11f61644e962853dc5f679ae5063f9b72dea1f354018"
+    "state_sha256": "631bb3c8ab7b2b50e8074670b88e0ae2b257e36b5338a2f22c6a662a9bf703c0"
   },
   "task": {
     "label": "等待作者指令",
