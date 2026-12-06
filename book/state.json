@@ -95,6 +95,17 @@
       "text_sha256": "1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623",
       "title": "给我喊一声呗"
     },
+    "17": {
+      "frozen_at": "2026-12-06T06:41:41.531193+00:00",
+      "han_count": 8869,
+      "number": 17,
+      "record_path": "objects/d10c489b80bbeec1a6f857ddfc499234b09418e2cbf918365e4bce23fc8ac603.json",
+      "record_sha256": "d10c489b80bbeec1a6f857ddfc499234b09418e2cbf918365e4bce23fc8ac603",
+      "request_id": "XS3-long-CH017-20261206",
+      "text_path": "chapters/CH017_7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04.txt",
+      "text_sha256": "7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04",
+      "title": "春天的春，桃子的桃"
+    },
     "2": {
       "frozen_at": "2026-12-01T14:08:59.910102+00:00",
       "han_count": 9763,
@@ -189,10 +200,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 16,
+  "revision": 17,
   "schema": "novel-v6",
   "target_chapters": 150,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-06T06:08:04.773819+00:00",
+  "updated_at": "2026-12-06T06:41:41.531193+00:00",
   "version": "7.0.1"
 }

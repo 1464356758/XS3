@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/17b439c7aabcf8499d605117fddded4e84215958d283a4de84ec71c3eb83fb26.json",
+  "assessment_sha256": "17b439c7aabcf8499d605117fddded4e84215958d283a4de84ec71c3eb83fb26",
+  "attachments": {
+    "memory": "book/objects/0c291e467a252d04653ef59d3832a380ce3fa306d507668e8e129d22cbe14ee0.md",
+    "plan": "book/objects/bc4951ccdf4c8ad4645639564e7b04df6ee9c143dac1fd7936afa74cfc9c61c0.md",
+    "review": "book/objects/8d0a44339c95019753614c6da9f1909afba8145043d62dd603c885dd197171db.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-06T06:41:41.531193+00:00",
+  "han_count": 8869,
+  "hashes": {
+    "memory": "0c291e467a252d04653ef59d3832a380ce3fa306d507668e8e129d22cbe14ee0",
+    "plan": "bc4951ccdf4c8ad4645639564e7b04df6ee9c143dac1fd7936afa74cfc9c61c0",
+    "review": "8d0a44339c95019753614c6da9f1909afba8145043d62dd603c885dd197171db",
+    "text": "7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04"
+  },
+  "number": 17,
+  "previous_record_sha256": "2d654a3f1a9ecc1f6f9007e3cd215cbf8a74365e27fc84472b9586c20b4bc01c",
+  "request_id": "XS3-long-CH017-20261206",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH017_7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04.txt",
+  "text_sha256": "7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04",
+  "title": "春天的春，桃子的桃"
+}

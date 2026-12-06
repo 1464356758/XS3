@@ -132,15 +132,23 @@
       "sha256": "1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623",
       "text_path": "book/chapters/CH016_1afe8dae58bd51bf954b48faabd3234ea8e4f34aee0fa5d89cf7f9c4e6b29623.txt",
       "title": "给我喊一声呗"
+    },
+    {
+      "han_count": 8869,
+      "number": 17,
+      "publication_status": "unconfirmed",
+      "sha256": "7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04",
+      "text_path": "book/chapters/CH017_7ab787e968f35b6f5b61a4b9b1b5f8bc85afed081abf7d0eba7f15281e5a5f04.txt",
+      "title": "春天的春，桃子的桃"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-06T06:08:04.773819+00:00",
+  "generated_at": "2026-12-06T06:41:41.531193+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 148176,
-    "adopted_chapters": 16,
+    "actual_han": 157045,
+    "adopted_chapters": 17,
     "target_chapters": 150,
     "target_han": 1350000
   },
@@ -148,7 +156,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "e947b1e500789987b28f97a2cfe4e6b087932603bc938d49e3ba7b16933a5da0"
+    "state_sha256": "a8005c7964695586189e11f61644e962853dc5f679ae5063f9b72dea1f354018"
   },
   "task": {
     "label": "等待作者指令",
