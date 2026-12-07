@@ -152,19 +152,19 @@
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-06T12:25:50.282932+00:00",
+  "generated_at": "2026-12-07T09:36:32.890747+00:00",
   "initialized": true,
   "progress": {
     "actual_han": 166277,
     "adopted_chapters": 18,
-    "target_chapters": 150,
-    "target_han": 1350000
+    "target_chapters": 100,
+    "target_han": 900000
   },
   "schema_version": 1,
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "631bb3c8ab7b2b50e8074670b88e0ae2b257e36b5338a2f22c6a662a9bf703c0"
+    "state_sha256": "70a0aecb3dfaf1adaa4332c3c4232aaa850bf3f154b7386d8c80a9609c6231c4"
   },
   "task": {
     "label": "等待作者指令",
