@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-07T23:18:48.151772+00:00",
+  "chapter": 25,
+  "decision": "ready",
+  "hashes": {
+    "memory": "b580f368d6dc5ebc7af0d0079fd0249d26c6224a9948de76df7b0c0960f63680",
+    "plan": "a183158812c8008e3096e137e3fbfdb232b30eb7cd94f7b7ffcae44b16789999",
+    "review": "481c4cecd8083f59f78a9523980b91c4eae482a6a989fe73b686ebb66446bbc8",
+    "text": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "西机的人过完桥还没排完队。",
+      "why": "人多容易拖成长长的签到，缩去闲话，留下空筐、穿错扣的外套和两个只来喝汤的人，让读者尽快看见坐下的是谁。"
+    },
+    "next": "梁月赶不上时，兰英能不能自己决定谁先上？",
+    "payoff": {
+      "quote": "我找她带队。",
+      "why": "西机九号素琴亲眼见过兰英断下一次仍守不住第二次，先点了东棉梁月的名字，跟兰英走去当面请。"
+    },
+    "previous": {
+      "quote": "今天上午要去接她下底那个球不",
+      "why": "梨子上一章约白荻没约成，仍有秀秀肯练。这一回想在半场重现那脚配合，被早知道去向的旧队友断掉。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

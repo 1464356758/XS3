@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/026171bc33f0110eeecd2e0306c4eba208faffde618fb181a1327839d22b293c.json",
+  "assessment_sha256": "026171bc33f0110eeecd2e0306c4eba208faffde618fb181a1327839d22b293c",
+  "attachments": {
+    "memory": "book/objects/b580f368d6dc5ebc7af0d0079fd0249d26c6224a9948de76df7b0c0960f63680.md",
+    "plan": "book/objects/a183158812c8008e3096e137e3fbfdb232b30eb7cd94f7b7ffcae44b16789999.md",
+    "review": "book/objects/481c4cecd8083f59f78a9523980b91c4eae482a6a989fe73b686ebb66446bbc8.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T23:18:48.335962+00:00",
+  "han_count": 9811,
+  "hashes": {
+    "memory": "b580f368d6dc5ebc7af0d0079fd0249d26c6224a9948de76df7b0c0960f63680",
+    "plan": "a183158812c8008e3096e137e3fbfdb232b30eb7cd94f7b7ffcae44b16789999",
+    "review": "481c4cecd8083f59f78a9523980b91c4eae482a6a989fe73b686ebb66446bbc8",
+    "text": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171"
+  },
+  "number": 25,
+  "previous_record_sha256": "68b65c99da4fd731ad6979375407e50ec44b4de539d037e5f7a30478c6eb37bf",
+  "request_id": "XS3-long-CH025-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH025_81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171.txt",
+  "text_sha256": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171",
+  "title": "先过这道门"
+}

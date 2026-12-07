@@ -194,6 +194,17 @@
       "text_sha256": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44",
       "title": "第一张饭票"
     },
+    "25": {
+      "frozen_at": "2026-12-07T23:18:48.335962+00:00",
+      "han_count": 9811,
+      "number": 25,
+      "record_path": "objects/65681e32d994043919391d59b9e62d02db06c555c1a13d6678e995151d4d3e27.json",
+      "record_sha256": "65681e32d994043919391d59b9e62d02db06c555c1a13d6678e995151d4d3e27",
+      "request_id": "XS3-long-CH025-handoff",
+      "text_path": "chapters/CH025_81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171.txt",
+      "text_sha256": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171",
+      "title": "先过这道门"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -277,10 +288,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 24,
+  "revision": 25,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-07T23:09:28.794722+00:00",
+  "updated_at": "2026-12-07T23:18:48.335962+00:00",
   "version": "7.0.1"
 }

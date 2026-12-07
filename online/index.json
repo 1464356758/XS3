@@ -196,15 +196,23 @@
       "sha256": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44",
       "text_path": "book/chapters/CH024_659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44.txt",
       "title": "第一张饭票"
+    },
+    {
+      "han_count": 9811,
+      "number": 25,
+      "publication_status": "unconfirmed",
+      "sha256": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171",
+      "text_path": "book/chapters/CH025_81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171.txt",
+      "title": "先过这道门"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T23:09:28.794722+00:00",
+  "generated_at": "2026-12-07T23:18:48.335962+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 223705,
-    "adopted_chapters": 24,
+    "actual_han": 233516,
+    "adopted_chapters": 25,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -212,7 +220,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "4e2a83cd2c7c9770fd91a8f653a1237a8b53c4461ff1b1d975879fe25c8d9496"
+    "state_sha256": "8b156e2a52dc75de2b2f80b5538b9d7a372bfbb49b1ceb3714b999b14e345c56"
   },
   "task": {
     "label": "等待作者指令",
