@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/4d6ef3180f3027e76a32193dd152775ffa3683f9791e6dfc9869c3d91bb95d83.json",
+  "assessment_sha256": "4d6ef3180f3027e76a32193dd152775ffa3683f9791e6dfc9869c3d91bb95d83",
+  "attachments": {
+    "memory": "book/objects/78d36828a3250074baefbf52d1966f3fe8bdc7418e4b93dc2aff263e1ea4ff73.md",
+    "plan": "book/objects/f900b4b0381897baee3167157ae7e69c5d1773dfbd8c90ea42810a5ba28b5f71.md",
+    "review": "book/objects/454d402a44936e686fc20595daa88f23792b18db75b96977786f584b1731e53a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T15:31:38.479263+00:00",
+  "han_count": 9854,
+  "hashes": {
+    "memory": "78d36828a3250074baefbf52d1966f3fe8bdc7418e4b93dc2aff263e1ea4ff73",
+    "plan": "f900b4b0381897baee3167157ae7e69c5d1773dfbd8c90ea42810a5ba28b5f71",
+    "review": "454d402a44936e686fc20595daa88f23792b18db75b96977786f584b1731e53a",
+    "text": "52d8ee4861068162de7979082272a1730284aa6b786a013afcb08dbdd3fe40e9"
+  },
+  "number": 22,
+  "previous_record_sha256": "e8a848c3bd9b586e213ce4108331d2044ebf9717e86c9a302f5b2fb01c09b819",
+  "request_id": "XS3-long-CH022-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH022_52d8ee4861068162de7979082272a1730284aa6b786a013afcb08dbdd3fe40e9.txt",
+  "text_sha256": "52d8ee4861068162de7979082272a1730284aa6b786a013afcb08dbdd3fe40e9",
+  "title": "偏了多远"
+}
