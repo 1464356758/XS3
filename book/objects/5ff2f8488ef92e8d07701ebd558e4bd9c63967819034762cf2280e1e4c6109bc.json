@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/63dbb90dbd303262db546da4ada850e9e85fc1738b0167745ea6f7962f7e0be2.json",
+  "assessment_sha256": "63dbb90dbd303262db546da4ada850e9e85fc1738b0167745ea6f7962f7e0be2",
+  "attachments": {
+    "memory": "book/objects/7b58ca3171057bcf7a8d5cf19f2eea4ef9ba1021529bed3f569ed69f926f20a0.md",
+    "plan": "book/objects/e047a014adc7560759f93f6d9d12b26af78d59709556ac37c21d0defd7a5e4fe.md",
+    "review": "book/objects/2e73348002d32c65ddfb11f6ff9f57aa43d1d21e23af4906378fa5ebaa08ed1a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T18:46:12.261736+00:00",
+  "han_count": 9715,
+  "hashes": {
+    "memory": "7b58ca3171057bcf7a8d5cf19f2eea4ef9ba1021529bed3f569ed69f926f20a0",
+    "plan": "e047a014adc7560759f93f6d9d12b26af78d59709556ac37c21d0defd7a5e4fe",
+    "review": "2e73348002d32c65ddfb11f6ff9f57aa43d1d21e23af4906378fa5ebaa08ed1a",
+    "text": "aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778"
+  },
+  "number": 23,
+  "previous_record_sha256": "47de26f36808c94e6d6059e76f5cb0feeda1f2520ed7f11866c7a70b88aa43ac",
+  "request_id": "XS3-long-CH023-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH023_aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778.txt",
+  "text_sha256": "aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778",
+  "title": "白线底下全是布"
+}

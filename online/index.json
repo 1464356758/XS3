@@ -180,15 +180,23 @@
       "sha256": "52d8ee4861068162de7979082272a1730284aa6b786a013afcb08dbdd3fe40e9",
       "text_path": "book/chapters/CH022_52d8ee4861068162de7979082272a1730284aa6b786a013afcb08dbdd3fe40e9.txt",
       "title": "偏了多远"
+    },
+    {
+      "han_count": 9715,
+      "number": 23,
+      "publication_status": "unconfirmed",
+      "sha256": "aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778",
+      "text_path": "book/chapters/CH023_aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778.txt",
+      "title": "白线底下全是布"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T15:31:38.479263+00:00",
+  "generated_at": "2026-12-07T18:46:12.261736+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 204381,
-    "adopted_chapters": 22,
+    "actual_han": 214096,
+    "adopted_chapters": 23,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -196,7 +204,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "5cd3e2755e44b529a0c52afa4f4b13ccabcc4df2ce32f795bdf9a54247e3cb6d"
+    "state_sha256": "2f298b6b48711902c1f63fb581783c4f53433a6c7bdb43c5769295846d99567b"
   },
   "task": {
     "label": "等待作者指令",
