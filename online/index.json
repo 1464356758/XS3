@@ -188,15 +188,23 @@
       "sha256": "aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778",
       "text_path": "book/chapters/CH023_aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778.txt",
       "title": "白线底下全是布"
+    },
+    {
+      "han_count": 9609,
+      "number": 24,
+      "publication_status": "unconfirmed",
+      "sha256": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44",
+      "text_path": "book/chapters/CH024_659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44.txt",
+      "title": "第一张饭票"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T18:46:12.261736+00:00",
+  "generated_at": "2026-12-07T23:09:28.794722+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 214096,
-    "adopted_chapters": 23,
+    "actual_han": 223705,
+    "adopted_chapters": 24,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -204,7 +212,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "2f298b6b48711902c1f63fb581783c4f53433a6c7bdb43c5769295846d99567b"
+    "state_sha256": "4e2a83cd2c7c9770fd91a8f653a1237a8b53c4461ff1b1d975879fe25c8d9496"
   },
   "task": {
     "label": "等待作者指令",

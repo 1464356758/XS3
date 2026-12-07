@@ -183,6 +183,17 @@
       "text_sha256": "aaed898547390fbd9cb48074cb3a470c406fa13b7da2f0ec0ae2eac08cecb778",
       "title": "白线底下全是布"
     },
+    "24": {
+      "frozen_at": "2026-12-07T23:09:28.794722+00:00",
+      "han_count": 9609,
+      "number": 24,
+      "record_path": "objects/68b65c99da4fd731ad6979375407e50ec44b4de539d037e5f7a30478c6eb37bf.json",
+      "record_sha256": "68b65c99da4fd731ad6979375407e50ec44b4de539d037e5f7a30478c6eb37bf",
+      "request_id": "XS3-long-CH024-handoff",
+      "text_path": "chapters/CH024_659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44.txt",
+      "text_sha256": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44",
+      "title": "第一张饭票"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -266,10 +277,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 23,
+  "revision": 24,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-07T18:46:12.261736+00:00",
+  "updated_at": "2026-12-07T23:09:28.794722+00:00",
   "version": "7.0.1"
 }

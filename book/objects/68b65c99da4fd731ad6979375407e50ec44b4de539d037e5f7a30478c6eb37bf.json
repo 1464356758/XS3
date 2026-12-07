@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/dd197c627f13a9c72fd474a1e6efdfe24f3bb19edabf9a8e46408b6ee1f0c284.json",
+  "assessment_sha256": "dd197c627f13a9c72fd474a1e6efdfe24f3bb19edabf9a8e46408b6ee1f0c284",
+  "attachments": {
+    "memory": "book/objects/8a02d3a75b87ff23fa10235d54cb9822d91031a018d94b772b16a9d6814d6454.md",
+    "plan": "book/objects/0d448054503d84b475af6f5e2b70d8b0df5296a45cb8b577e2745bac81225069.md",
+    "review": "book/objects/7b1df606c2629272dd54d6a3f158a63e78db153014b9015726df9427086054e2.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T23:09:28.794722+00:00",
+  "han_count": 9609,
+  "hashes": {
+    "memory": "8a02d3a75b87ff23fa10235d54cb9822d91031a018d94b772b16a9d6814d6454",
+    "plan": "0d448054503d84b475af6f5e2b70d8b0df5296a45cb8b577e2745bac81225069",
+    "review": "7b1df606c2629272dd54d6a3f158a63e78db153014b9015726df9427086054e2",
+    "text": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44"
+  },
+  "number": 24,
+  "previous_record_sha256": "5ff2f8488ef92e8d07701ebd558e4bd9c63967819034762cf2280e1e4c6109bc",
+  "request_id": "XS3-long-CH024-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH024_659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44.txt",
+  "text_sha256": "659f28001ae59f4e508a5f137f7d948680420d98a7473c57d80599b0d7129e44",
+  "title": "第一张饭票"
+}
