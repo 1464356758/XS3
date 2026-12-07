@@ -156,15 +156,23 @@
       "sha256": "53d53178504a1c6535b8fa20a5e0a6d337d87ad5e92592d16c56b91b0d982c25",
       "text_path": "book/chapters/CH019_53d53178504a1c6535b8fa20a5e0a6d337d87ad5e92592d16c56b91b0d982c25.txt",
       "title": "我也报守门"
+    },
+    {
+      "han_count": 9797,
+      "number": 20,
+      "publication_status": "unconfirmed",
+      "sha256": "c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853",
+      "text_path": "book/chapters/CH020_c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853.txt",
+      "title": "还差一个"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T10:14:24.512823+00:00",
+  "generated_at": "2026-12-07T14:35:48.238052+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 175039,
-    "adopted_chapters": 19,
+    "actual_han": 184836,
+    "adopted_chapters": 20,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -172,7 +180,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "74e3262a7c56e16c48a129bf62746420b4b2c982f72ab9452162fbf213ca4cfd"
+    "state_sha256": "3d4dd287a80e30f6a0a9a651353150bb558f89c632076eb1269def1ebd4d6dc3"
   },
   "task": {
     "label": "等待作者指令",

@@ -139,6 +139,17 @@
       "text_sha256": "04ad249bd1ef14ad0c7e3856de8bd8acba483082bd23f1651ba9a284d3b5bcce",
       "title": "蒲姨，你坐着"
     },
+    "20": {
+      "frozen_at": "2026-12-07T14:35:48.238052+00:00",
+      "han_count": 9797,
+      "number": 20,
+      "record_path": "objects/f387aa699fbe00f45c928a97154e2384cb13cae6c220376bc609f5fa56ea41eb.json",
+      "record_sha256": "f387aa699fbe00f45c928a97154e2384cb13cae6c220376bc609f5fa56ea41eb",
+      "request_id": "XS3-long-CH020-handoff",
+      "text_path": "chapters/CH020_c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853.txt",
+      "text_sha256": "c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853",
+      "title": "还差一个"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -222,10 +233,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 19,
+  "revision": 20,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-07T10:14:24.512823+00:00",
+  "updated_at": "2026-12-07T14:35:48.238052+00:00",
   "version": "7.0.1"
 }
