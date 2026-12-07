@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5019f80b4dfdec25c4e581e13958178e1d04d76f65d2a76983712810e2acb479.json",
+  "assessment_sha256": "5019f80b4dfdec25c4e581e13958178e1d04d76f65d2a76983712810e2acb479",
+  "attachments": {
+    "memory": "book/objects/12455a42d1d65438d33f95727d7b878f6c00e1f4f4221654198218a1a0c846d4.md",
+    "plan": "book/objects/a757ef49fe2ba65dc6ab1a8b7b0a1b908842c4015a5402d4f49f10c8e7761428.md",
+    "review": "book/objects/3fee83c56e4e48a7bcf2f4423191c89e6a21b729384c0b5573e8dbb24b3375ab.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T14:51:23.643188+00:00",
+  "han_count": 9691,
+  "hashes": {
+    "memory": "12455a42d1d65438d33f95727d7b878f6c00e1f4f4221654198218a1a0c846d4",
+    "plan": "a757ef49fe2ba65dc6ab1a8b7b0a1b908842c4015a5402d4f49f10c8e7761428",
+    "review": "3fee83c56e4e48a7bcf2f4423191c89e6a21b729384c0b5573e8dbb24b3375ab",
+    "text": "207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2"
+  },
+  "number": 21,
+  "previous_record_sha256": "f387aa699fbe00f45c928a97154e2384cb13cae6c220376bc609f5fa56ea41eb",
+  "request_id": "XS3-long-CH021-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH021_207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2.txt",
+  "text_sha256": "207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2",
+  "title": "星期一得来上工"
+}

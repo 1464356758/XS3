@@ -150,6 +150,17 @@
       "text_sha256": "c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853",
       "title": "还差一个"
     },
+    "21": {
+      "frozen_at": "2026-12-07T14:51:23.643188+00:00",
+      "han_count": 9691,
+      "number": 21,
+      "record_path": "objects/e8a848c3bd9b586e213ce4108331d2044ebf9717e86c9a302f5b2fb01c09b819.json",
+      "record_sha256": "e8a848c3bd9b586e213ce4108331d2044ebf9717e86c9a302f5b2fb01c09b819",
+      "request_id": "XS3-long-CH021-handoff",
+      "text_path": "chapters/CH021_207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2.txt",
+      "text_sha256": "207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2",
+      "title": "星期一得来上工"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -233,10 +244,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 20,
+  "revision": 21,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-07T14:35:48.238052+00:00",
+  "updated_at": "2026-12-07T14:51:23.643188+00:00",
   "version": "7.0.1"
 }

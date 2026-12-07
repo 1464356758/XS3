@@ -164,15 +164,23 @@
       "sha256": "c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853",
       "text_path": "book/chapters/CH020_c19449414bbde4980c81ae95239a33e60c88e8ca9423ca07edfaba7b75374853.txt",
       "title": "还差一个"
+    },
+    {
+      "han_count": 9691,
+      "number": 21,
+      "publication_status": "unconfirmed",
+      "sha256": "207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2",
+      "text_path": "book/chapters/CH021_207369dd4870ed88e66d77b221dcf8d4fc0f37516c3f9ce93a6c8081a47dbaf2.txt",
+      "title": "星期一得来上工"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T14:35:48.238052+00:00",
+  "generated_at": "2026-12-07T14:51:23.643188+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 184836,
-    "adopted_chapters": 20,
+    "actual_han": 194527,
+    "adopted_chapters": 21,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -180,7 +188,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "3d4dd287a80e30f6a0a9a651353150bb558f89c632076eb1269def1ebd4d6dc3"
+    "state_sha256": "ce6958b716d5353e0542a1de8f56f5854816cd8468516c5cb19049d166014d55"
   },
   "task": {
     "label": "等待作者指令",
