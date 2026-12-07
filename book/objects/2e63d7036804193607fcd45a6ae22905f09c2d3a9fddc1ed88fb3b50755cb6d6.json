@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/32436a5e316dacadbb457922ebdb761ed6631df556f8692418d06ca1f163e299.json",
+  "assessment_sha256": "32436a5e316dacadbb457922ebdb761ed6631df556f8692418d06ca1f163e299",
+  "attachments": {
+    "memory": "book/objects/d2a3d38a4a35822b57a7199f922d320a0a8dc6e35f975bb757cc05add97b09d2.md",
+    "plan": "book/objects/f47c48ba5c2c5c7c683aef768dc1e6d19061887e2f68d1e82f839c83ba905566.md",
+    "review": "book/objects/c552a664ca9898ecfb353cba258f1555b842942fd83edde5ccafacd439a9af34.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-07T10:14:24.512823+00:00",
+  "han_count": 8762,
+  "hashes": {
+    "memory": "d2a3d38a4a35822b57a7199f922d320a0a8dc6e35f975bb757cc05add97b09d2",
+    "plan": "f47c48ba5c2c5c7c683aef768dc1e6d19061887e2f68d1e82f839c83ba905566",
+    "review": "c552a664ca9898ecfb353cba258f1555b842942fd83edde5ccafacd439a9af34",
+    "text": "53d53178504a1c6535b8fa20a5e0a6d337d87ad5e92592d16c56b91b0d982c25"
+  },
+  "number": 19,
+  "previous_record_sha256": "b6b97617b6407efac66b95b11bf2ad8a5d2e775e34452b5b7f1b3c4411a06088",
+  "request_id": "XS3-long-CH019-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH019_53d53178504a1c6535b8fa20a5e0a6d337d87ad5e92592d16c56b91b0d982c25.txt",
+  "text_sha256": "53d53178504a1c6535b8fa20a5e0a6d337d87ad5e92592d16c56b91b0d982c25",
+  "title": "我也报守门"
+}
