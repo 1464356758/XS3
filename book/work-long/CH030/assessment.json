@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-08T07:30:19.261069+00:00",
+  "chapter": 30,
+  "decision": "ready",
+  "hashes": {
+    "memory": "c87d53c077748c9695234ceb926e8dae68d1b6b24f8d7299e2a6b2771de92869",
+    "plan": "1a3749514913660c28e021907d13d096fecac03c78a28716e6e568530e05bea2",
+    "review": "bb888e5c0c4cabbab8bb894f87b7ad5170562384caae068877da93557b9eeff6",
+    "text": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "叫水生的卸完一卷，爱冲那只画眉啾一声。",
+      "why": "柜台前的难题更要紧，删去水生抽烟照料鸟的侧线与辨认货签的第二场误会；保留临时换肩这件让白荻真正吃力的活。"
+    },
+    "next": "第一次在槐原过年，白荻会怎么跟这个正同自己抢首发的室友提起真正的家？",
+    "payoff": {
+      "quote": "我戴上好抢你的头场。",
+      "why": "她把只能买一副好手套的钱花在自己身上，回来明讲想赢妈妈；小芹马上给她难接的低球。"
+    },
+    "previous": {
+      "quote": "你师傅得当我是个正经押车的",
+      "why": "双喜落选后自己接下的活给白荻一个做工的机会；她只谈工钱和递货，没义务替人买礼物。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

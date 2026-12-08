@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/6df23b60ec9ed670aae8291313db69aaf191db794581e68e54df7fca240d91f8.json",
+  "assessment_sha256": "6df23b60ec9ed670aae8291313db69aaf191db794581e68e54df7fca240d91f8",
+  "attachments": {
+    "memory": "book/objects/c87d53c077748c9695234ceb926e8dae68d1b6b24f8d7299e2a6b2771de92869.md",
+    "plan": "book/objects/1a3749514913660c28e021907d13d096fecac03c78a28716e6e568530e05bea2.md",
+    "review": "book/objects/bb888e5c0c4cabbab8bb894f87b7ad5170562384caae068877da93557b9eeff6.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T07:30:19.479197+00:00",
+  "han_count": 8825,
+  "hashes": {
+    "memory": "c87d53c077748c9695234ceb926e8dae68d1b6b24f8d7299e2a6b2771de92869",
+    "plan": "1a3749514913660c28e021907d13d096fecac03c78a28716e6e568530e05bea2",
+    "review": "bb888e5c0c4cabbab8bb894f87b7ad5170562384caae068877da93557b9eeff6",
+    "text": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7"
+  },
+  "number": 30,
+  "previous_record_sha256": "2584b1f6a1e5403a315bfec492ddeca4e9d81f38db29edf72164a0fd05c4224d",
+  "request_id": "XS3-long-CH030-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH030_a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7.txt",
+  "text_sha256": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7",
+  "title": "车钱得自己挣"
+}

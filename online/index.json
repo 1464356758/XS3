@@ -236,15 +236,23 @@
       "sha256": "b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9",
       "text_path": "book/chapters/CH029_b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9.txt",
       "title": "三个人，两双手套"
+    },
+    {
+      "han_count": 8825,
+      "number": 30,
+      "publication_status": "unconfirmed",
+      "sha256": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7",
+      "text_path": "book/chapters/CH030_a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7.txt",
+      "title": "车钱得自己挣"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T06:33:45.242179+00:00",
+  "generated_at": "2026-12-08T07:30:19.479197+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 271696,
-    "adopted_chapters": 29,
+    "actual_han": 280521,
+    "adopted_chapters": 30,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -252,7 +260,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "97f047cc15ef4c7fd4a7d7c7b91e77a05bfad109888425bd30bfedea29d9a2b8"
+    "state_sha256": "61a91a70e4eeb3f8ecc326e59884930dac078435503c36958ef9b7ae8fb09489"
   },
   "task": {
     "label": "等待作者指令",
