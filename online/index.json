@@ -268,15 +268,23 @@
       "sha256": "2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada",
       "text_path": "book/chapters/CH033_2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada.txt",
       "title": "她听见也往前顶"
+    },
+    {
+      "han_count": 8951,
+      "number": 34,
+      "publication_status": "unconfirmed",
+      "sha256": "c74645adecdf5242e09a455104bab178d822642741f7dabecf224e22e29060da",
+      "text_path": "book/chapters/CH034_c74645adecdf5242e09a455104bab178d822642741f7dabecf224e22e29060da.txt",
+      "title": "还想再赢我一次吗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T12:19:35.722737+00:00",
+  "generated_at": "2026-12-08T16:08:58.022502+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 307580,
-    "adopted_chapters": 33,
+    "actual_han": 316531,
+    "adopted_chapters": 34,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -284,7 +292,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "36b630e3ad950fbb1259089c27554b0c73df66292a001583bd27914dd6be9fb5"
+    "state_sha256": "e2c5f9011eaad187b51770dd25a59d3ca2879feec6256afff9b4cc34dce779b0"
   },
   "task": {
     "label": "等待作者指令",

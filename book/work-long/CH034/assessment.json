@@ -1,0 +1,17 @@
+{
+  "assessed_at": "2026-12-08T16:08:57.797219+00:00",
+  "chapter": 34,
+  "decision": "ready",
+  "hashes": {
+    "memory": "b69d7f207fd224231e0fe621bb5965a763de57218e9419b99944d1cfc41d08d8",
+    "plan": "b4be54f62ef32e6e0d47eb8a7dfe79835ac0ac4a21fabd7e6d2f6aa1155ebed2",
+    "review": "8778ea8dc83da711a2dfe2bb0d494442ab6667ba9faba706a84e00b356efb7f6",
+    "text": "c74645adecdf5242e09a455104bab178d822642741f7dabecf224e22e29060da"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": null,
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
