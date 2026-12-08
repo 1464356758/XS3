@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/d01e683d5889253ad4691b450cad0f99afebea45c53d14a2bf398b74d5f621eb.json",
+  "assessment_sha256": "d01e683d5889253ad4691b450cad0f99afebea45c53d14a2bf398b74d5f621eb",
+  "attachments": {
+    "memory": "book/objects/864ff80c31c559eef66480e8a115bb5dbeb2ed97c6e8dce7bc223f80a3ceda6b.md",
+    "plan": "book/objects/9fe646adca583cf1973c43c8c80067c747be3e99da0e8e25f7fb9acbecba9fa6.md",
+    "review": "book/objects/1e52fec7a0747836a1760576cacddb0dd1a3902ee094d008654ec1ef3762ca89.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T00:18:33.522465+00:00",
+  "han_count": 9850,
+  "hashes": {
+    "memory": "864ff80c31c559eef66480e8a115bb5dbeb2ed97c6e8dce7bc223f80a3ceda6b",
+    "plan": "9fe646adca583cf1973c43c8c80067c747be3e99da0e8e25f7fb9acbecba9fa6",
+    "review": "1e52fec7a0747836a1760576cacddb0dd1a3902ee094d008654ec1ef3762ca89",
+    "text": "0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e"
+  },
+  "number": 27,
+  "previous_record_sha256": "bb321e98198b860dd09f76efb9344a1a117acad3a30f9bc2bc47f9ccaa675257",
+  "request_id": "XS3-long-CH027-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH027_0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e.txt",
+  "text_sha256": "0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e",
+  "title": "两张窄床"
+}

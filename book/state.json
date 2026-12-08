@@ -216,6 +216,17 @@
       "text_sha256": "31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec",
       "title": "袖箍有个活扣"
     },
+    "27": {
+      "frozen_at": "2026-12-08T00:18:33.522465+00:00",
+      "han_count": 9850,
+      "number": 27,
+      "record_path": "objects/27f84b55b01707e720a73fa140b1dbfb3f58cd90b4917d46a9f2c3fcdbc313b7.json",
+      "record_sha256": "27f84b55b01707e720a73fa140b1dbfb3f58cd90b4917d46a9f2c3fcdbc313b7",
+      "request_id": "XS3-long-CH027-handoff",
+      "text_path": "chapters/CH027_0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e.txt",
+      "text_sha256": "0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e",
+      "title": "两张窄床"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -299,10 +310,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 26,
+  "revision": 27,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-08T00:00:24.395101+00:00",
+  "updated_at": "2026-12-08T00:18:33.522465+00:00",
   "version": "7.0.1"
 }
