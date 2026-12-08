@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/1c1acc40885c1a70b90efdd62b8b3a169a2f49dcb173d80e856c52e61a757291.json",
+  "assessment_sha256": "1c1acc40885c1a70b90efdd62b8b3a169a2f49dcb173d80e856c52e61a757291",
+  "attachments": {
+    "memory": "book/objects/4cfcef9e8c80c501dba605e2a741c0ee036dd97c80d7385425ee490fea90bf15.md",
+    "plan": "book/objects/36c585d510b35e6db51fae0569962be62c2489cc0ef97396eebc33ba7685d90c.md",
+    "review": "book/objects/547b58a12cf92fa108ddf7499369170df02568a79547b287ec344ee0029dde50.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T11:10:09.742082+00:00",
+  "han_count": 8824,
+  "hashes": {
+    "memory": "4cfcef9e8c80c501dba605e2a741c0ee036dd97c80d7385425ee490fea90bf15",
+    "plan": "36c585d510b35e6db51fae0569962be62c2489cc0ef97396eebc33ba7685d90c",
+    "review": "547b58a12cf92fa108ddf7499369170df02568a79547b287ec344ee0029dde50",
+    "text": "9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315"
+  },
+  "number": 32,
+  "previous_record_sha256": "cb1189847ee87c9f6b25aed84c1664e33a708c223b283f58238869439ba481f9",
+  "request_id": "XS3-long-CH032-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH032_9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315.txt",
+  "text_sha256": "9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315",
+  "title": "把球往高处踢"
+}

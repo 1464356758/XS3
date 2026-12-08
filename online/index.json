@@ -252,15 +252,23 @@
       "sha256": "0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c",
       "text_path": "book/chapters/CH031_0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c.txt",
       "title": "里头还生着"
+    },
+    {
+      "han_count": 8824,
+      "number": 32,
+      "publication_status": "unconfirmed",
+      "sha256": "9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315",
+      "text_path": "book/chapters/CH032_9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315.txt",
+      "title": "把球往高处踢"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T10:37:55.503620+00:00",
+  "generated_at": "2026-12-08T11:10:09.742082+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 289559,
-    "adopted_chapters": 31,
+    "actual_han": 298383,
+    "adopted_chapters": 32,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -268,7 +276,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "b247d5143b6b1c6c4221dbc67c7c9767feb72563866576d977fcab8c09a4ed37"
+    "state_sha256": "3496e6550555bed67db0a8b8947464e34afa3aa1171f884324afbf24739dcf36"
   },
   "task": {
     "label": "等待作者指令",
