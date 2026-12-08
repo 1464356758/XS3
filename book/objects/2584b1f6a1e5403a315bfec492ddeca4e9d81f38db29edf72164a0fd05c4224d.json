@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/9936fee88e00d1d7c80b6ab86e0ad89da744884195ac07e032f5697ac1fe9a8c.json",
+  "assessment_sha256": "9936fee88e00d1d7c80b6ab86e0ad89da744884195ac07e032f5697ac1fe9a8c",
+  "attachments": {
+    "memory": "book/objects/7843e36f711dd0412c83b719bc6572adf7940b8ba9005b694db38b9356ba8694.md",
+    "plan": "book/objects/cc71976ac23c4a935f500295bd1dc3d4206caf69602350d44e8bc5181b67e154.md",
+    "review": "book/objects/81d1b31f4ae251b8050235c569efe743c3fb5bbc7fcfdf9c6ff229ca2c9dc784.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T06:33:45.242179+00:00",
+  "han_count": 9475,
+  "hashes": {
+    "memory": "7843e36f711dd0412c83b719bc6572adf7940b8ba9005b694db38b9356ba8694",
+    "plan": "cc71976ac23c4a935f500295bd1dc3d4206caf69602350d44e8bc5181b67e154",
+    "review": "81d1b31f4ae251b8050235c569efe743c3fb5bbc7fcfdf9c6ff229ca2c9dc784",
+    "text": "b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9"
+  },
+  "number": 29,
+  "previous_record_sha256": "858548e1cb657425febaf99c0634668f044892ecec22b92be27aedd6ebcb624f",
+  "request_id": "XS3-long-CH029-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH029_b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9.txt",
+  "text_sha256": "b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9",
+  "title": "三个人，两双手套"
+}

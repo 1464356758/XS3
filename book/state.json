@@ -238,6 +238,17 @@
       "text_sha256": "3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b",
       "title": "哨子能换钱吗"
     },
+    "29": {
+      "frozen_at": "2026-12-08T06:33:45.242179+00:00",
+      "han_count": 9475,
+      "number": 29,
+      "record_path": "objects/2584b1f6a1e5403a315bfec492ddeca4e9d81f38db29edf72164a0fd05c4224d.json",
+      "record_sha256": "2584b1f6a1e5403a315bfec492ddeca4e9d81f38db29edf72164a0fd05c4224d",
+      "request_id": "XS3-long-CH029-handoff",
+      "text_path": "chapters/CH029_b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9.txt",
+      "text_sha256": "b57100e47a2a56da1745b92bb1972bcc6d3bef1a6054ad41b4a295b6deace1c9",
+      "title": "三个人，两双手套"
+    },
     "3": {
       "frozen_at": "2026-12-02T05:52:19.784004+00:00",
       "han_count": 9948,
@@ -321,10 +332,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 28,
+  "revision": 29,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-08T05:53:57.879961+00:00",
+  "updated_at": "2026-12-08T06:33:45.242179+00:00",
   "version": "7.0.1"
 }
