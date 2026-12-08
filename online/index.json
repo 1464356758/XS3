@@ -244,15 +244,23 @@
       "sha256": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7",
       "text_path": "book/chapters/CH030_a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7.txt",
       "title": "车钱得自己挣"
+    },
+    {
+      "han_count": 9038,
+      "number": 31,
+      "publication_status": "unconfirmed",
+      "sha256": "0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c",
+      "text_path": "book/chapters/CH031_0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c.txt",
+      "title": "里头还生着"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T07:30:19.479197+00:00",
+  "generated_at": "2026-12-08T10:37:55.503620+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 280521,
-    "adopted_chapters": 30,
+    "actual_han": 289559,
+    "adopted_chapters": 31,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -260,7 +268,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "61a91a70e4eeb3f8ecc326e59884930dac078435503c36958ef9b7ae8fb09489"
+    "state_sha256": "b247d5143b6b1c6c4221dbc67c7c9767feb72563866576d977fcab8c09a4ed37"
   },
   "task": {
     "label": "等待作者指令",

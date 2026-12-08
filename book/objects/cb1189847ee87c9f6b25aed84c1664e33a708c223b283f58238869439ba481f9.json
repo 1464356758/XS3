@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/f07db91564e79f5cd2c9d9d585d4a38938ea675cb1d6c01e1503f2694c076661.json",
+  "assessment_sha256": "f07db91564e79f5cd2c9d9d585d4a38938ea675cb1d6c01e1503f2694c076661",
+  "attachments": {
+    "memory": "book/objects/ea9b9bb5023bf3dac945f42897c06072b5209857360dec678fa71e0526ad66a1.md",
+    "plan": "book/objects/a16f3c0ae37016e97124500ebd505c9f81d12f3cb424f57944a19138f7d4d123.md",
+    "review": "book/objects/1c22289d4b7654369ad3eed72190e68e66163a3fcb7817060919f820ea70c66b.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T10:37:55.503620+00:00",
+  "han_count": 9038,
+  "hashes": {
+    "memory": "ea9b9bb5023bf3dac945f42897c06072b5209857360dec678fa71e0526ad66a1",
+    "plan": "a16f3c0ae37016e97124500ebd505c9f81d12f3cb424f57944a19138f7d4d123",
+    "review": "1c22289d4b7654369ad3eed72190e68e66163a3fcb7817060919f820ea70c66b",
+    "text": "0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c"
+  },
+  "number": 31,
+  "previous_record_sha256": "47de526871714facaa9ec47140c0ab7f2dafdd95c52bbb7375ffa25866128e99",
+  "request_id": "XS3-long-CH031-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH031_0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c.txt",
+  "text_sha256": "0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c",
+  "title": "里头还生着"
+}

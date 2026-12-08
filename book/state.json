@@ -271,6 +271,17 @@
       "text_sha256": "a8f2fa1cacb50962df332c19cd4f244984de73a92f7f7eedf61910decb89c0e7",
       "title": "车钱得自己挣"
     },
+    "31": {
+      "frozen_at": "2026-12-08T10:37:55.503620+00:00",
+      "han_count": 9038,
+      "number": 31,
+      "record_path": "objects/cb1189847ee87c9f6b25aed84c1664e33a708c223b283f58238869439ba481f9.json",
+      "record_sha256": "cb1189847ee87c9f6b25aed84c1664e33a708c223b283f58238869439ba481f9",
+      "request_id": "XS3-long-CH031-handoff",
+      "text_path": "chapters/CH031_0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c.txt",
+      "text_sha256": "0d7b2d821bb55fb3f7dea9ca6661f1ccf4e1e5cc5e76cd75760d22e65ff1f65c",
+      "title": "里头还生着"
+    },
     "4": {
       "frozen_at": "2026-12-02T07:14:24.242054+00:00",
       "han_count": 9750,
@@ -343,10 +354,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 30,
+  "revision": 31,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-08T07:30:19.479197+00:00",
+  "updated_at": "2026-12-08T10:37:55.503620+00:00",
   "version": "7.0.1"
 }
