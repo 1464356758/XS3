@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/6e7a8f183eadba79675b1a40383dae51dbef49cdf333efe667f8bea39bf6b6e1.json",
+  "assessment_sha256": "6e7a8f183eadba79675b1a40383dae51dbef49cdf333efe667f8bea39bf6b6e1",
+  "attachments": {
+    "memory": "book/objects/542ce0684e49492f39a37257b954afc33616ca6311fd05d3b8340418b4a68cd7.md",
+    "plan": "book/objects/5103a16fbfc71d59135c9903be77e9dbab11fceb6eba1780db821953f271745a.md",
+    "review": "book/objects/5cda7453c0e36983e7eda16ef0095d6e54d610378e62c2faabcb7e83c701036e.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T05:53:57.879961+00:00",
+  "han_count": 9012,
+  "hashes": {
+    "memory": "542ce0684e49492f39a37257b954afc33616ca6311fd05d3b8340418b4a68cd7",
+    "plan": "5103a16fbfc71d59135c9903be77e9dbab11fceb6eba1780db821953f271745a",
+    "review": "5cda7453c0e36983e7eda16ef0095d6e54d610378e62c2faabcb7e83c701036e",
+    "text": "3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b"
+  },
+  "number": 28,
+  "previous_record_sha256": "27f84b55b01707e720a73fa140b1dbfb3f58cd90b4917d46a9f2c3fcdbc313b7",
+  "request_id": "XS3-long-CH028-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH028_3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b.txt",
+  "text_sha256": "3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b",
+  "title": "哨子能换钱吗"
+}

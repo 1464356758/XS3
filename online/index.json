@@ -220,15 +220,23 @@
       "sha256": "0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e",
       "text_path": "book/chapters/CH027_0daac7eba0f04763be681b7e83d1081a6c4cf3a7a22a9756f512620a5549da4e.txt",
       "title": "两张窄床"
+    },
+    {
+      "han_count": 9012,
+      "number": 28,
+      "publication_status": "unconfirmed",
+      "sha256": "3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b",
+      "text_path": "book/chapters/CH028_3bd0e1e87ddb79dcf480fa1cc330008b605b7c5f131d14b55eb7d8c2b9c8713b.txt",
+      "title": "哨子能换钱吗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T00:18:33.522465+00:00",
+  "generated_at": "2026-12-08T05:53:57.879961+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 253209,
-    "adopted_chapters": 27,
+    "actual_han": 262221,
+    "adopted_chapters": 28,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -236,7 +244,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "9523ca12d4950f9ecf8684492e3a7b04af74569f6ff65eeb879954967305dceb"
+    "state_sha256": "4a9958a429efbd783f1200d9d0dd8a3e18f400ad9a11959e75248868fa7e878a"
   },
   "task": {
     "label": "等待作者指令",
