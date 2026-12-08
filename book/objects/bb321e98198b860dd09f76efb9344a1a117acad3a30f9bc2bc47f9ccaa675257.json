@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/8b8e63584e2d25af0939bce7a284160b8663d294ed462253a23c63f43c5025e6.json",
+  "assessment_sha256": "8b8e63584e2d25af0939bce7a284160b8663d294ed462253a23c63f43c5025e6",
+  "attachments": {
+    "memory": "book/objects/95b90817a8b6a443c44944c6ccc16573f6c3c87f14fa365b38ea6d68cc200fba.md",
+    "plan": "book/objects/794ccc19ad99809bb9cde8e7f597adc2642c0c299f9057cdd3dd6430607661e5.md",
+    "review": "book/objects/9ea74dd4ffebb7594daf0fe32d6e9ded56b3511f5708ccdcaaf03f6622ca09c8.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T00:00:24.395101+00:00",
+  "han_count": 9843,
+  "hashes": {
+    "memory": "95b90817a8b6a443c44944c6ccc16573f6c3c87f14fa365b38ea6d68cc200fba",
+    "plan": "794ccc19ad99809bb9cde8e7f597adc2642c0c299f9057cdd3dd6430607661e5",
+    "review": "9ea74dd4ffebb7594daf0fe32d6e9ded56b3511f5708ccdcaaf03f6622ca09c8",
+    "text": "31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec"
+  },
+  "number": 26,
+  "previous_record_sha256": "65681e32d994043919391d59b9e62d02db06c555c1a13d6678e995151d4d3e27",
+  "request_id": "XS3-long-CH026-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH026_31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec.txt",
+  "text_sha256": "31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec",
+  "title": "袖箍有个活扣"
+}

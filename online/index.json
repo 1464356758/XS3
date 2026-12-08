@@ -204,15 +204,23 @@
       "sha256": "81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171",
       "text_path": "book/chapters/CH025_81d3f21ea4dcdd9be862bebc3ccbd303c518ee120f5fd2b4bbc70cf52bf6b171.txt",
       "title": "先过这道门"
+    },
+    {
+      "han_count": 9843,
+      "number": 26,
+      "publication_status": "unconfirmed",
+      "sha256": "31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec",
+      "text_path": "book/chapters/CH026_31edb6cd6e81862343d5bc1f72f01954d7683a10d175d466c654cb6364bc92ec.txt",
+      "title": "袖箍有个活扣"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-07T23:18:48.335962+00:00",
+  "generated_at": "2026-12-08T00:00:24.395101+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 233516,
-    "adopted_chapters": 25,
+    "actual_han": 243359,
+    "adopted_chapters": 26,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -220,7 +228,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "8b156e2a52dc75de2b2f80b5538b9d7a372bfbb49b1ceb3714b999b14e345c56"
+    "state_sha256": "efd9e1398e57000b1d9cbf76ae6a37f1c22a6de93807e97901ddbff180e7ee6b"
   },
   "task": {
     "label": "等待作者指令",
