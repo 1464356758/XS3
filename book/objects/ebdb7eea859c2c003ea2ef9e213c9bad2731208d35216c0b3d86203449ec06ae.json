@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/f6c0c5386f25fcc32ec2fa6beb75485a2e37d475d8a5af4d40d013400dfcf2f6.json",
+  "assessment_sha256": "f6c0c5386f25fcc32ec2fa6beb75485a2e37d475d8a5af4d40d013400dfcf2f6",
+  "attachments": {
+    "memory": "book/objects/c93a734bab59001300f0d1623192ae98c4d1fc1e8ffc9ea9150cc0f54e7ae77b.md",
+    "plan": "book/objects/abc10064dd3114d8faf17fd2808920cc339e88ee57ed5b58d20323dce35c6dce.md",
+    "review": "book/objects/dead0f86b1742bd446834853419fbed8e4da70c72b5bff4be647ca9259e863a2.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-08T12:19:35.722737+00:00",
+  "han_count": 9197,
+  "hashes": {
+    "memory": "c93a734bab59001300f0d1623192ae98c4d1fc1e8ffc9ea9150cc0f54e7ae77b",
+    "plan": "abc10064dd3114d8faf17fd2808920cc339e88ee57ed5b58d20323dce35c6dce",
+    "review": "dead0f86b1742bd446834853419fbed8e4da70c72b5bff4be647ca9259e863a2",
+    "text": "2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada"
+  },
+  "number": 33,
+  "previous_record_sha256": "1fba91b1aa9e338d2a410a3f51f82aec9d767d52c7645c4a58845b46ddde8365",
+  "request_id": "XS3-long-CH033-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH033_2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada.txt",
+  "text_sha256": "2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada",
+  "title": "她听见也往前顶"
+}

@@ -260,15 +260,23 @@
       "sha256": "9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315",
       "text_path": "book/chapters/CH032_9b8560883263691dc79e9ad6889b60ba9bfb6dca8deba296a57efcd538178315.txt",
       "title": "把球往高处踢"
+    },
+    {
+      "han_count": 9197,
+      "number": 33,
+      "publication_status": "unconfirmed",
+      "sha256": "2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada",
+      "text_path": "book/chapters/CH033_2b3b4da8a7dfd47d6db73081ba943c87e2b66f216f785e4a2f59e7798088cada.txt",
+      "title": "她听见也往前顶"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T11:10:09.742082+00:00",
+  "generated_at": "2026-12-08T12:19:35.722737+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 298383,
-    "adopted_chapters": 32,
+    "actual_han": 307580,
+    "adopted_chapters": 33,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -276,7 +284,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "3496e6550555bed67db0a8b8947464e34afa3aa1171f884324afbf24739dcf36"
+    "state_sha256": "36b630e3ad950fbb1259089c27554b0c73df66292a001583bd27914dd6be9fb5"
   },
   "task": {
     "label": "等待作者指令",
