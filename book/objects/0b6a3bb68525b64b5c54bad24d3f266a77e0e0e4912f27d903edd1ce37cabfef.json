@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-08T23:23:52.254198+00:00",
+  "chapter": 35,
+  "decision": "ready",
+  "hashes": {
+    "memory": "d6f8b7c7b81a4ec8a777695ed09da3fcd734d75c449cd40c3369e7332e7b274d",
+    "plan": "db97c4268c60f9480470bbeaa041f30cf21f45437deb339e9e6c8b77d6d2d22c",
+    "review": "6bc9b4e838f31968eacb7ea87cf9783cfd02715745ce1833700f352ba6e33359",
+    "text": "b4a8d7e25ace4e51b31eb612edf7f3a83477bb7df8a8c04f6f36861fafcda542"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "我碰着你没有？",
+      "why": "删掉落在发梢的鞋带，让秀秀一开口先确认有没有撞疼她，再亲口说出自己本想打哪个空当。"
+    },
+    "next": "小芹守住了队友的近角，遇上新蒲真正的前锋，还敢把那半步让出去吗？",
+    "payoff": {
+      "quote": "半决赛，小芹守。",
+      "why": "两个都想上，场上两次回做有不同结果，桂兰当面点出唯一的首发。"
+    },
+    "previous": {
+      "quote": "这个现在不告诉你。",
+      "why": "上章小芹留到对抗时才肯亮的办法，在汤梨转身时兑现。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
