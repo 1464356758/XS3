@@ -337,6 +337,17 @@
       "text_sha256": "f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453",
       "title": "从你手边漏过去"
     },
+    "37": {
+      "frozen_at": "2026-12-09T01:40:46.552447+00:00",
+      "han_count": 8746,
+      "number": 37,
+      "record_path": "objects/20b86238007c7fcd22f8fe98896faca464939c809eea680fefe128dd05bcd39c.json",
+      "record_sha256": "20b86238007c7fcd22f8fe98896faca464939c809eea680fefe128dd05bcd39c",
+      "request_id": "XS3-long-CH037-handoff",
+      "text_path": "chapters/CH037_b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500.txt",
+      "text_sha256": "b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500",
+      "title": "六个礼拜吃谁的饭"
+    },
     "4": {
       "frozen_at": "2026-12-02T07:14:24.242054+00:00",
       "han_count": 9750,
@@ -409,10 +420,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 36,
+  "revision": 37,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-09T00:33:17.749679+00:00",
+  "updated_at": "2026-12-09T01:40:46.552447+00:00",
   "version": "7.0.1"
 }

@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c8e52f980b9c63696da143962a212715a7db4cb28c72f3b25897bf2db83b553b.json",
+  "assessment_sha256": "c8e52f980b9c63696da143962a212715a7db4cb28c72f3b25897bf2db83b553b",
+  "attachments": {
+    "memory": "book/objects/a818c594206e07d852afb594a009e1c44835175ccf817267dc6422a2ef4ed1d3.md",
+    "plan": "book/objects/a005fc4f13a63aab548542a1667cc3658c70b000a5d847c9c19a8da2a47a1858.md",
+    "review": "book/objects/92b08fe57c305fbf046f61c4d2cde13f9d7b4a16ea6ac3647dce794eca5b321a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-09T01:40:46.552447+00:00",
+  "han_count": 8746,
+  "hashes": {
+    "memory": "a818c594206e07d852afb594a009e1c44835175ccf817267dc6422a2ef4ed1d3",
+    "plan": "a005fc4f13a63aab548542a1667cc3658c70b000a5d847c9c19a8da2a47a1858",
+    "review": "92b08fe57c305fbf046f61c4d2cde13f9d7b4a16ea6ac3647dce794eca5b321a",
+    "text": "b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500"
+  },
+  "number": 37,
+  "previous_record_sha256": "f1f41a4e91fc3ad6d5966ff6735839ad2fdd6ba7ab56556b31a736031b8c66a3",
+  "request_id": "XS3-long-CH037-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH037_b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500.txt",
+  "text_sha256": "b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500",
+  "title": "六个礼拜吃谁的饭"
+}
