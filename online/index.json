@@ -284,15 +284,23 @@
       "sha256": "b4a8d7e25ace4e51b31eb612edf7f3a83477bb7df8a8c04f6f36861fafcda542",
       "text_path": "book/chapters/CH035_b4a8d7e25ace4e51b31eb612edf7f3a83477bb7df8a8c04f6f36861fafcda542.txt",
       "title": "她从门里走出来"
+    },
+    {
+      "han_count": 8950,
+      "number": 36,
+      "publication_status": "unconfirmed",
+      "sha256": "f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453",
+      "text_path": "book/chapters/CH036_f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453.txt",
+      "title": "从你手边漏过去"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-08T23:23:52.459107+00:00",
+  "generated_at": "2026-12-09T00:33:17.749679+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 324915,
-    "adopted_chapters": 35,
+    "actual_han": 333865,
+    "adopted_chapters": 36,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -300,7 +308,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "429b17e6a35a335a796b9e018d42f083d3e0fc2d955f32223dcc49ca479eda57"
+    "state_sha256": "c90e3b1878a9025404f04e7733413559b793c40a3543ee572e2328ab58a5549a"
   },
   "task": {
     "label": "等待作者指令",

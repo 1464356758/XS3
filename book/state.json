@@ -326,6 +326,17 @@
       "text_sha256": "b4a8d7e25ace4e51b31eb612edf7f3a83477bb7df8a8c04f6f36861fafcda542",
       "title": "她从门里走出来"
     },
+    "36": {
+      "frozen_at": "2026-12-09T00:33:17.749679+00:00",
+      "han_count": 8950,
+      "number": 36,
+      "record_path": "objects/f1f41a4e91fc3ad6d5966ff6735839ad2fdd6ba7ab56556b31a736031b8c66a3.json",
+      "record_sha256": "f1f41a4e91fc3ad6d5966ff6735839ad2fdd6ba7ab56556b31a736031b8c66a3",
+      "request_id": "XS3-long-CH036-handoff",
+      "text_path": "chapters/CH036_f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453.txt",
+      "text_sha256": "f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453",
+      "title": "从你手边漏过去"
+    },
     "4": {
       "frozen_at": "2026-12-02T07:14:24.242054+00:00",
       "han_count": 9750,
@@ -398,10 +409,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 35,
+  "revision": 36,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-08T23:23:52.459107+00:00",
+  "updated_at": "2026-12-09T00:33:17.749679+00:00",
   "version": "7.0.1"
 }

@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/eaee5078cd40255ae8a81ed0f22e8e629245f9b1f1108cf13a4c139c5c12e31f.json",
+  "assessment_sha256": "eaee5078cd40255ae8a81ed0f22e8e629245f9b1f1108cf13a4c139c5c12e31f",
+  "attachments": {
+    "memory": "book/objects/8336fb5a533e25a065ab65b0763ef296bbf3c57859af4af72d1395e13f28cb27.md",
+    "plan": "book/objects/97c2cdbea028a82bca5481edb17c5062442db32875955127e46542ac82798b30.md",
+    "review": "book/objects/3408e695f876b4890b55815a423ae2b12e7c2b7adf0ea45d7437291b5a805ea6.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-09T00:33:17.749679+00:00",
+  "han_count": 8950,
+  "hashes": {
+    "memory": "8336fb5a533e25a065ab65b0763ef296bbf3c57859af4af72d1395e13f28cb27",
+    "plan": "97c2cdbea028a82bca5481edb17c5062442db32875955127e46542ac82798b30",
+    "review": "3408e695f876b4890b55815a423ae2b12e7c2b7adf0ea45d7437291b5a805ea6",
+    "text": "f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453"
+  },
+  "number": 36,
+  "previous_record_sha256": "cdc9fe2d60a8af1e88c0fb2aeb80c1977a6954ad5b7c0af817ef884bb3dd4fd5",
+  "request_id": "XS3-long-CH036-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH036_f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453.txt",
+  "text_sha256": "f11075f5f7a0d5470c195879d83ce8a967bcf433ec9e5fdbb9d2c1548c13d453",
+  "title": "从你手边漏过去"
+}
