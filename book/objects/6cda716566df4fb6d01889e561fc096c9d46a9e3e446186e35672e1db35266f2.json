@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/376ac29925d7bcabe43d6dc6e103786ad33142f7a39d7852a3a2abb33aa8473f.json",
+  "assessment_sha256": "376ac29925d7bcabe43d6dc6e103786ad33142f7a39d7852a3a2abb33aa8473f",
+  "attachments": {
+    "memory": "book/objects/44c47814848ff5750ec357647b2400427352c6ff69dfe1e36a02354117f6c82e.md",
+    "plan": "book/objects/5067551ce8947a7647afe42ab24266c50d11f77abd748f911b91046f517feebc.md",
+    "review": "book/objects/927113c23755f2f773032bed84b5925a6442233145938c0a4e7510548a7849da.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-09T02:28:49.629175+00:00",
+  "han_count": 9295,
+  "hashes": {
+    "memory": "44c47814848ff5750ec357647b2400427352c6ff69dfe1e36a02354117f6c82e",
+    "plan": "5067551ce8947a7647afe42ab24266c50d11f77abd748f911b91046f517feebc",
+    "review": "927113c23755f2f773032bed84b5925a6442233145938c0a4e7510548a7849da",
+    "text": "ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0"
+  },
+  "number": 38,
+  "previous_record_sha256": "20b86238007c7fcd22f8fe98896faca464939c809eea680fefe128dd05bcd39c",
+  "request_id": "XS3-long-CH038-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH038_ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0.txt",
+  "text_sha256": "ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0",
+  "title": "给后来的人听"
+}

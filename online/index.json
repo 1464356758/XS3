@@ -300,15 +300,23 @@
       "sha256": "b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500",
       "text_path": "book/chapters/CH037_b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500.txt",
       "title": "六个礼拜吃谁的饭"
+    },
+    {
+      "han_count": 9295,
+      "number": 38,
+      "publication_status": "unconfirmed",
+      "sha256": "ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0",
+      "text_path": "book/chapters/CH038_ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0.txt",
+      "title": "给后来的人听"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-09T01:40:46.552447+00:00",
+  "generated_at": "2026-12-09T02:28:49.629175+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 342611,
-    "adopted_chapters": 37,
+    "actual_han": 351906,
+    "adopted_chapters": 38,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -316,7 +324,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "46d24e6cdfccdb1aa91e879ef4ba974bb429c029307be30411a7b12caef23959"
+    "state_sha256": "4ebaac5beae4c473af4f6338562930c4274651e468e8a0a9371c7d50500a69b2"
   },
   "task": {
     "label": "等待作者指令",

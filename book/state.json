@@ -348,6 +348,17 @@
       "text_sha256": "b9d2b93d844f222c1ed0b0d3286d9f5b666ca621abb43c7746e7ff4177a62500",
       "title": "六个礼拜吃谁的饭"
     },
+    "38": {
+      "frozen_at": "2026-12-09T02:28:49.629175+00:00",
+      "han_count": 9295,
+      "number": 38,
+      "record_path": "objects/6cda716566df4fb6d01889e561fc096c9d46a9e3e446186e35672e1db35266f2.json",
+      "record_sha256": "6cda716566df4fb6d01889e561fc096c9d46a9e3e446186e35672e1db35266f2",
+      "request_id": "XS3-long-CH038-handoff",
+      "text_path": "chapters/CH038_ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0.txt",
+      "text_sha256": "ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0",
+      "title": "给后来的人听"
+    },
     "4": {
       "frozen_at": "2026-12-02T07:14:24.242054+00:00",
       "han_count": 9750,
@@ -420,10 +431,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 37,
+  "revision": 38,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-09T01:40:46.552447+00:00",
+  "updated_at": "2026-12-09T02:28:49.629175+00:00",
   "version": "7.0.1"
 }
