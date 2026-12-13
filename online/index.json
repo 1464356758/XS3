@@ -308,15 +308,23 @@
       "sha256": "ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0",
       "text_path": "book/chapters/CH038_ddd8d84bcedb060b7890bfad220f0f2d059b17554796828b030f1d1b802a1cb0.txt",
       "title": "给后来的人听"
+    },
+    {
+      "han_count": 8376,
+      "number": 39,
+      "publication_status": "unconfirmed",
+      "sha256": "58f708e983587377bedca3f889a4623ce8a96b7ad7ed08c0309a5670ba4b3f7e",
+      "text_path": "book/chapters/CH039_58f708e983587377bedca3f889a4623ce8a96b7ad7ed08c0309a5670ba4b3f7e.txt",
+      "title": "那我先算你"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-09T02:28:49.629175+00:00",
+  "generated_at": "2026-12-13T14:07:52.466959+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 351906,
-    "adopted_chapters": 38,
+    "actual_han": 360282,
+    "adopted_chapters": 39,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -324,7 +332,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "4ebaac5beae4c473af4f6338562930c4274651e468e8a0a9371c7d50500a69b2"
+    "state_sha256": "e04a7dc87e9c421b51ecc79c6432efe6c54ff00a37e8d1de4023e798b8c73a7e"
   },
   "task": {
     "label": "等待作者指令",
