@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/f63ed3d2829b5eac1889f9d4960224815fbb37b32058ea30d19965d0b5681b66.json",
+  "assessment_sha256": "f63ed3d2829b5eac1889f9d4960224815fbb37b32058ea30d19965d0b5681b66",
+  "attachments": {
+    "memory": "book/objects/8239dc18bc8ed657c063f029fff97b3ebc0a40bcd4d082b6305b2a8d60da09d5.md",
+    "plan": "book/objects/fb32224daa470bf7ddcbd2fd6fa8e313cb1fcb1a6f69c298fee944f932bf69d7.md",
+    "review": "book/objects/086a431dc4886be022840ae69ab9c7aaa990c55a4a747a2c6b5df35bc386c825.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-13T14:19:02.084184+00:00",
+  "han_count": 8745,
+  "hashes": {
+    "memory": "8239dc18bc8ed657c063f029fff97b3ebc0a40bcd4d082b6305b2a8d60da09d5",
+    "plan": "fb32224daa470bf7ddcbd2fd6fa8e313cb1fcb1a6f69c298fee944f932bf69d7",
+    "review": "086a431dc4886be022840ae69ab9c7aaa990c55a4a747a2c6b5df35bc386c825",
+    "text": "f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d"
+  },
+  "number": 40,
+  "previous_record_sha256": "b453931d8d40ecea90640fd101d250d6c207339e897543131d71eb9eabdd21ba",
+  "request_id": "XS3-long-CH040-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH040_f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d.txt",
+  "text_sha256": "f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d",
+  "title": "把床挪开"
+}

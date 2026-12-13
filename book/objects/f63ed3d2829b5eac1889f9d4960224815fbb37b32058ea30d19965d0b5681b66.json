@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-13T14:19:01.833322+00:00",
+  "chapter": 40,
+  "decision": "ready",
+  "hashes": {
+    "memory": "8239dc18bc8ed657c063f029fff97b3ebc0a40bcd4d082b6305b2a8d60da09d5",
+    "plan": "fb32224daa470bf7ddcbd2fd6fa8e313cb1fcb1a6f69c298fee944f932bf69d7",
+    "review": "086a431dc4886be022840ae69ab9c7aaa990c55a4a747a2c6b5df35bc386c825",
+    "text": "f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "我收起来。我今晚就走。",
+      "why": "白荻抢着搬走容易变成等人挽留。把折床铁撑脱槽的动作接到小芹护手，留给她亲口说要分开的究竟是什么。"
+    },
+    "next": "明早在去见桂兰前，白荻怎么向小芹解释她亲手锉过的铁哨为什么又旧了三十年？",
+    "payoff": {
+      "quote": "我也管不住我自己的脚。都挪开，行了吧？",
+      "why": "两个人都曾下意识往对方身上取暖，小芹亲手移开了床，去姐姐那里睡。白荻半夜才发现自己也在找那点暖意。"
+    },
+    "previous": {
+      "quote": "她想歇这场。",
+      "why": "桂兰再次确认后白荻仍替小芹退出，代价是师傅许下的一个半小时白等了，次日无法照样凑齐队友。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
