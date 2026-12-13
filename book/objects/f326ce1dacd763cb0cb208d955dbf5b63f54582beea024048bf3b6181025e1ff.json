@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/284ec0bac3deb0045750ba14da55ddd36271ac4aae0bc323cf442cec19accae7.json",
+  "assessment_sha256": "284ec0bac3deb0045750ba14da55ddd36271ac4aae0bc323cf442cec19accae7",
+  "attachments": {
+    "memory": "book/objects/6ab7897f5c74f6a2d6ee3c4a77b8a9a6fffb5f5ec974c932a673fee7ba53f8b0.md",
+    "plan": "book/objects/4202919fbf8694b336827e64b9d824b2eaf84a92b5551a809f75ebcfc516b05c.md",
+    "review": "book/objects/25571e2b6412215c7b7d700dd3de4b4ca7b4f14fdecd433b32dad653afbc6dfe.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-13T16:04:49.211126+00:00",
+  "han_count": 9213,
+  "hashes": {
+    "memory": "6ab7897f5c74f6a2d6ee3c4a77b8a9a6fffb5f5ec974c932a673fee7ba53f8b0",
+    "plan": "4202919fbf8694b336827e64b9d824b2eaf84a92b5551a809f75ebcfc516b05c",
+    "review": "25571e2b6412215c7b7d700dd3de4b4ca7b4f14fdecd433b32dad653afbc6dfe",
+    "text": "a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba"
+  },
+  "number": 42,
+  "previous_record_sha256": "2589903f45d40fac7efdcb071458be1fcc9db4a516f1401723b8a956c9f4fa93",
+  "request_id": "XS3-long-CH042-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH042_a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba.txt",
+  "text_sha256": "a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba",
+  "title": "这句话我收回来"
+}
