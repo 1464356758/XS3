@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/0e8ea32871301998bd0a82448986a61246776d8defa435016503cbe827d59cff.json",
+  "assessment_sha256": "0e8ea32871301998bd0a82448986a61246776d8defa435016503cbe827d59cff",
+  "attachments": {
+    "memory": "book/objects/fea012b79517f40c70b542726bb2f840f134251200e0c3f0e39dbb9a5a7b68e1.md",
+    "plan": "book/objects/44e83a8422b47f6c3f8963d733c21503f539a826216d44391e85fb117b7c15a7.md",
+    "review": "book/objects/f0bc813c3f59d2ab399825e098c58da356fafb7629270bfc22a53dc2af6dd1c4.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-13T15:08:10.240725+00:00",
+  "han_count": 9237,
+  "hashes": {
+    "memory": "fea012b79517f40c70b542726bb2f840f134251200e0c3f0e39dbb9a5a7b68e1",
+    "plan": "44e83a8422b47f6c3f8963d733c21503f539a826216d44391e85fb117b7c15a7",
+    "review": "f0bc813c3f59d2ab399825e098c58da356fafb7629270bfc22a53dc2af6dd1c4",
+    "text": "4005d057232264da0d5313da64a6135df08669445c4fbcd2d9ecd86b50eb6a24"
+  },
+  "number": 41,
+  "previous_record_sha256": "5e540e0a3deadbce710101ec79a6ffe94ec9cf235d5e9313d6e847def3b06596",
+  "request_id": "XS3-long-CH041-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH041_4005d057232264da0d5313da64a6135df08669445c4fbcd2d9ecd86b50eb6a24.txt",
+  "text_sha256": "4005d057232264da0d5313da64a6135df08669445c4fbcd2d9ecd86b50eb6a24",
+  "title": "妈，我是白荻"
+}

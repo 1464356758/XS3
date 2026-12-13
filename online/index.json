@@ -324,15 +324,23 @@
       "sha256": "f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d",
       "text_path": "book/chapters/CH040_f481143f32db4f255f9f2978f34b47c1b6b4341ab0dbe3d9de997e3f0163c29d.txt",
       "title": "把床挪开"
+    },
+    {
+      "han_count": 9237,
+      "number": 41,
+      "publication_status": "unconfirmed",
+      "sha256": "4005d057232264da0d5313da64a6135df08669445c4fbcd2d9ecd86b50eb6a24",
+      "text_path": "book/chapters/CH041_4005d057232264da0d5313da64a6135df08669445c4fbcd2d9ecd86b50eb6a24.txt",
+      "title": "妈，我是白荻"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-13T14:19:02.084184+00:00",
+  "generated_at": "2026-12-13T15:08:10.240725+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 369027,
-    "adopted_chapters": 40,
+    "actual_han": 378264,
+    "adopted_chapters": 41,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -340,7 +348,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "3b453aceec348d1f5462c905be1f2a565d647448ac36db8130edcb56554e8ccf"
+    "state_sha256": "cd45a62e90c6b5b0bd47583023f4295a9cbe8ba135d7a103c0ba9ebf35368c92"
   },
   "task": {
     "label": "等待作者指令",
