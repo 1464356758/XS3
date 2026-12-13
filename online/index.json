@@ -340,15 +340,23 @@
       "sha256": "a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba",
       "text_path": "book/chapters/CH042_a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba.txt",
       "title": "这句话我收回来"
+    },
+    {
+      "han_count": 9427,
+      "number": 43,
+      "publication_status": "unconfirmed",
+      "sha256": "5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62",
+      "text_path": "book/chapters/CH043_5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62.txt",
+      "title": "亚军那一面"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-13T16:04:49.211126+00:00",
+  "generated_at": "2026-12-13T23:38:24.722443+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 387477,
-    "adopted_chapters": 42,
+    "actual_han": 396904,
+    "adopted_chapters": 43,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -356,7 +364,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "bf474dd3da1f3f8424a5ad085e4c2dfc8f00fbb3e9c6afe7a4403d4fee6f32b8"
+    "state_sha256": "cbc8e8aa3919739720eda4828bb1dcc4a7381cb7b028f40a0a5c16e1bb4ded5b"
   },
   "task": {
     "label": "等待作者指令",

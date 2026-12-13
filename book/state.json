@@ -414,6 +414,17 @@
       "text_sha256": "a541d1085366be9bdffbd3bc992d1ebb198c88b621323b375c1b90ab2d3417ba",
       "title": "这句话我收回来"
     },
+    "43": {
+      "frozen_at": "2026-12-13T23:38:24.722443+00:00",
+      "han_count": 9427,
+      "number": 43,
+      "record_path": "objects/260ae7d9a7c380442cba20b74eb47f2646b5ddec99e4c7531ec8ee70dd16b923.json",
+      "record_sha256": "260ae7d9a7c380442cba20b74eb47f2646b5ddec99e4c7531ec8ee70dd16b923",
+      "request_id": "XS3-long-CH043-handoff",
+      "text_path": "chapters/CH043_5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62.txt",
+      "text_sha256": "5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62",
+      "title": "亚军那一面"
+    },
     "5": {
       "frozen_at": "2026-12-02T13:36:51.129610+00:00",
       "han_count": 9442,
@@ -475,10 +486,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 42,
+  "revision": 43,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-13T16:04:49.211126+00:00",
+  "updated_at": "2026-12-13T23:38:24.722443+00:00",
   "version": "7.0.1"
 }

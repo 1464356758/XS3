@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/3eef5b8f23c3f79c6028423dad9f2f3e0f2e91d86e6cf784c942873e88713514.json",
+  "assessment_sha256": "3eef5b8f23c3f79c6028423dad9f2f3e0f2e91d86e6cf784c942873e88713514",
+  "attachments": {
+    "memory": "book/objects/eab50a261cc6b554555e85fac04bd5a7b41654e6f11d7ff38c2e32242ff7e740.md",
+    "plan": "book/objects/6ea7bf09460538b464013b8436f698b0b50aea4baab858f6d60a034d198fa4a9.md",
+    "review": "book/objects/c9c4463145c9838b20fe0f0ab41f5b990f6bac8abb18d51b653f13a499b3e8c7.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-13T23:38:24.722443+00:00",
+  "han_count": 9427,
+  "hashes": {
+    "memory": "eab50a261cc6b554555e85fac04bd5a7b41654e6f11d7ff38c2e32242ff7e740",
+    "plan": "6ea7bf09460538b464013b8436f698b0b50aea4baab858f6d60a034d198fa4a9",
+    "review": "c9c4463145c9838b20fe0f0ab41f5b990f6bac8abb18d51b653f13a499b3e8c7",
+    "text": "5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62"
+  },
+  "number": 43,
+  "previous_record_sha256": "f326ce1dacd763cb0cb208d955dbf5b63f54582beea024048bf3b6181025e1ff",
+  "request_id": "XS3-long-CH043-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH043_5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62.txt",
+  "text_sha256": "5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62",
+  "title": "亚军那一面"
+}
