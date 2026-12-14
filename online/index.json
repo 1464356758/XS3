@@ -348,15 +348,23 @@
       "sha256": "5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62",
       "text_path": "book/chapters/CH043_5e63bb90ef80d6dced3ed1253fab4bca3183bba2fa3d50ccfb5ff5854d791e62.txt",
       "title": "亚军那一面"
+    },
+    {
+      "han_count": 8801,
+      "number": 44,
+      "publication_status": "unconfirmed",
+      "sha256": "a61fbeedad21da59fb87493dd6e85643df1c5ce1782225997d6034e90b97b113",
+      "text_path": "book/chapters/CH044_a61fbeedad21da59fb87493dd6e85643df1c5ce1782225997d6034e90b97b113.txt",
+      "title": "这封给四十八岁的你"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-13T23:38:24.722443+00:00",
+  "generated_at": "2026-12-14T02:33:21.892464+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 396904,
-    "adopted_chapters": 43,
+    "actual_han": 405705,
+    "adopted_chapters": 44,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -364,7 +372,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "cbc8e8aa3919739720eda4828bb1dcc4a7381cb7b028f40a0a5c16e1bb4ded5b"
+    "state_sha256": "ac3963eea9384626aa529c57b541010c4e4566efe2d1aafa1ee4d47a4232f6a5"
   },
   "task": {
     "label": "等待作者指令",

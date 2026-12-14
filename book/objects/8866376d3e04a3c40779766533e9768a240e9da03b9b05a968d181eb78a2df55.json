@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/9496a3a95d02e10ba38d722349a04fac05f77f7232ea4b898c434b578f473bfb.json",
+  "assessment_sha256": "9496a3a95d02e10ba38d722349a04fac05f77f7232ea4b898c434b578f473bfb",
+  "attachments": {
+    "memory": "book/objects/4451e4d5bbde38fa7ec449320653e5898ce5bde79aed36c2295086acc012ac0b.md",
+    "plan": "book/objects/46229affd13daf3f896929a33a8af11c054619c37f5cec3d794d8925aa20cb7e.md",
+    "review": "book/objects/38f147c1f7a3428e4aaba54b2fe4ca39f213952bc797cfccb391349a3f6eca83.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-14T02:33:21.892464+00:00",
+  "han_count": 8801,
+  "hashes": {
+    "memory": "4451e4d5bbde38fa7ec449320653e5898ce5bde79aed36c2295086acc012ac0b",
+    "plan": "46229affd13daf3f896929a33a8af11c054619c37f5cec3d794d8925aa20cb7e",
+    "review": "38f147c1f7a3428e4aaba54b2fe4ca39f213952bc797cfccb391349a3f6eca83",
+    "text": "a61fbeedad21da59fb87493dd6e85643df1c5ce1782225997d6034e90b97b113"
+  },
+  "number": 44,
+  "previous_record_sha256": "260ae7d9a7c380442cba20b74eb47f2646b5ddec99e4c7531ec8ee70dd16b923",
+  "request_id": "XS3-long-CH044-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH044_a61fbeedad21da59fb87493dd6e85643df1c5ce1782225997d6034e90b97b113.txt",
+  "text_sha256": "a61fbeedad21da59fb87493dd6e85643df1c5ce1782225997d6034e90b97b113",
+  "title": "这封给四十八岁的你"
+}
