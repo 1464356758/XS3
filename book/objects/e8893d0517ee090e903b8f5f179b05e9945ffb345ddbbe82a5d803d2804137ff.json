@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/77cbc1b07636b55c98748809ac881df7029d5deb82c243549faa26d294834925.json",
+  "assessment_sha256": "77cbc1b07636b55c98748809ac881df7029d5deb82c243549faa26d294834925",
+  "attachments": {
+    "memory": "book/objects/1539c81ca8699fc36fd9c1bee20176636e2130e249d21ccc2ae24a42fab10f3b.md",
+    "plan": "book/objects/60e5fe3fa02cd5108142ab67e30865eb3a6b88ffda89010beddd1f17d55ef0bf.md",
+    "review": "book/objects/a60fb565ee4811d9a24bda9adbe1b4279a4baf58c129b12f69cb03b26c0d98b1.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-14T04:30:14.877485+00:00",
+  "han_count": 9668,
+  "hashes": {
+    "memory": "1539c81ca8699fc36fd9c1bee20176636e2130e249d21ccc2ae24a42fab10f3b",
+    "plan": "60e5fe3fa02cd5108142ab67e30865eb3a6b88ffda89010beddd1f17d55ef0bf",
+    "review": "a60fb565ee4811d9a24bda9adbe1b4279a4baf58c129b12f69cb03b26c0d98b1",
+    "text": "c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7"
+  },
+  "number": 46,
+  "previous_record_sha256": "1725c47eba999a145e72a20feca4442a7179553b01519036c3d1408535adb900",
+  "request_id": "XS3-long-CH046-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH046_c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7.txt",
+  "text_sha256": "c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7",
+  "title": "报名表上那一年"
+}

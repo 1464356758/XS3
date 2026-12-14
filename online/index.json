@@ -364,15 +364,23 @@
       "sha256": "01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711",
       "text_path": "book/chapters/CH045_01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711.txt",
       "title": "机台前站六个礼拜"
+    },
+    {
+      "han_count": 9668,
+      "number": 46,
+      "publication_status": "unconfirmed",
+      "sha256": "c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7",
+      "text_path": "book/chapters/CH046_c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7.txt",
+      "title": "报名表上那一年"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-14T03:38:46.825605+00:00",
+  "generated_at": "2026-12-14T04:30:14.877485+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 415357,
-    "adopted_chapters": 45,
+    "actual_han": 425025,
+    "adopted_chapters": 46,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -380,7 +388,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "16f127522c91cfab089ef3e779392099882b5e5b101ce09c57b7b322e222d90e"
+    "state_sha256": "aa35d7c1817c4fb61cbc4d7b20a21f3d1381492a32726d0a8c79c733ea6e3b77"
   },
   "task": {
     "label": "等待作者指令",
