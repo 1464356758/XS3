@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/42cf3c53d4c559a3b5ddc9a329e8dad6fb1dff5d56fe7a77776f31d026b51cc0.json",
+  "assessment_sha256": "42cf3c53d4c559a3b5ddc9a329e8dad6fb1dff5d56fe7a77776f31d026b51cc0",
+  "attachments": {
+    "memory": "book/objects/6b83cda68f4b060abb1c8943bb420a71f610b6cf5483d36da4ca4c29779865ba.md",
+    "plan": "book/objects/160dffc3fb97d5014ce37636daab9f1918feb62e7dff9e52a22b8dd652025eef.md",
+    "review": "book/objects/f97c800cd1bbf03ed745420c52a34a27c96441d934d49686fb87dbc77605f372.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-14T05:59:49.862826+00:00",
+  "han_count": 9685,
+  "hashes": {
+    "memory": "6b83cda68f4b060abb1c8943bb420a71f610b6cf5483d36da4ca4c29779865ba",
+    "plan": "160dffc3fb97d5014ce37636daab9f1918feb62e7dff9e52a22b8dd652025eef",
+    "review": "f97c800cd1bbf03ed745420c52a34a27c96441d934d49686fb87dbc77605f372",
+    "text": "9af62a76f5863e67b3a162f7c29d61577ece03d0514f8eb25dec26ef792cf62a"
+  },
+  "number": 47,
+  "previous_record_sha256": "e8893d0517ee090e903b8f5f179b05e9945ffb345ddbbe82a5d803d2804137ff",
+  "request_id": "XS3-long-CH047-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH047_9af62a76f5863e67b3a162f7c29d61577ece03d0514f8eb25dec26ef792cf62a.txt",
+  "text_sha256": "9af62a76f5863e67b3a162f7c29d61577ece03d0514f8eb25dec26ef792cf62a",
+  "title": "你能给我写信"
+}

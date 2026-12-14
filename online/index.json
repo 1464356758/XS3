@@ -372,15 +372,23 @@
       "sha256": "c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7",
       "text_path": "book/chapters/CH046_c4270126b9f833ae26fcca2ee8bd810f191e211494c1db6fe6966150b85f2ca7.txt",
       "title": "报名表上那一年"
+    },
+    {
+      "han_count": 9685,
+      "number": 47,
+      "publication_status": "unconfirmed",
+      "sha256": "9af62a76f5863e67b3a162f7c29d61577ece03d0514f8eb25dec26ef792cf62a",
+      "text_path": "book/chapters/CH047_9af62a76f5863e67b3a162f7c29d61577ece03d0514f8eb25dec26ef792cf62a.txt",
+      "title": "你能给我写信"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-14T04:30:14.877485+00:00",
+  "generated_at": "2026-12-14T05:59:49.862826+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 425025,
-    "adopted_chapters": 46,
+    "actual_han": 434710,
+    "adopted_chapters": 47,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -388,7 +396,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "aa35d7c1817c4fb61cbc4d7b20a21f3d1381492a32726d0a8c79c733ea6e3b77"
+    "state_sha256": "67cc8a73b7b836b1c7d31a65400031b621d054bf6849edcd8f0e566b9acf1eff"
   },
   "task": {
     "label": "等待作者指令",
