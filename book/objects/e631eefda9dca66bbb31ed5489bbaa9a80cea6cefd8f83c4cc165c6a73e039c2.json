@@ -1,0 +1,32 @@
+{
+  "assessed_at": "2026-12-14T03:38:46.546573+00:00",
+  "chapter": 45,
+  "decision": "ready",
+  "hashes": {
+    "memory": "aeae989c7d8f371d1bcb9cf31148fc0cd494dd5d762ff0cfbd0a4afae6059d4e",
+    "plan": "02276298d4047c717d46e6b86f5223332604427dc5c5379ea69b0bcfee69c19b",
+    "review": "353a6a2461ae9caf0476f0c34309b1b849231be873c0270b64d439e56de0423c",
+    "text": "01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "她先把来回两趟车钱拨开。",
+      "why": "第三十七章已在饭桌算过钱。这回把想家时的两趟压成一趟再划掉，给姐姐那份没动，才值得再看一遍。"
+    },
+    "next": "小芹签下两次名字就能出门，白荻带着铅笔去报名，有哪些地方她没法填？",
+    "payoff": {
+      "quote": "头一个礼拜一你来接。",
+      "why": "小凤头一次能连着有活，小芹得到六周，回来却不能指定站回原处。"
+    },
+    "previous": {
+      "quote": "我想回家。",
+      "why": "昨天白荻承认想家，今天小芹自己要离开六周，出门前也学会找借口查一遍女儿的包。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

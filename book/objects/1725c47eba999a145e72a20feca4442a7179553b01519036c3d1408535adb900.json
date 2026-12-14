@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/e631eefda9dca66bbb31ed5489bbaa9a80cea6cefd8f83c4cc165c6a73e039c2.json",
+  "assessment_sha256": "e631eefda9dca66bbb31ed5489bbaa9a80cea6cefd8f83c4cc165c6a73e039c2",
+  "attachments": {
+    "memory": "book/objects/aeae989c7d8f371d1bcb9cf31148fc0cd494dd5d762ff0cfbd0a4afae6059d4e.md",
+    "plan": "book/objects/02276298d4047c717d46e6b86f5223332604427dc5c5379ea69b0bcfee69c19b.md",
+    "review": "book/objects/353a6a2461ae9caf0476f0c34309b1b849231be873c0270b64d439e56de0423c.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-14T03:38:46.825605+00:00",
+  "han_count": 9652,
+  "hashes": {
+    "memory": "aeae989c7d8f371d1bcb9cf31148fc0cd494dd5d762ff0cfbd0a4afae6059d4e",
+    "plan": "02276298d4047c717d46e6b86f5223332604427dc5c5379ea69b0bcfee69c19b",
+    "review": "353a6a2461ae9caf0476f0c34309b1b849231be873c0270b64d439e56de0423c",
+    "text": "01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711"
+  },
+  "number": 45,
+  "previous_record_sha256": "8866376d3e04a3c40779766533e9768a240e9da03b9b05a968d181eb78a2df55",
+  "request_id": "XS3-long-CH045-handoff",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH045_01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711.txt",
+  "text_sha256": "01edb14439dab5f5ac1ae6a8996a7a139fb61b563cfdd5b1c646cf5a7eedc711",
+  "title": "机台前站六个礼拜"
+}
