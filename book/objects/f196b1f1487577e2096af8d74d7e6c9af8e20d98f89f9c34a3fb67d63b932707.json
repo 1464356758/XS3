@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/66b8391384fdedbe9f075bab9aaaccb3744bffc3d1dfda428a0a2bb6064a7347.json",
+  "assessment_sha256": "66b8391384fdedbe9f075bab9aaaccb3744bffc3d1dfda428a0a2bb6064a7347",
+  "attachments": {
+    "memory": "book/objects/d427e75442065a3de8e727425de57e4c857056ae787594db51c6bc81bff85171.md",
+    "plan": "book/objects/f81cb5765f0aa1b9e12450afc3ed78a97be7c24a0c6ba236df7b0b786d33b076.md",
+    "review": "book/objects/e551bf700a1541459f69240a50bfb538a67f7d9fbaf3e9b433df85486a488bf0.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-21T15:17:10.084264+00:00",
+  "han_count": 9495,
+  "hashes": {
+    "memory": "d427e75442065a3de8e727425de57e4c857056ae787594db51c6bc81bff85171",
+    "plan": "f81cb5765f0aa1b9e12450afc3ed78a97be7c24a0c6ba236df7b0b786d33b076",
+    "review": "e551bf700a1541459f69240a50bfb538a67f7d9fbaf3e9b433df85486a488bf0",
+    "text": "961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef"
+  },
+  "number": 49,
+  "previous_record_sha256": "00befd8f49b0d6b6378841b667c3207c00b0d0b0f21c4699ead1fd7f4992f15d",
+  "request_id": "XS3-long-CH049-20261221",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH049_961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef.txt",
+  "text_sha256": "961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef",
+  "title": "工钱照半天算"
+}

@@ -388,15 +388,23 @@
       "sha256": "e081736c5a6ac017ca3d64bc643a1b1f43269b8d45eb08a4c07d93b3a6ea481a",
       "text_path": "book/chapters/CH048_e081736c5a6ac017ca3d64bc643a1b1f43269b8d45eb08a4c07d93b3a6ea481a.txt",
       "title": "捡回来的球给我"
+    },
+    {
+      "han_count": 9495,
+      "number": 49,
+      "publication_status": "unconfirmed",
+      "sha256": "961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef",
+      "text_path": "book/chapters/CH049_961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef.txt",
+      "title": "工钱照半天算"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-18T15:19:36.460348+00:00",
+  "generated_at": "2026-12-21T15:17:10.084264+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 444518,
-    "adopted_chapters": 48,
+    "actual_han": 454013,
+    "adopted_chapters": 49,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -404,7 +412,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "23a63f0f15960c7f3557a4af5b2b0074bcb163d5663e81ba06b446dc5f4867a4"
+    "state_sha256": "9646fb9926aeca7b30be04024cf3646ae40a41080adc4c4f0c2915c2d3b7cb11"
   },
   "task": {
     "label": "等待作者指令",

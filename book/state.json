@@ -480,6 +480,17 @@
       "text_sha256": "e081736c5a6ac017ca3d64bc643a1b1f43269b8d45eb08a4c07d93b3a6ea481a",
       "title": "捡回来的球给我"
     },
+    "49": {
+      "frozen_at": "2026-12-21T15:17:10.084264+00:00",
+      "han_count": 9495,
+      "number": 49,
+      "record_path": "objects/f196b1f1487577e2096af8d74d7e6c9af8e20d98f89f9c34a3fb67d63b932707.json",
+      "record_sha256": "f196b1f1487577e2096af8d74d7e6c9af8e20d98f89f9c34a3fb67d63b932707",
+      "request_id": "XS3-long-CH049-20261221",
+      "text_path": "chapters/CH049_961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef.txt",
+      "text_sha256": "961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef",
+      "title": "工钱照半天算"
+    },
     "5": {
       "frozen_at": "2026-12-02T13:36:51.129610+00:00",
       "han_count": 9442,
@@ -541,10 +552,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 48,
+  "revision": 49,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-18T15:19:36.460348+00:00",
+  "updated_at": "2026-12-21T15:17:10.084264+00:00",
   "version": "7.0.1"
 }
