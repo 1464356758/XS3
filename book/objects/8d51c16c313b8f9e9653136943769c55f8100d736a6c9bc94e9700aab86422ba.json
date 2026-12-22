@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/34a94c3375e0e5a0ca30a57709b493a68f2810c9ab393c1586259310f648cab1.json",
+  "assessment_sha256": "34a94c3375e0e5a0ca30a57709b493a68f2810c9ab393c1586259310f648cab1",
+  "attachments": {
+    "memory": "book/objects/6b791df60d37881d22c38b892d0edc6a20fcee95949c7f8b8dd2c35ccd701843.md",
+    "plan": "book/objects/467936f9f9e8ab23b36b65adbcbafa42bbee1f74597a2d07f32ae45bbcf98862.md",
+    "review": "book/objects/533562e20dc87f87cf018cf8e985afe844fcb540fb02a889351e016016704fe0.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-22T06:37:06.908190+00:00",
+  "han_count": 9765,
+  "hashes": {
+    "memory": "6b791df60d37881d22c38b892d0edc6a20fcee95949c7f8b8dd2c35ccd701843",
+    "plan": "467936f9f9e8ab23b36b65adbcbafa42bbee1f74597a2d07f32ae45bbcf98862",
+    "review": "533562e20dc87f87cf018cf8e985afe844fcb540fb02a889351e016016704fe0",
+    "text": "0509dd4e06a6e6fe2681cf3f741738feb0cf28e3cb233fe61bee3f2a5137685e"
+  },
+  "number": 51,
+  "previous_record_sha256": "09135120fd15636c04e8ee7cb61ebafcbcbdb92ca787f377c6fffb6e79641b0b",
+  "request_id": "XS3-long-CH051-20261222",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH051_0509dd4e06a6e6fe2681cf3f741738feb0cf28e3cb233fe61bee3f2a5137685e.txt",
+  "text_sha256": "0509dd4e06a6e6fe2681cf3f741738feb0cf28e3cb233fe61bee3f2a5137685e",
+  "title": "两个妈妈都得上班"
+}
