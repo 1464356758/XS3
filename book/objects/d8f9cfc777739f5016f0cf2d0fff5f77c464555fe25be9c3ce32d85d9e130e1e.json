@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/ea0d51806f217388b89a68bf015a5506f1560b713ccafef7b554aeefff43ba01.json",
+  "assessment_sha256": "ea0d51806f217388b89a68bf015a5506f1560b713ccafef7b554aeefff43ba01",
+  "attachments": {
+    "memory": "book/objects/8ee263c82f08ae842cb78e93a2f1e021885105509e2e2e6a4a3cbbe6a8917751.md",
+    "plan": "book/objects/bfda3bda65dfab893f681a68c12fec5c353bef5269f9dfd160a97f2b19dc7352.md",
+    "review": "book/objects/9776cf6399b0b326b0e950e636df5ad9901462b82895f1953441a62d47c24316.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-22T23:46:13.382088+00:00",
+  "han_count": 9431,
+  "hashes": {
+    "memory": "8ee263c82f08ae842cb78e93a2f1e021885105509e2e2e6a4a3cbbe6a8917751",
+    "plan": "bfda3bda65dfab893f681a68c12fec5c353bef5269f9dfd160a97f2b19dc7352",
+    "review": "9776cf6399b0b326b0e950e636df5ad9901462b82895f1953441a62d47c24316",
+    "text": "a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b"
+  },
+  "number": 55,
+  "previous_record_sha256": "a01a1201666ee3eb9a1869503d98791302f48559ea0f65fd88b18f93d441c9d0",
+  "request_id": "XS3-long-CH055-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH055_a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b.txt",
+  "text_sha256": "a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b",
+  "title": "我还想踢大人的球"
+}

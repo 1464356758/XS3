@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-22T23:46:12.960284+00:00",
+  "chapter": 55,
+  "decision": "ready",
+  "hashes": {
+    "memory": "8ee263c82f08ae842cb78e93a2f1e021885105509e2e2e6a4a3cbbe6a8917751",
+    "plan": "bfda3bda65dfab893f681a68c12fec5c353bef5269f9dfd160a97f2b19dc7352",
+    "review": "9776cf6399b0b326b0e950e636df5ad9901462b82895f1953441a62d47c24316",
+    "text": "a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "找根针把它缝上，能耽误多大会儿？",
+      "why": "读者在等错过球的原因，留补布和问错人两层，剪掉发卡来历。"
+    },
+    "next": "白荻能否凑齐十一人，梁月能否换班并恢复左脚蹬地。",
+    "payoff": {
+      "quote": "你找齐了，头场你守。",
+      "why": "白荻从被挡掉的临时人选变成能自己带队的首场门将，还须约齐人。"
+    },
+    "previous": {
+      "quote": "她想上去踢一会儿，想得脚底心发痒。",
+      "why": "上次她留在场外带完孩子，这次她当众争上场，接住成人邀请仍亲接回访。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "b5eb1efab54c02dfe911becf7e3411f8ad0cfb09ada11b92338f0bfda5d6520e"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

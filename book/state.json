@@ -557,6 +557,17 @@
       "text_sha256": "29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997",
       "title": "曲苗的客队"
     },
+    "55": {
+      "frozen_at": "2026-12-22T23:46:13.382088+00:00",
+      "han_count": 9431,
+      "number": 55,
+      "record_path": "objects/d8f9cfc777739f5016f0cf2d0fff5f77c464555fe25be9c3ce32d85d9e130e1e.json",
+      "record_sha256": "d8f9cfc777739f5016f0cf2d0fff5f77c464555fe25be9c3ce32d85d9e130e1e",
+      "request_id": "XS3-long-CH055-20261223",
+      "text_path": "chapters/CH055_a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b.txt",
+      "text_sha256": "a7b487f16762cf8be3255fcccacb7aeac26b7790f0f7713bf5308efdf95c472b",
+      "title": "我还想踢大人的球"
+    },
     "6": {
       "frozen_at": "2026-12-02T23:23:57.106354+00:00",
       "han_count": 8748,
@@ -607,10 +618,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 54,
+  "revision": 55,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-22T12:35:17.521622+00:00",
+  "updated_at": "2026-12-22T23:46:13.382088+00:00",
   "version": "7.0.1"
 }
