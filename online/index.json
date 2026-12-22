@@ -428,15 +428,23 @@
       "sha256": "1e31ad393963f5548b4b3ad4174763a910b5da565e19eb8782aff0c0e41b95f8",
       "text_path": "book/chapters/CH053_1e31ad393963f5548b4b3ad4174763a910b5da565e19eb8782aff0c0e41b95f8.txt",
       "title": "第二扇门前的人"
+    },
+    {
+      "han_count": 9563,
+      "number": 54,
+      "publication_status": "unconfirmed",
+      "sha256": "29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997",
+      "text_path": "book/chapters/CH054_29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997.txt",
+      "title": "曲苗的客队"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-22T08:50:42.338876+00:00",
+  "generated_at": "2026-12-22T12:35:17.521622+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 492638,
-    "adopted_chapters": 53,
+    "actual_han": 502201,
+    "adopted_chapters": 54,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -444,7 +452,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "e292ebc1d5ea0e57a4fb5c89dd24251486d252ed14faa7828bb87784d84e7d85"
+    "state_sha256": "d54cd25851c6d662cf34cdf8df8d9ff5949bd9e189473dcf4e8a290f95cbbf84"
   },
   "task": {
     "label": "等待作者指令",

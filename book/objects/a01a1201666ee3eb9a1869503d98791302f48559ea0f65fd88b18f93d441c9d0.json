@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/ce9ffbc063a748f64b6d4f4ff05fa2c8fea9e504292604af9924457bea02b402.json",
+  "assessment_sha256": "ce9ffbc063a748f64b6d4f4ff05fa2c8fea9e504292604af9924457bea02b402",
+  "attachments": {
+    "memory": "book/objects/6e8bd115309b129a3b5344e5f708366112bb05678f83ec8b5f720262e7d9a959.md",
+    "plan": "book/objects/a58e2a121d6a1aaa55975b0baf351fa0a06ab8788c4feeb972e2857c54a6d396.md",
+    "review": "book/objects/46765fdf61593857081de9db9e4f37263462b6eb3f82180188118e1af991b10f.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-22T12:35:17.521622+00:00",
+  "han_count": 9563,
+  "hashes": {
+    "memory": "6e8bd115309b129a3b5344e5f708366112bb05678f83ec8b5f720262e7d9a959",
+    "plan": "a58e2a121d6a1aaa55975b0baf351fa0a06ab8788c4feeb972e2857c54a6d396",
+    "review": "46765fdf61593857081de9db9e4f37263462b6eb3f82180188118e1af991b10f",
+    "text": "29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997"
+  },
+  "number": 54,
+  "previous_record_sha256": "42815cecd44489f8795675ad82416356aa18af61d87e0546b3648d81adfb1dfb",
+  "request_id": "XS3-long-CH054-20261222",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH054_29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997.txt",
+  "text_sha256": "29ac76f32daf3f3cf0fa02aab614be83db517cf2a084d2a2dd28da2b33cea997",
+  "title": "曲苗的客队"
+}
