@@ -412,15 +412,23 @@
       "sha256": "0509dd4e06a6e6fe2681cf3f741738feb0cf28e3cb233fe61bee3f2a5137685e",
       "text_path": "book/chapters/CH051_0509dd4e06a6e6fe2681cf3f741738feb0cf28e3cb233fe61bee3f2a5137685e.txt",
       "title": "两个妈妈都得上班"
+    },
+    {
+      "han_count": 9934,
+      "number": 52,
+      "publication_status": "unconfirmed",
+      "sha256": "175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15",
+      "text_path": "book/chapters/CH052_175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15.txt",
+      "title": "你们还有一支队吗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-22T06:37:06.908190+00:00",
+  "generated_at": "2026-12-22T07:28:53.833374+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 473679,
-    "adopted_chapters": 51,
+    "actual_han": 483613,
+    "adopted_chapters": 52,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -428,7 +436,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "42b52a94332ec15e068d81e30a92f085c48da1b60f23896ab348163e13ea2581"
+    "state_sha256": "fbb3355c01d7d08b05a5248ef96c9da0625d2a5e6b8c4e36f6950e40535d0346"
   },
   "task": {
     "label": "等待作者指令",

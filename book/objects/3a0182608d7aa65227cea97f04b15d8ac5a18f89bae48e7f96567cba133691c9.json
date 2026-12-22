@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/b8e51dee979f6c0ed2d60afdc0e72b9de03c14760d4c7e7c83719136dea21ff1.json",
+  "assessment_sha256": "b8e51dee979f6c0ed2d60afdc0e72b9de03c14760d4c7e7c83719136dea21ff1",
+  "attachments": {
+    "memory": "book/objects/8c3e0153bb6af606408b606624c0f4e317ea6a5975226ef491c7cac09e79141d.md",
+    "plan": "book/objects/dbd0937a5fbd9542e8eea6c770246dfba53c9c2076a89eb2fcee1dacea0b8e02.md",
+    "review": "book/objects/ace81154d9627ce0bb44bf54d67942ac9c8f853701ff358db207383eb627d7c3.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-22T07:28:53.833374+00:00",
+  "han_count": 9934,
+  "hashes": {
+    "memory": "8c3e0153bb6af606408b606624c0f4e317ea6a5975226ef491c7cac09e79141d",
+    "plan": "dbd0937a5fbd9542e8eea6c770246dfba53c9c2076a89eb2fcee1dacea0b8e02",
+    "review": "ace81154d9627ce0bb44bf54d67942ac9c8f853701ff358db207383eb627d7c3",
+    "text": "175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15"
+  },
+  "number": 52,
+  "previous_record_sha256": "8d51c16c313b8f9e9653136943769c55f8100d736a6c9bc94e9700aab86422ba",
+  "request_id": "XS3-long-CH052-20261222",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH052_175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15.txt",
+  "text_sha256": "175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15",
+  "title": "你们还有一支队吗"
+}
