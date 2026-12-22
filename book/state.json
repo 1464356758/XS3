@@ -535,6 +535,17 @@
       "text_sha256": "175ac54b47bc270857e814ec8553772a7ff5e31755da792325253816e177dc15",
       "title": "你们还有一支队吗"
     },
+    "53": {
+      "frozen_at": "2026-12-22T08:50:42.338876+00:00",
+      "han_count": 9025,
+      "number": 53,
+      "record_path": "objects/42815cecd44489f8795675ad82416356aa18af61d87e0546b3648d81adfb1dfb.json",
+      "record_sha256": "42815cecd44489f8795675ad82416356aa18af61d87e0546b3648d81adfb1dfb",
+      "request_id": "XS3-long-CH053-20261222",
+      "text_path": "chapters/CH053_1e31ad393963f5548b4b3ad4174763a910b5da565e19eb8782aff0c0e41b95f8.txt",
+      "text_sha256": "1e31ad393963f5548b4b3ad4174763a910b5da565e19eb8782aff0c0e41b95f8",
+      "title": "第二扇门前的人"
+    },
     "6": {
       "frozen_at": "2026-12-02T23:23:57.106354+00:00",
       "han_count": 8748,
@@ -585,10 +596,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 52,
+  "revision": 53,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-22T07:28:53.833374+00:00",
+  "updated_at": "2026-12-22T08:50:42.338876+00:00",
   "version": "7.0.1"
 }
