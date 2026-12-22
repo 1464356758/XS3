@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/65f18536edbe03b52135a7fdc7f9b9ca29eeb638e01df95162ce3e6847a4d8b4.json",
+  "assessment_sha256": "65f18536edbe03b52135a7fdc7f9b9ca29eeb638e01df95162ce3e6847a4d8b4",
+  "attachments": {
+    "memory": "book/objects/1da27f39612b2f120bfe1c497830689551a835fc5f25def64ce6c374ccf76b09.md",
+    "plan": "book/objects/4ba4a296565b2a8d346bbaf7c89ea644719b94b7890a0992f130010153397fe6.md",
+    "review": "book/objects/509d1500d2458d3d0d142313240063f06884ac87300c0e5f8d4d60a69b4a183c.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-22T00:01:09.325165+00:00",
+  "han_count": 9901,
+  "hashes": {
+    "memory": "1da27f39612b2f120bfe1c497830689551a835fc5f25def64ce6c374ccf76b09",
+    "plan": "4ba4a296565b2a8d346bbaf7c89ea644719b94b7890a0992f130010153397fe6",
+    "review": "509d1500d2458d3d0d142313240063f06884ac87300c0e5f8d4d60a69b4a183c",
+    "text": "06d29384beed860d22409b50abd81641cacab92fb034497ec79cb313d8ad4ecb"
+  },
+  "number": 50,
+  "previous_record_sha256": "f196b1f1487577e2096af8d74d7e6c9af8e20d98f89f9c34a3fb67d63b932707",
+  "request_id": "XS3-long-CH050-20261222",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH050_06d29384beed860d22409b50abd81641cacab92fb034497ec79cb313d8ad4ecb.txt",
+  "text_sha256": "06d29384beed860d22409b50abd81641cacab92fb034497ec79cb313d8ad4ecb",
+  "title": "睡上铺的门将"
+}

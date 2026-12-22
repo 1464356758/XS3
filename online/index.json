@@ -396,15 +396,23 @@
       "sha256": "961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef",
       "text_path": "book/chapters/CH049_961d5ebced450911dcfe6028b135e8c65696dc1ea52d9db6538e20ecc35655ef.txt",
       "title": "工钱照半天算"
+    },
+    {
+      "han_count": 9901,
+      "number": 50,
+      "publication_status": "unconfirmed",
+      "sha256": "06d29384beed860d22409b50abd81641cacab92fb034497ec79cb313d8ad4ecb",
+      "text_path": "book/chapters/CH050_06d29384beed860d22409b50abd81641cacab92fb034497ec79cb313d8ad4ecb.txt",
+      "title": "睡上铺的门将"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-21T15:17:10.084264+00:00",
+  "generated_at": "2026-12-22T00:01:09.325165+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 454013,
-    "adopted_chapters": 49,
+    "actual_han": 463914,
+    "adopted_chapters": 50,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -412,7 +420,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "9646fb9926aeca7b30be04024cf3646ae40a41080adc4c4f0c2915c2d3b7cb11"
+    "state_sha256": "14a13ac060ed133a20feeb1a786e886ebb5f0f2738f124c69137c38650c830c7"
   },
   "task": {
     "label": "等待作者指令",
