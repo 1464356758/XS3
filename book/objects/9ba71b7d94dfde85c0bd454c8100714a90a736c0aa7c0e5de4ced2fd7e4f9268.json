@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/304d07b3de75968a523f999c05716a61031f34b0663c47eff864392a59f5b226.json",
+  "assessment_sha256": "304d07b3de75968a523f999c05716a61031f34b0663c47eff864392a59f5b226",
+  "attachments": {
+    "memory": "book/objects/0f08372406ae784962146f06e4a2462a34212f4cf2d510c956dbe182b900e92e.md",
+    "plan": "book/objects/f110a501d753932f9c398569c0243dbc5c04efb0efb8373923d4176ccdee69fc.md",
+    "review": "book/objects/90a84d63de86c0c6bae1bb33ad70136d261202069b8f3d65342d73d48765d3bc.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T09:34:32.924117+00:00",
+  "han_count": 8846,
+  "hashes": {
+    "memory": "0f08372406ae784962146f06e4a2462a34212f4cf2d510c956dbe182b900e92e",
+    "plan": "f110a501d753932f9c398569c0243dbc5c04efb0efb8373923d4176ccdee69fc",
+    "review": "90a84d63de86c0c6bae1bb33ad70136d261202069b8f3d65342d73d48765d3bc",
+    "text": "9dbdf3d4dfc62d26ac4442c5b5d2bc579c33cc8b62911be1be47f887fb14c037"
+  },
+  "number": 62,
+  "previous_record_sha256": "47de778e57c6f89b7441b311157790da1e2e7f7b8131a6c31e3a38e29f838326",
+  "request_id": "XS3-long-CH062-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH062_9dbdf3d4dfc62d26ac4442c5b5d2bc579c33cc8b62911be1be47f887fb14c037.txt",
+  "text_sha256": "9dbdf3d4dfc62d26ac4442c5b5d2bc579c33cc8b62911be1be47f887fb14c037",
+  "title": "给她留一条边"
+}
