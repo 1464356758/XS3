@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c7c79a21b487728e80f2a234aa0b9025d317c6a3c02283343822cebf9cf64b75.json",
+  "assessment_sha256": "c7c79a21b487728e80f2a234aa0b9025d317c6a3c02283343822cebf9cf64b75",
+  "attachments": {
+    "memory": "book/objects/7b4773815fe762e575f1b45a6e83e0985f4e5d31f54d06ce58d995a5764fe0b6.md",
+    "plan": "book/objects/58085c737b89cc4387a615cfe596a5ea22cdb477e06b92f0b8e45510503c7c39.md",
+    "review": "book/objects/a1fba219d458e2995aee33f4af0d49fa80b7594d97115cd32ff722bb8658bf40.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T15:57:08.593653+00:00",
+  "han_count": 8804,
+  "hashes": {
+    "memory": "7b4773815fe762e575f1b45a6e83e0985f4e5d31f54d06ce58d995a5764fe0b6",
+    "plan": "58085c737b89cc4387a615cfe596a5ea22cdb477e06b92f0b8e45510503c7c39",
+    "review": "a1fba219d458e2995aee33f4af0d49fa80b7594d97115cd32ff722bb8658bf40",
+    "text": "4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac"
+  },
+  "number": 65,
+  "previous_record_sha256": "51c71570f77b7b299408cc25b763acafe35bdae88fd580b072bb5c697650c163",
+  "request_id": "XS3-long-CH065-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH065_4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac.txt",
+  "text_sha256": "4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac",
+  "title": "她自己举了手"
+}

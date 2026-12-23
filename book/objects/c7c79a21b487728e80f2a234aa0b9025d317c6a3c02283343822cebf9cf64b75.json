@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-23T15:57:08.245109+00:00",
+  "chapter": 65,
+  "decision": "ready",
+  "hashes": {
+    "memory": "7b4773815fe762e575f1b45a6e83e0985f4e5d31f54d06ce58d995a5764fe0b6",
+    "plan": "58085c737b89cc4387a615cfe596a5ea22cdb477e06b92f0b8e45510503c7c39",
+    "review": "a1fba219d458e2995aee33f4af0d49fa80b7594d97115cd32ff722bb8658bf40",
+    "text": "4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "我白坐了半天。",
+      "why": "等热身时早饭略长，留瘸凳兑现昨晚的约定，删去接下来的鞋码插曲。"
+    },
+    "next": "孟蕊守第二脚时怎么移动的？小芹肯不肯当面问那个刚赢过自己的人？",
+    "payoff": {
+      "quote": "第二回我要是接着了，我就舍不得跟您说头一回了。",
+      "why": "她知道自己多想隐去失手，亲口放掉今天的首发，孟蕊得到被再看的机会。"
+    },
+    "previous": {
+      "quote": "你站在旁边看。我头一回要是过去了，你就往回给我指一下，有时候我一高兴，忘了还有那一头。",
+      "why": "白荻真指了，姚没跟上，判断留给她自己。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "437ec12ef9e2c209c1f7527595346416b35267ee2c583b26b33ad4ec76dc2d66"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
