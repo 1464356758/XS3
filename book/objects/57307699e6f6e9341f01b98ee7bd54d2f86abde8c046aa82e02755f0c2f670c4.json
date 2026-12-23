@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/17192fa116fc3eaf0115d67e6923165ee1a6a988a12c6546c839c8a9d8b095ea.json",
+  "assessment_sha256": "17192fa116fc3eaf0115d67e6923165ee1a6a988a12c6546c839c8a9d8b095ea",
+  "attachments": {
+    "memory": "book/objects/82af8510f51e4e5a9c412ab9466fbc27329d922a15717ee4d3990a9a7366d87e.md",
+    "plan": "book/objects/5b2478a6f6cdd06387380932a839f3d54d2f999e2b7e446f3f48273d656d1b90.md",
+    "review": "book/objects/4194c8413db4cf2959703c9c41e2ec191663ba44585c286f2e6fed23c19ca2d1.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T05:04:38.169083+00:00",
+  "han_count": 9102,
+  "hashes": {
+    "memory": "82af8510f51e4e5a9c412ab9466fbc27329d922a15717ee4d3990a9a7366d87e",
+    "plan": "5b2478a6f6cdd06387380932a839f3d54d2f999e2b7e446f3f48273d656d1b90",
+    "review": "4194c8413db4cf2959703c9c41e2ec191663ba44585c286f2e6fed23c19ca2d1",
+    "text": "e50488d488a26a99ba19972fabe4a34bebb67f7ca76cb1d443634147b3316c93"
+  },
+  "number": 58,
+  "previous_record_sha256": "d92b76a8e6840b9564d8c66d1d5bf383a3f438abd772e66dabbf01c5cfa7c64c",
+  "request_id": "XS3-long-CH058-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH058_e50488d488a26a99ba19972fabe4a34bebb67f7ca76cb1d443634147b3316c93.txt",
+  "text_sha256": "e50488d488a26a99ba19972fabe4a34bebb67f7ca76cb1d443634147b3316c93",
+  "title": "电话只够说这一件"
+}
