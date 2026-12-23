@@ -508,15 +508,23 @@
       "sha256": "2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36",
       "text_path": "book/chapters/CH063_2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36.txt",
       "title": "你替我看着她"
+    },
+    {
+      "han_count": 8650,
+      "number": 64,
+      "publication_status": "unconfirmed",
+      "sha256": "fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d",
+      "text_path": "book/chapters/CH064_fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d.txt",
+      "title": "她坐哪边吃饭"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-23T09:59:16.202522+00:00",
+  "generated_at": "2026-12-23T11:06:38.863183+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 584581,
-    "adopted_chapters": 63,
+    "actual_han": 593231,
+    "adopted_chapters": 64,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -524,7 +532,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "49558913094ca1099a4cafdbdef2b11590aab0a113b1b01c9d25358445471d06"
+    "state_sha256": "fb3583082144d0e08826e9c7dee6c655ec81455cde95c2018d5a0e32e8c38528"
   },
   "task": {
     "label": "等待作者指令",

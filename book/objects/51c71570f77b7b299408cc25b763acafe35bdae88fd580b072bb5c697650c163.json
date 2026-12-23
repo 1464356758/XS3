@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/02c52ec1c4c8cc7a0fa101abda0712c5ea6fa2d286571fd8a71f63fb5534d3a6.json",
+  "assessment_sha256": "02c52ec1c4c8cc7a0fa101abda0712c5ea6fa2d286571fd8a71f63fb5534d3a6",
+  "attachments": {
+    "memory": "book/objects/7c92ffd8907cbf33ff7ac0ea30785ffca7d9a8a9ca513b2b4aa23f9e10096345.md",
+    "plan": "book/objects/fd0f665032adfa739d42c09f91de35eba10e3b08e52dc47c85058bcc22c64d61.md",
+    "review": "book/objects/1cc0fe7d7f99bdb5ef0f8f2d5521702b4afccdaeb0cf26de5b8c827314a911d9.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T11:06:38.863183+00:00",
+  "han_count": 8650,
+  "hashes": {
+    "memory": "7c92ffd8907cbf33ff7ac0ea30785ffca7d9a8a9ca513b2b4aa23f9e10096345",
+    "plan": "fd0f665032adfa739d42c09f91de35eba10e3b08e52dc47c85058bcc22c64d61",
+    "review": "1cc0fe7d7f99bdb5ef0f8f2d5521702b4afccdaeb0cf26de5b8c827314a911d9",
+    "text": "fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d"
+  },
+  "number": 64,
+  "previous_record_sha256": "bdffb78e45a3f4a68c20a66e1f394439d866f709da2e95196f9c243805522094",
+  "request_id": "XS3-long-CH064-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH064_fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d.txt",
+  "text_sha256": "fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d",
+  "title": "她坐哪边吃饭"
+}

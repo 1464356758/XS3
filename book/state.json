@@ -667,6 +667,17 @@
       "text_sha256": "2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36",
       "title": "你替我看着她"
     },
+    "64": {
+      "frozen_at": "2026-12-23T11:06:38.863183+00:00",
+      "han_count": 8650,
+      "number": 64,
+      "record_path": "objects/51c71570f77b7b299408cc25b763acafe35bdae88fd580b072bb5c697650c163.json",
+      "record_sha256": "51c71570f77b7b299408cc25b763acafe35bdae88fd580b072bb5c697650c163",
+      "request_id": "XS3-long-CH064-20261223",
+      "text_path": "chapters/CH064_fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d.txt",
+      "text_sha256": "fe996dfc69387455e950465da0a3c43c8a3e0e277a585722f95db1032c30cb7d",
+      "title": "她坐哪边吃饭"
+    },
     "7": {
       "frozen_at": "2026-12-02T23:46:56.360916+00:00",
       "han_count": 9699,
@@ -706,10 +717,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 63,
+  "revision": 64,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-23T09:59:16.202522+00:00",
+  "updated_at": "2026-12-23T11:06:38.863183+00:00",
   "version": "7.0.1"
 }
