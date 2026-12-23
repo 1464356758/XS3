@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/dbb96d65cd8a000298f465e461bcb51c8686080980bc3b3d002043813c113b8f.json",
+  "assessment_sha256": "dbb96d65cd8a000298f465e461bcb51c8686080980bc3b3d002043813c113b8f",
+  "attachments": {
+    "memory": "book/objects/900656ee9a05dff4dc29ad07cf273cc45c87e5553855686a49f1e0fcf01bbea8.md",
+    "plan": "book/objects/d0caae4091bbfdbc31c49ffa0bf866dea1978dd886fa9b296880929901fdf4fc.md",
+    "review": "book/objects/0a1f53e8c6f0810c25cd3922cf9edc9c5266f3f90c2ee71fb42b1a46d7b06659.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T09:07:00.749020+00:00",
+  "han_count": 8581,
+  "hashes": {
+    "memory": "900656ee9a05dff4dc29ad07cf273cc45c87e5553855686a49f1e0fcf01bbea8",
+    "plan": "d0caae4091bbfdbc31c49ffa0bf866dea1978dd886fa9b296880929901fdf4fc",
+    "review": "0a1f53e8c6f0810c25cd3922cf9edc9c5266f3f90c2ee71fb42b1a46d7b06659",
+    "text": "fb3b1b52ce4c7d2d57edf501ecbbf501ab58d8eb99efdd2f27bc9f4dcbf88102"
+  },
+  "number": 61,
+  "previous_record_sha256": "efd65719f87cb3d494a0b9602f9e1ed07fa51fdb1b9174a2d48886e138e24537",
+  "request_id": "XS3-long-CH061-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH061_fb3b1b52ce4c7d2d57edf501ecbbf501ab58d8eb99efdd2f27bc9f4dcbf88102.txt",
+  "text_sha256": "fb3b1b52ce4c7d2d57edf501ecbbf501ab58d8eb99efdd2f27bc9f4dcbf88102",
+  "title": "门上的两层漆"
+}
