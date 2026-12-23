@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/aeb6981aee5a84734a6fbcf4a7d57c09c3a03b2488fce22628602bb94ed486ae.json",
+  "assessment_sha256": "aeb6981aee5a84734a6fbcf4a7d57c09c3a03b2488fce22628602bb94ed486ae",
+  "attachments": {
+    "memory": "book/objects/d561c24bd739500dbce0407026905e21d526dfe2086529bc45689e84e9af345b.md",
+    "plan": "book/objects/3299169922c835a9906bd5e7f62617b12b6a826a81c88775c1bf87aef7fc5cd1.md",
+    "review": "book/objects/8df9ebdd8b7b611875ed3a4ee9cca79750339f5125ed9e037f0518c9fb7a7ce0.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T02:34:17.243288+00:00",
+  "han_count": 9450,
+  "hashes": {
+    "memory": "d561c24bd739500dbce0407026905e21d526dfe2086529bc45689e84e9af345b",
+    "plan": "3299169922c835a9906bd5e7f62617b12b6a826a81c88775c1bf87aef7fc5cd1",
+    "review": "8df9ebdd8b7b611875ed3a4ee9cca79750339f5125ed9e037f0518c9fb7a7ce0",
+    "text": "d42829f0897dcfd3cbae05f8981f26968db1bd0786e93776c9155cff37398c79"
+  },
+  "number": 57,
+  "previous_record_sha256": "a86a058173b92b95cedb8ca9a3c195752f4215b858cbbf13c71f555120914b47",
+  "request_id": "XS3-long-CH057-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH057_d42829f0897dcfd3cbae05f8981f26968db1bd0786e93776c9155cff37398c79.txt",
+  "text_sha256": "d42829f0897dcfd3cbae05f8981f26968db1bd0786e93776c9155cff37398c79",
+  "title": "球从我肩上过去"
+}
