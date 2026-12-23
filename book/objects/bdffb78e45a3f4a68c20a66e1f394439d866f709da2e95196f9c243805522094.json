@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5274c6d354edeeb3b29b202de5ea2227e10fd76d7f1159c90a8b61b835f62fda.json",
+  "assessment_sha256": "5274c6d354edeeb3b29b202de5ea2227e10fd76d7f1159c90a8b61b835f62fda",
+  "attachments": {
+    "memory": "book/objects/986f3147061511b062d4d98bd9ce687a66522b4aecd3e26ef2763daf26ebbdcd.md",
+    "plan": "book/objects/d46f40cbb18a5257ac35ddfce30f9227cb63677284b4ced40eaf800473ee588e.md",
+    "review": "book/objects/f60e25b87bb4a8a6eb90e5422567064dd4eda19c5d2a73c9be1f2f383e4c74ac.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T09:59:16.202522+00:00",
+  "han_count": 8881,
+  "hashes": {
+    "memory": "986f3147061511b062d4d98bd9ce687a66522b4aecd3e26ef2763daf26ebbdcd",
+    "plan": "d46f40cbb18a5257ac35ddfce30f9227cb63677284b4ced40eaf800473ee588e",
+    "review": "f60e25b87bb4a8a6eb90e5422567064dd4eda19c5d2a73c9be1f2f383e4c74ac",
+    "text": "2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36"
+  },
+  "number": 63,
+  "previous_record_sha256": "9ba71b7d94dfde85c0bd454c8100714a90a736c0aa7c0e5de4ced2fd7e4f9268",
+  "request_id": "XS3-long-CH063-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH063_2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36.txt",
+  "text_sha256": "2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36",
+  "title": "你替我看着她"
+}

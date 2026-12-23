@@ -500,15 +500,23 @@
       "sha256": "9dbdf3d4dfc62d26ac4442c5b5d2bc579c33cc8b62911be1be47f887fb14c037",
       "text_path": "book/chapters/CH062_9dbdf3d4dfc62d26ac4442c5b5d2bc579c33cc8b62911be1be47f887fb14c037.txt",
       "title": "给她留一条边"
+    },
+    {
+      "han_count": 8881,
+      "number": 63,
+      "publication_status": "unconfirmed",
+      "sha256": "2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36",
+      "text_path": "book/chapters/CH063_2c2d1d4a818e79960966033c2e58cb922218eb75de4ff365238e41c1f0c35b36.txt",
+      "title": "你替我看着她"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-23T09:34:32.924117+00:00",
+  "generated_at": "2026-12-23T09:59:16.202522+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 575700,
-    "adopted_chapters": 62,
+    "actual_han": 584581,
+    "adopted_chapters": 63,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -516,7 +524,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "f0f5f2da2872eab914e8622277a9e9db2e4f2682b17a8eac517850c8d9f2a2fe"
+    "state_sha256": "49558913094ca1099a4cafdbdef2b11590aab0a113b1b01c9d25358445471d06"
   },
   "task": {
     "label": "等待作者指令",
