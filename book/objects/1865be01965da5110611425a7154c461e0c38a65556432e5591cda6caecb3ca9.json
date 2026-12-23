@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/aa17806e53e00797650b6ddefeaa6672b27b3c865e93dc4a6447e79eda3520db.json",
+  "assessment_sha256": "aa17806e53e00797650b6ddefeaa6672b27b3c865e93dc4a6447e79eda3520db",
+  "attachments": {
+    "memory": "book/objects/ba02d75e09e3f3a82659a8ea00323273eea679d330a7aa4c5cef4bc6a6f644d4.md",
+    "plan": "book/objects/c09ba470c0894c00b7bc724f3f1d6a39d1a1f973efeb70c75b1e4654ea8f92c9.md",
+    "review": "book/objects/206caedd44a0cb648ec4d73ab81034e9ddb293a6c5c4cdd873067d2785e386f6.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T06:15:20.695393+00:00",
+  "han_count": 9244,
+  "hashes": {
+    "memory": "ba02d75e09e3f3a82659a8ea00323273eea679d330a7aa4c5cef4bc6a6f644d4",
+    "plan": "c09ba470c0894c00b7bc724f3f1d6a39d1a1f973efeb70c75b1e4654ea8f92c9",
+    "review": "206caedd44a0cb648ec4d73ab81034e9ddb293a6c5c4cdd873067d2785e386f6",
+    "text": "b82f968da5420b5a7bcbdf56458437297698206057f13a776c764c19aa35bb32"
+  },
+  "number": 59,
+  "previous_record_sha256": "57307699e6f6e9341f01b98ee7bd54d2f86abde8c046aa82e02755f0c2f670c4",
+  "request_id": "XS3-long-CH059-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH059_b82f968da5420b5a7bcbdf56458437297698206057f13a776c764c19aa35bb32.txt",
+  "text_sha256": "b82f968da5420b5a7bcbdf56458437297698206057f13a776c764c19aa35bb32",
+  "title": "六周的最后十五分钟"
+}
