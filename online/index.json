@@ -524,15 +524,23 @@
       "sha256": "4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac",
       "text_path": "book/chapters/CH065_4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac.txt",
       "title": "她自己举了手"
+    },
+    {
+      "han_count": 8655,
+      "number": 66,
+      "publication_status": "unconfirmed",
+      "sha256": "1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91",
+      "text_path": "book/chapters/CH066_1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91.txt",
+      "title": "赢的那个人来吃面"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-23T15:57:08.593653+00:00",
+  "generated_at": "2026-12-23T23:48:44.114367+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 602035,
-    "adopted_chapters": 65,
+    "actual_han": 610690,
+    "adopted_chapters": 66,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -540,7 +548,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "57685be5784a32a7e7a38d464d5d512c43496f0208ae90089dd150159d1953e0"
+    "state_sha256": "a3727dbfcd6f130465409856ebe54643a2ce0c0ee14eac9cc5135cbbc18c853b"
   },
   "task": {
     "label": "等待作者指令",

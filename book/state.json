@@ -689,6 +689,17 @@
       "text_sha256": "4a7df3c29e284613a1eb27851cafadef3fd020165cef53faee93acdc819c26ac",
       "title": "她自己举了手"
     },
+    "66": {
+      "frozen_at": "2026-12-23T23:48:44.114367+00:00",
+      "han_count": 8655,
+      "number": 66,
+      "record_path": "objects/7bbf66d5194cbf18192186248c2c9cdf5651deb1b7a4b7d6269887cffc49413a.json",
+      "record_sha256": "7bbf66d5194cbf18192186248c2c9cdf5651deb1b7a4b7d6269887cffc49413a",
+      "request_id": "XS3-long-CH066-20261224",
+      "text_path": "chapters/CH066_1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91.txt",
+      "text_sha256": "1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91",
+      "title": "赢的那个人来吃面"
+    },
     "7": {
       "frozen_at": "2026-12-02T23:46:56.360916+00:00",
       "han_count": 9699,
@@ -728,10 +739,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 65,
+  "revision": 66,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-23T15:57:08.593653+00:00",
+  "updated_at": "2026-12-23T23:48:44.114367+00:00",
   "version": "7.0.1"
 }
