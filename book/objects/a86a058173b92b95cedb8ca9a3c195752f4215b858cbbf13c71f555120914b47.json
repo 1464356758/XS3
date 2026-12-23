@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/505e3fb43add938719e6e4e46fb880b1f24dec402184b086a9573781bb58ec11.json",
+  "assessment_sha256": "505e3fb43add938719e6e4e46fb880b1f24dec402184b086a9573781bb58ec11",
+  "attachments": {
+    "memory": "book/objects/cdefa5bcd3f0d4b73f82e47c8dbc2dc1b46e35400f5eead5268b9f196927e91f.md",
+    "plan": "book/objects/08c53adf64d7256c4a0eb187e05988eb289c001837d39aa45d2a20034fbb63de.md",
+    "review": "book/objects/f7540e99e0cc994cef972decfaa0c04b22f5046b1219a205029a7a34261e23b9.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T01:21:36.309839+00:00",
+  "han_count": 9596,
+  "hashes": {
+    "memory": "cdefa5bcd3f0d4b73f82e47c8dbc2dc1b46e35400f5eead5268b9f196927e91f",
+    "plan": "08c53adf64d7256c4a0eb187e05988eb289c001837d39aa45d2a20034fbb63de",
+    "review": "f7540e99e0cc994cef972decfaa0c04b22f5046b1219a205029a7a34261e23b9",
+    "text": "0b72716721dc8827bc190a90b742fb3593b7d4d8047525788743b7d8128b9452"
+  },
+  "number": 56,
+  "previous_record_sha256": "d8f9cfc777739f5016f0cf2d0fff5f77c464555fe25be9c3ce32d85d9e130e1e",
+  "request_id": "XS3-long-CH056-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH056_0b72716721dc8827bc190a90b742fb3593b7d4d8047525788743b7d8128b9452.txt",
+  "text_sha256": "0b72716721dc8827bc190a90b742fb3593b7d4d8047525788743b7d8128b9452",
+  "title": "有工钱的那个下午"
+}
