@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/54a7ffb0e4fd97906eace06160522f8017a992542378a4641d3162df368be486.json",
+  "assessment_sha256": "54a7ffb0e4fd97906eace06160522f8017a992542378a4641d3162df368be486",
+  "attachments": {
+    "memory": "book/objects/ff3281a3c7c9fdea6c9c2c57d80ba9242e35dd07f4266dbbb330c8f417d38056.md",
+    "plan": "book/objects/f2e7c6cbba0e3d3d9434e8716afb8b7beaf4d0eade90ccdc8a19f4e280e15e1d.md",
+    "review": "book/objects/949421bf2e5cbcd98073c133b94a8e8f19ad4ed65b1942251f388aad2bc07fce.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-23T07:07:17.172763+00:00",
+  "han_count": 9249,
+  "hashes": {
+    "memory": "ff3281a3c7c9fdea6c9c2c57d80ba9242e35dd07f4266dbbb330c8f417d38056",
+    "plan": "f2e7c6cbba0e3d3d9434e8716afb8b7beaf4d0eade90ccdc8a19f4e280e15e1d",
+    "review": "949421bf2e5cbcd98073c133b94a8e8f19ad4ed65b1942251f388aad2bc07fce",
+    "text": "a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d"
+  },
+  "number": 60,
+  "previous_record_sha256": "1865be01965da5110611425a7154c461e0c38a65556432e5591cda6caecb3ca9",
+  "request_id": "XS3-long-CH060-20261223",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH060_a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d.txt",
+  "text_sha256": "a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d",
+  "title": "她回来先找我"
+}

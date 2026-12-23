@@ -476,15 +476,23 @@
       "sha256": "b82f968da5420b5a7bcbdf56458437297698206057f13a776c764c19aa35bb32",
       "text_path": "book/chapters/CH059_b82f968da5420b5a7bcbdf56458437297698206057f13a776c764c19aa35bb32.txt",
       "title": "六周的最后十五分钟"
+    },
+    {
+      "han_count": 9249,
+      "number": 60,
+      "publication_status": "unconfirmed",
+      "sha256": "a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d",
+      "text_path": "book/chapters/CH060_a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d.txt",
+      "title": "她回来先找我"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-23T06:15:20.695393+00:00",
+  "generated_at": "2026-12-23T07:07:17.172763+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 549024,
-    "adopted_chapters": 59,
+    "actual_han": 558273,
+    "adopted_chapters": 60,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -492,7 +500,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "ad877e9f466d0d8157f6860b9acaa7f78555bccd808d10a7e80ae8d734df35e0"
+    "state_sha256": "30bc5cfd4b63888289ec077392f02447a830e941c0b32a210c858c3077f2c83a"
   },
   "task": {
     "label": "等待作者指令",

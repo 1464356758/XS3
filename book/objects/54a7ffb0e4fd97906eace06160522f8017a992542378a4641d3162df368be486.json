@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-23T07:07:16.850501+00:00",
+  "chapter": 60,
+  "decision": "ready",
+  "hashes": {
+    "memory": "ff3281a3c7c9fdea6c9c2c57d80ba9242e35dd07f4266dbbb330c8f417d38056",
+    "plan": "f2e7c6cbba0e3d3d9434e8716afb8b7beaf4d0eade90ccdc8a19f4e280e15e1d",
+    "review": "949421bf2e5cbcd98073c133b94a8e8f19ad4ed65b1942251f388aad2bc07fce",
+    "text": "a29e112de78c369e4c2db8daf16e0a09688895c115e93262b5cd470cb98d9d9d"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "你再给我打两个。",
+      "why": "互试已出结果，再铺一段来历会拖慢重逢；删无据录像，留她想听白荻具体怎么对付自己。"
+    },
+    "next": "八月六排早班，谁能替她站机台？眼下量出的场地又能安放哪副球门？",
+    "payoff": {
+      "quote": "我就想知道，等我回来了，你肯不肯问我一声。",
+      "why": "小芹说出想重新被邀请的心思，白荻当面问了造纸厂之行，两人也终于接完前点球。"
+    },
+    "previous": {
+      "quote": "你给我留着！",
+      "why": "离开前小芹向罗静要位置，回厂见原位有人，回到县队又须自己开口争一次同行。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "a1f434fa40f80ea072f183a097eb583b6997855fe97f3e5dd25ed90ad793971f"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
