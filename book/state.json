@@ -766,6 +766,17 @@
       "text_sha256": "4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575",
       "title": "另一双手也要吃饭"
     },
+    "72": {
+      "frozen_at": "2026-12-24T06:10:51.782997+00:00",
+      "han_count": 8795,
+      "number": 72,
+      "record_path": "objects/2b3146d77ff855f2631c7abf7579b918534699e4b9a746091d4b50b9832c7748.json",
+      "record_sha256": "2b3146d77ff855f2631c7abf7579b918534699e4b9a746091d4b50b9832c7748",
+      "request_id": "XS3-long-CH072-20261224",
+      "text_path": "chapters/CH072_89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4.txt",
+      "text_sha256": "89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4",
+      "title": "我也想你留下"
+    },
     "8": {
       "frozen_at": "2026-12-03T04:39:23.107140+00:00",
       "han_count": 8937,
@@ -794,10 +805,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 71,
+  "revision": 72,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-24T05:00:45.370228+00:00",
+  "updated_at": "2026-12-24T06:10:51.782997+00:00",
   "version": "7.0.1"
 }

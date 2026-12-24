@@ -572,15 +572,23 @@
       "sha256": "4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575",
       "text_path": "book/chapters/CH071_4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575.txt",
       "title": "另一双手也要吃饭"
+    },
+    {
+      "han_count": 8795,
+      "number": 72,
+      "publication_status": "unconfirmed",
+      "sha256": "89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4",
+      "text_path": "book/chapters/CH072_89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4.txt",
+      "title": "我也想你留下"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-24T05:00:45.370228+00:00",
+  "generated_at": "2026-12-24T06:10:51.782997+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 656277,
-    "adopted_chapters": 71,
+    "actual_han": 665072,
+    "adopted_chapters": 72,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -588,7 +596,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "43df24a12505cae5e9f18e23d5e9447337cc2a611f6e264325242ef9bf935c42"
+    "state_sha256": "62eed8463893676f0ea9ae7f6f1a3479386a9be94dcfa71143b9a30d689c1823"
   },
   "task": {
     "label": "等待作者指令",

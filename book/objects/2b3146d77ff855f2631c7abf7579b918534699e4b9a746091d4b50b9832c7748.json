@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c820bdbf8cb5641cddfbce3c163658e7e4a3bbd30ec25d0ea42bb0d6cf3e2518.json",
+  "assessment_sha256": "c820bdbf8cb5641cddfbce3c163658e7e4a3bbd30ec25d0ea42bb0d6cf3e2518",
+  "attachments": {
+    "memory": "book/objects/cf72695c9bb79816552e62c6e0df688b937474a250695a458e40ad06b4d6392b.md",
+    "plan": "book/objects/d09ab4cfd206ba8fad59c442680c5fd784d425587129af6547244024c877eabe.md",
+    "review": "book/objects/268d3d3e13ee6a7111ad1480e78fc5d00abc50f190b33f0900a0ed92a07a3d68.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T06:10:51.782997+00:00",
+  "han_count": 8795,
+  "hashes": {
+    "memory": "cf72695c9bb79816552e62c6e0df688b937474a250695a458e40ad06b4d6392b",
+    "plan": "d09ab4cfd206ba8fad59c442680c5fd784d425587129af6547244024c877eabe",
+    "review": "268d3d3e13ee6a7111ad1480e78fc5d00abc50f190b33f0900a0ed92a07a3d68",
+    "text": "89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4"
+  },
+  "number": 72,
+  "previous_record_sha256": "0dd125e386a776c81745ba44806d782ad7c16f7f125cd53a221ff427bfe2b501",
+  "request_id": "XS3-long-CH072-20261224",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH072_89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4.txt",
+  "text_sha256": "89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4",
+  "title": "我也想你留下"
+}
