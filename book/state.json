@@ -700,6 +700,17 @@
       "text_sha256": "1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91",
       "title": "赢的那个人来吃面"
     },
+    "67": {
+      "frozen_at": "2026-12-24T02:05:00.651666+00:00",
+      "han_count": 9328,
+      "number": 67,
+      "record_path": "objects/79eef9131c18a65a45999ab2ea80afb823fa8f46b9cb5d4a15361fc58aaad039.json",
+      "record_sha256": "79eef9131c18a65a45999ab2ea80afb823fa8f46b9cb5d4a15361fc58aaad039",
+      "request_id": "XS3-long-CH067-20261224",
+      "text_path": "chapters/CH067_dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8.txt",
+      "text_sha256": "dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8",
+      "title": "饭碗底下有个印"
+    },
     "7": {
       "frozen_at": "2026-12-02T23:46:56.360916+00:00",
       "han_count": 9699,
@@ -739,10 +750,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 66,
+  "revision": 67,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-23T23:48:44.114367+00:00",
+  "updated_at": "2026-12-24T02:05:00.651666+00:00",
   "version": "7.0.1"
 }

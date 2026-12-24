@@ -532,15 +532,23 @@
       "sha256": "1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91",
       "text_path": "book/chapters/CH066_1c09f034b061402806991bc5dca1d061a6d52b23596d4fd16d36130e8aa99c91.txt",
       "title": "赢的那个人来吃面"
+    },
+    {
+      "han_count": 9328,
+      "number": 67,
+      "publication_status": "unconfirmed",
+      "sha256": "dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8",
+      "text_path": "book/chapters/CH067_dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8.txt",
+      "title": "饭碗底下有个印"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-23T23:48:44.114367+00:00",
+  "generated_at": "2026-12-24T02:05:00.651666+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 610690,
-    "adopted_chapters": 66,
+    "actual_han": 620018,
+    "adopted_chapters": 67,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -548,7 +556,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "a3727dbfcd6f130465409856ebe54643a2ce0c0ee14eac9cc5135cbbc18c853b"
+    "state_sha256": "8036ca380afb14cc0832f8e77629a4fb5e672fc63694eed3d35ebe623a8e9628"
   },
   "task": {
     "label": "等待作者指令",

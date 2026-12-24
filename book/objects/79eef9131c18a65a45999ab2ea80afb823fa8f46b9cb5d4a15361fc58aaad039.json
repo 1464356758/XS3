@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/b6f93f69fca5501e74d31a59acff2d9ab1e150fe08e5b84e1fd694d3b76c497e.json",
+  "assessment_sha256": "b6f93f69fca5501e74d31a59acff2d9ab1e150fe08e5b84e1fd694d3b76c497e",
+  "attachments": {
+    "memory": "book/objects/2e1e7c0c70e72a9e1c8b44f9f197f6237d1553e25da554dd90f4e61897a0a4ec.md",
+    "plan": "book/objects/cb1d55149733cb6184812cc09d8549e2df590b41e958c99185ff38336923600b.md",
+    "review": "book/objects/a7f77d08093f9618fd366c3e9775141bd89ba02692018226a7b15bdf46470072.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T02:05:00.651666+00:00",
+  "han_count": 9328,
+  "hashes": {
+    "memory": "2e1e7c0c70e72a9e1c8b44f9f197f6237d1553e25da554dd90f4e61897a0a4ec",
+    "plan": "cb1d55149733cb6184812cc09d8549e2df590b41e958c99185ff38336923600b",
+    "review": "a7f77d08093f9618fd366c3e9775141bd89ba02692018226a7b15bdf46470072",
+    "text": "dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8"
+  },
+  "number": 67,
+  "previous_record_sha256": "7bbf66d5194cbf18192186248c2c9cdf5651deb1b7a4b7d6269887cffc49413a",
+  "request_id": "XS3-long-CH067-20261224",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH067_dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8.txt",
+  "text_sha256": "dd10f53548ef638931e424daffca992e09b5e50443de8c692ee9d5c1cc4fa5e8",
+  "title": "饭碗底下有个印"
+}
