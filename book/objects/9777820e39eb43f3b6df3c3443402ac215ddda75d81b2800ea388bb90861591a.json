@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/450f29e6b80fdb1f91b649d6287f2216132fa020e51ce20a31a66dd46954f4ad.json",
+  "assessment_sha256": "450f29e6b80fdb1f91b649d6287f2216132fa020e51ce20a31a66dd46954f4ad",
+  "attachments": {
+    "memory": "book/objects/a2d1ed915af70f46339e04766bb43c35c59e7da0c968bbaccce8a87836a638dc.md",
+    "plan": "book/objects/5e4d4859b237ba0ab0f9b9460d9a7e2cd01f1b38c08b4335d3f34f2fedb9510f.md",
+    "review": "book/objects/a85efd060e6fae20bffe900fb7a80f92d91051975bae32b38178c12ddb804e44.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T04:15:21.356575+00:00",
+  "han_count": 9105,
+  "hashes": {
+    "memory": "a2d1ed915af70f46339e04766bb43c35c59e7da0c968bbaccce8a87836a638dc",
+    "plan": "5e4d4859b237ba0ab0f9b9460d9a7e2cd01f1b38c08b4335d3f34f2fedb9510f",
+    "review": "a85efd060e6fae20bffe900fb7a80f92d91051975bae32b38178c12ddb804e44",
+    "text": "ec69cb51b9012337b6db675ac3971a70520b441b52a75fd3c9dfcc80a4dc3dc2"
+  },
+  "number": 69,
+  "previous_record_sha256": "0309666b90afb49f1cdb624457a7cc4397122207f530e3aa50ce37c2866e59fb",
+  "request_id": "XS3-long-CH069-20261224",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH069_ec69cb51b9012337b6db675ac3971a70520b441b52a75fd3c9dfcc80a4dc3dc2.txt",
+  "text_sha256": "ec69cb51b9012337b6db675ac3971a70520b441b52a75fd3c9dfcc80a4dc3dc2",
+  "title": "罗静丢了个球"
+}

@@ -548,15 +548,23 @@
       "sha256": "6b06a857fdd785052a54a2680f604c85b3b946f29f7875c33daf465594846fb6",
       "text_path": "book/chapters/CH068_6b06a857fdd785052a54a2680f604c85b3b946f29f7875c33daf465594846fb6.txt",
       "title": "两点半谁来开门"
+    },
+    {
+      "han_count": 9105,
+      "number": 69,
+      "publication_status": "unconfirmed",
+      "sha256": "ec69cb51b9012337b6db675ac3971a70520b441b52a75fd3c9dfcc80a4dc3dc2",
+      "text_path": "book/chapters/CH069_ec69cb51b9012337b6db675ac3971a70520b441b52a75fd3c9dfcc80a4dc3dc2.txt",
+      "title": "罗静丢了个球"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-24T02:38:26.730645+00:00",
+  "generated_at": "2026-12-24T04:15:21.356575+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 629331,
-    "adopted_chapters": 68,
+    "actual_han": 638436,
+    "adopted_chapters": 69,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -564,7 +572,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "fd2c9c5377782e3e651454be990ab5e0a33f07af02026cf137aa1b3e7893e708"
+    "state_sha256": "78b7a9bcd43afbc6c9660288cafe00d2aeaef3ad5903155c1614346bdf66c514"
   },
   "task": {
     "label": "等待作者指令",
