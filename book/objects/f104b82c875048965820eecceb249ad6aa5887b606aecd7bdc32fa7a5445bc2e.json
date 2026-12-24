@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/086e915e8b57fc5b7a33eb50b5340b793c8d3f04294ca54e1118d928bec67981.json",
+  "assessment_sha256": "086e915e8b57fc5b7a33eb50b5340b793c8d3f04294ca54e1118d928bec67981",
+  "attachments": {
+    "memory": "book/objects/7aeec071c5e2b9684962dda97f2a3a8aa9316d73269ee0528c4420ddff055bd3.md",
+    "plan": "book/objects/7aadb61e1e97941f56f4d65e3df0aee89da1be1a49a6090cb55c7afa5941cd7d.md",
+    "review": "book/objects/59d63b4d5c4f5db2b75ebfcc7f1b4f56d76926802a528b20d12016929453dae4.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T23:45:47.405169+00:00",
+  "han_count": 9439,
+  "hashes": {
+    "memory": "7aeec071c5e2b9684962dda97f2a3a8aa9316d73269ee0528c4420ddff055bd3",
+    "plan": "7aadb61e1e97941f56f4d65e3df0aee89da1be1a49a6090cb55c7afa5941cd7d",
+    "review": "59d63b4d5c4f5db2b75ebfcc7f1b4f56d76926802a528b20d12016929453dae4",
+    "text": "b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f"
+  },
+  "number": 73,
+  "previous_record_sha256": "2b3146d77ff855f2631c7abf7579b918534699e4b9a746091d4b50b9832c7748",
+  "request_id": "XS3-long-CH073-20261225",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH073_b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f.txt",
+  "text_sha256": "b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f",
+  "title": "两点以后归她们"
+}

@@ -580,15 +580,23 @@
       "sha256": "89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4",
       "text_path": "book/chapters/CH072_89a950fdd8ba57b27ff105223331358c92f1c8d95ebb86eb4e1549c28d7cf6b4.txt",
       "title": "我也想你留下"
+    },
+    {
+      "han_count": 9439,
+      "number": 73,
+      "publication_status": "unconfirmed",
+      "sha256": "b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f",
+      "text_path": "book/chapters/CH073_b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f.txt",
+      "title": "两点以后归她们"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-24T06:10:51.782997+00:00",
+  "generated_at": "2026-12-24T23:45:47.405169+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 665072,
-    "adopted_chapters": 72,
+    "actual_han": 674511,
+    "adopted_chapters": 73,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -596,7 +604,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "62eed8463893676f0ea9ae7f6f1a3479386a9be94dcfa71143b9a30d689c1823"
+    "state_sha256": "748b3940a7c18867b5cf917ad635ae1dcff2068d4a97d2e7467567f66b5dfbdb"
   },
   "task": {
     "label": "等待作者指令",
