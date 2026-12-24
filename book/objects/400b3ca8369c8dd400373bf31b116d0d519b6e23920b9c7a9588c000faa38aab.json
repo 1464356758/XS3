@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c972e3f098d74988d3bae5c2dcd30902a04e634b87bbc918624b00afa1debaff.json",
+  "assessment_sha256": "c972e3f098d74988d3bae5c2dcd30902a04e634b87bbc918624b00afa1debaff",
+  "attachments": {
+    "memory": "book/objects/acc1fe60997584af68014a9ee369152cbd2e496ff39617460366c956810bf89f.md",
+    "plan": "book/objects/521e1f290e44be08142bded6d611f83a75ed3ff849f174e86ace34fd6f71ef07.md",
+    "review": "book/objects/916a36f2fb9faf8dd21d619c5821765610b0d749e6f80645af046a2a3a094581.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T04:40:48.561894+00:00",
+  "han_count": 8991,
+  "hashes": {
+    "memory": "acc1fe60997584af68014a9ee369152cbd2e496ff39617460366c956810bf89f",
+    "plan": "521e1f290e44be08142bded6d611f83a75ed3ff849f174e86ace34fd6f71ef07",
+    "review": "916a36f2fb9faf8dd21d619c5821765610b0d749e6f80645af046a2a3a094581",
+    "text": "91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792"
+  },
+  "number": 70,
+  "previous_record_sha256": "9777820e39eb43f3b6df3c3443402ac215ddda75d81b2800ea388bb90861591a",
+  "request_id": "XS3-long-CH070-20261224",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH070_91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792.txt",
+  "text_sha256": "91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792",
+  "title": "秋天跟我们走"
+}

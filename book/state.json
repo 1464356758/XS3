@@ -744,6 +744,17 @@
       "text_sha256": "2e91e170c73f36b0a017fbd7c54e89417a9113ba391b5590a049b456d3e36d04",
       "title": "你别给我占座了"
     },
+    "70": {
+      "frozen_at": "2026-12-24T04:40:48.561894+00:00",
+      "han_count": 8991,
+      "number": 70,
+      "record_path": "objects/400b3ca8369c8dd400373bf31b116d0d519b6e23920b9c7a9588c000faa38aab.json",
+      "record_sha256": "400b3ca8369c8dd400373bf31b116d0d519b6e23920b9c7a9588c000faa38aab",
+      "request_id": "XS3-long-CH070-20261224",
+      "text_path": "chapters/CH070_91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792.txt",
+      "text_sha256": "91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792",
+      "title": "秋天跟我们走"
+    },
     "8": {
       "frozen_at": "2026-12-03T04:39:23.107140+00:00",
       "han_count": 8937,
@@ -772,10 +783,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 69,
+  "revision": 70,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-24T04:15:21.356575+00:00",
+  "updated_at": "2026-12-24T04:40:48.561894+00:00",
   "version": "7.0.1"
 }

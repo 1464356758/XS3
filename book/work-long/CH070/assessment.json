@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-24T04:40:47.614647+00:00",
+  "chapter": 70,
+  "decision": "ready",
+  "hashes": {
+    "memory": "acc1fe60997584af68014a9ee369152cbd2e496ff39617460366c956810bf89f",
+    "plan": "521e1f290e44be08142bded6d611f83a75ed3ff849f174e86ace34fd6f71ef07",
+    "review": "916a36f2fb9faf8dd21d619c5821765610b0d749e6f80645af046a2a3a094581",
+    "text": "91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "那辆车子已经叫人骑上了",
+      "why": "邀约后读者急着听条件，保留扎裤腰的动作，到厂戴帽子才发现少了皮筋。"
+    },
+    "next": "小芹能把整台交给方美娟，却还能要她十一月退下来吗？",
+    "payoff": {
+      "quote": "一个罗静，一个姚小芹。",
+      "why": "她得到一个明确席位，问到三分钟也得跟车才知道要拿多少个班来换。"
+    },
+    "previous": {
+      "quote": "秋天出去打客场，我想带个敢给她的。",
+      "why": "上回把球发回左路得到面谈，这次她还要问连坐两个月有没有津贴。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "8ff9b623f26e552615af4223a3e50cc3232b708bb197fccb9336d5a46b0eadb4"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
