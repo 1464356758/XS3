@@ -564,15 +564,23 @@
       "sha256": "91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792",
       "text_path": "book/chapters/CH070_91551370d85142b9618e27844ff50df0234c5a2075fead8731bdf1b96b435792.txt",
       "title": "秋天跟我们走"
+    },
+    {
+      "han_count": 8850,
+      "number": 71,
+      "publication_status": "unconfirmed",
+      "sha256": "4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575",
+      "text_path": "book/chapters/CH071_4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575.txt",
+      "title": "另一双手也要吃饭"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-24T04:40:48.561894+00:00",
+  "generated_at": "2026-12-24T05:00:45.370228+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 647427,
-    "adopted_chapters": 70,
+    "actual_han": 656277,
+    "adopted_chapters": 71,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -580,7 +588,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "109f41bc2e7a398516aed2f30266ce775da18a3a43f123362912f3086f48f537"
+    "state_sha256": "43df24a12505cae5e9f18e23d5e9447337cc2a611f6e264325242ef9bf935c42"
   },
   "task": {
     "label": "等待作者指令",

@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/a65698d25c85fef7a312f6fe3f6be8217ca7f9e4b3ef9ba73bb00f070ed7cb8d.json",
+  "assessment_sha256": "a65698d25c85fef7a312f6fe3f6be8217ca7f9e4b3ef9ba73bb00f070ed7cb8d",
+  "attachments": {
+    "memory": "book/objects/073ab820cde6619aadbee26706bafd17e299aed83527b0efce3eec006a940791.md",
+    "plan": "book/objects/f2c5a9adb343f8ffa7a1004887e462ea1090eaa539ed1fea42b4441e2c2777bb.md",
+    "review": "book/objects/4b7cd0e1f60f5721bfb5e1ce6e38ac5a7fe6a8e5665676f50b9e68c027292c31.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-24T05:00:45.370228+00:00",
+  "han_count": 8850,
+  "hashes": {
+    "memory": "073ab820cde6619aadbee26706bafd17e299aed83527b0efce3eec006a940791",
+    "plan": "f2c5a9adb343f8ffa7a1004887e462ea1090eaa539ed1fea42b4441e2c2777bb",
+    "review": "4b7cd0e1f60f5721bfb5e1ce6e38ac5a7fe6a8e5665676f50b9e68c027292c31",
+    "text": "4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575"
+  },
+  "number": 71,
+  "previous_record_sha256": "400b3ca8369c8dd400373bf31b116d0d519b6e23920b9c7a9588c000faa38aab",
+  "request_id": "XS3-long-CH071-20261224",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH071_4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575.txt",
+  "text_sha256": "4f383e2e2d8695f3042010a88bc57ea56a42550f7a2fbe38f41ea2b897864575",
+  "title": "另一双手也要吃饭"
+}
