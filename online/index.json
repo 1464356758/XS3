@@ -612,15 +612,23 @@
       "sha256": "56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e",
       "text_path": "book/chapters/CH076_56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e.txt",
       "title": "六分钟够我出汗"
+    },
+    {
+      "han_count": 9384,
+      "number": 77,
+      "publication_status": "unconfirmed",
+      "sha256": "a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf",
+      "text_path": "book/chapters/CH077_a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf.txt",
+      "title": "回来的孩子比出去的多"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-26T02:14:06.111267+00:00",
+  "generated_at": "2026-12-26T04:51:32.984875+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 701829,
-    "adopted_chapters": 76,
+    "actual_han": 711213,
+    "adopted_chapters": 77,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -628,7 +636,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "7b0a8d384f5b02318f3390d8db65c2cf1bbfe7dbc78748432458921f66234d23"
+    "state_sha256": "b50b9df92e19e12bae1a1373fbfdac5103944050c961a2f76bd6a2e8c2e58a4c"
   },
   "task": {
     "label": "等待作者指令",

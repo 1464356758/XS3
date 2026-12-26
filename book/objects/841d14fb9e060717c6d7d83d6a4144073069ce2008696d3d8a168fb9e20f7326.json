@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/099b76237a37cf363e2c169073890bc4e60d87c31a35ceec6f0e6d39ccf2c06b.json",
+  "assessment_sha256": "099b76237a37cf363e2c169073890bc4e60d87c31a35ceec6f0e6d39ccf2c06b",
+  "attachments": {
+    "memory": "book/objects/b9e88da02d2f16b420303dc41d8ff47e395de9d4da8afdd20e898cff8b3c142c.md",
+    "plan": "book/objects/f30b209938976a90fe5d0a8311b12ec9f2d0fa781940a325f1e081c30ef27777.md",
+    "review": "book/objects/c821f070c1ecf9b629c1a5a835f91cfff2fbf127b8c19e52f344b75492a65a23.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T04:51:32.984875+00:00",
+  "han_count": 9384,
+  "hashes": {
+    "memory": "b9e88da02d2f16b420303dc41d8ff47e395de9d4da8afdd20e898cff8b3c142c",
+    "plan": "f30b209938976a90fe5d0a8311b12ec9f2d0fa781940a325f1e081c30ef27777",
+    "review": "c821f070c1ecf9b629c1a5a835f91cfff2fbf127b8c19e52f344b75492a65a23",
+    "text": "a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf"
+  },
+  "number": 77,
+  "previous_record_sha256": "7651f14b7ae1e2b43343e310570d8f8fef3074895c33c0147bdd5b365af70057",
+  "request_id": "XS3-long-CH077-20261226",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH077_a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf.txt",
+  "text_sha256": "a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf",
+  "title": "回来的孩子比出去的多"
+}
