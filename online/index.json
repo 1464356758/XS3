@@ -620,15 +620,23 @@
       "sha256": "a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf",
       "text_path": "book/chapters/CH077_a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf.txt",
       "title": "回来的孩子比出去的多"
+    },
+    {
+      "han_count": 9847,
+      "number": 78,
+      "publication_status": "unconfirmed",
+      "sha256": "689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744",
+      "text_path": "book/chapters/CH078_689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744.txt",
+      "title": "这副门搬去哪"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-26T04:51:32.984875+00:00",
+  "generated_at": "2026-12-26T05:04:50.978307+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 711213,
-    "adopted_chapters": 77,
+    "actual_han": 721060,
+    "adopted_chapters": 78,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -636,7 +644,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "b50b9df92e19e12bae1a1373fbfdac5103944050c961a2f76bd6a2e8c2e58a4c"
+    "state_sha256": "37c4b5a3d1b3ddbd3bfdefad2bc25a376b29ed71b8f8991aa98f00e2ea6e01d5"
   },
   "task": {
     "label": "等待作者指令",

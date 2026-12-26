@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/4d9eb5f5ac1520283227b306379c1971efe6071ec39d70e5ce8f8703371fda86.json",
+  "assessment_sha256": "4d9eb5f5ac1520283227b306379c1971efe6071ec39d70e5ce8f8703371fda86",
+  "attachments": {
+    "memory": "book/objects/33e71b21c7bf4f7be20b85be40fdbd5aab370421ba348c5d69a05550043fc503.md",
+    "plan": "book/objects/1cf59f8d3a22ee6d73e920d1558a6cee5353612039e171302bd8badc93e739f7.md",
+    "review": "book/objects/f23daf11c0ed6db9c5e581141c9c3b1129535625f22a953bba055080f2538cad.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T05:04:50.978307+00:00",
+  "han_count": 9847,
+  "hashes": {
+    "memory": "33e71b21c7bf4f7be20b85be40fdbd5aab370421ba348c5d69a05550043fc503",
+    "plan": "1cf59f8d3a22ee6d73e920d1558a6cee5353612039e171302bd8badc93e739f7",
+    "review": "f23daf11c0ed6db9c5e581141c9c3b1129535625f22a953bba055080f2538cad",
+    "text": "689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744"
+  },
+  "number": 78,
+  "previous_record_sha256": "841d14fb9e060717c6d7d83d6a4144073069ce2008696d3d8a168fb9e20f7326",
+  "request_id": "XS3-long-CH078-20261226",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH078_689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744.txt",
+  "text_sha256": "689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744",
+  "title": "这副门搬去哪"
+}

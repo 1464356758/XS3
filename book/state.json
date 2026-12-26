@@ -832,6 +832,17 @@
       "text_sha256": "a2589b5b37356dfac851b14d49ddbb2248ac3efcabdac8f69e2b72dcf77b6bdf",
       "title": "回来的孩子比出去的多"
     },
+    "78": {
+      "frozen_at": "2026-12-26T05:04:50.978307+00:00",
+      "han_count": 9847,
+      "number": 78,
+      "record_path": "objects/c6cc45732029b325d68eb2ac14c2bfdbec66d375cb86455fcdcb9adb505fc8f7.json",
+      "record_sha256": "c6cc45732029b325d68eb2ac14c2bfdbec66d375cb86455fcdcb9adb505fc8f7",
+      "request_id": "XS3-long-CH078-20261226",
+      "text_path": "chapters/CH078_689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744.txt",
+      "text_sha256": "689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744",
+      "title": "这副门搬去哪"
+    },
     "8": {
       "frozen_at": "2026-12-03T04:39:23.107140+00:00",
       "han_count": 8937,
@@ -860,10 +871,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 77,
+  "revision": 78,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-26T04:51:32.984875+00:00",
+  "updated_at": "2026-12-26T05:04:50.978307+00:00",
   "version": "7.0.1"
 }
