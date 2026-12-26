@@ -604,15 +604,23 @@
       "sha256": "0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58",
       "text_path": "book/chapters/CH075_0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58.txt",
       "title": "寄给谁的第一笔钱"
+    },
+    {
+      "han_count": 8911,
+      "number": 76,
+      "publication_status": "unconfirmed",
+      "sha256": "56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e",
+      "text_path": "book/chapters/CH076_56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e.txt",
+      "title": "六分钟够我出汗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-26T00:40:55.431742+00:00",
+  "generated_at": "2026-12-26T02:14:06.111267+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 692918,
-    "adopted_chapters": 75,
+    "actual_han": 701829,
+    "adopted_chapters": 76,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -620,7 +628,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "52f4e38cd743041cce82bef7eb99493186def2b25c126c1e09c2fa4cdb405e44"
+    "state_sha256": "7b0a8d384f5b02318f3390d8db65c2cf1bbfe7dbc78748432458921f66234d23"
   },
   "task": {
     "label": "等待作者指令",

@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/22df993e5b2965a40cb42bcd5df7bbbd6cc3fc77a3076a43cc206597dba15c02.json",
+  "assessment_sha256": "22df993e5b2965a40cb42bcd5df7bbbd6cc3fc77a3076a43cc206597dba15c02",
+  "attachments": {
+    "memory": "book/objects/0fbac171b134a0b64e4463eb2be4d61758278674c6cf39292a1311f449b21b16.md",
+    "plan": "book/objects/b0ce87432200c1488eca7dd6bad4e7e7e93dfc15d94e198e2d20d573204b708d.md",
+    "review": "book/objects/b80b8d099bbacb5bc125815b2b7c53c4f8bb8cdc70b81bac8d650b0c9cf9df12.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T02:14:06.111267+00:00",
+  "han_count": 8911,
+  "hashes": {
+    "memory": "0fbac171b134a0b64e4463eb2be4d61758278674c6cf39292a1311f449b21b16",
+    "plan": "b0ce87432200c1488eca7dd6bad4e7e7e93dfc15d94e198e2d20d573204b708d",
+    "review": "b80b8d099bbacb5bc125815b2b7c53c4f8bb8cdc70b81bac8d650b0c9cf9df12",
+    "text": "56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e"
+  },
+  "number": 76,
+  "previous_record_sha256": "f85f9356cf9f50cb1c20807901d06d04226e3889aa2be65e0fd7e863299da329",
+  "request_id": "XS3-long-CH076-20261226",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH076_56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e.txt",
+  "text_sha256": "56ee7b5c3a6bf1cab75fdb0457eb262638cc95f64d13fddb5190e54aed41d56e",
+  "title": "六分钟够我出汗"
+}
