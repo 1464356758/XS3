@@ -628,15 +628,23 @@
       "sha256": "689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744",
       "text_path": "book/chapters/CH078_689a042b51ccfc51a19333c7f98444ee02fc59940e990dd2a0013639e60b2744.txt",
       "title": "这副门搬去哪"
+    },
+    {
+      "han_count": 9845,
+      "number": 79,
+      "publication_status": "unconfirmed",
+      "sha256": "98647a60a9e2e4bf1dee76445e637c49d216286aac822ee7623e25966b2c5b70",
+      "text_path": "book/chapters/CH079_98647a60a9e2e4bf1dee76445e637c49d216286aac822ee7623e25966b2c5b70.txt",
+      "title": "客人要赢才肯来"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-26T05:04:50.978307+00:00",
+  "generated_at": "2026-12-26T17:11:45.576377+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 721060,
-    "adopted_chapters": 78,
+    "actual_han": 730905,
+    "adopted_chapters": 79,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -644,7 +652,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "37c4b5a3d1b3ddbd3bfdefad2bc25a376b29ed71b8f8991aa98f00e2ea6e01d5"
+    "state_sha256": "da8bac20ccc6c3f970d431050cda2983bc5aeb2d0830a75a25893db0409809b6"
   },
   "task": {
     "label": "等待作者指令",

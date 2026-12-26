@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/e2a26dfbb8f51bdd50f12d6a8ba979a793d924ec3bcc987d5217b2c2466f8dc2.json",
+  "assessment_sha256": "e2a26dfbb8f51bdd50f12d6a8ba979a793d924ec3bcc987d5217b2c2466f8dc2",
+  "attachments": {
+    "memory": "book/objects/c5afb12de2c90429e893697f5fe8bd7e9654c829a056cf3a96e0cddaaf783bbf.md",
+    "plan": "book/objects/61dbde0c526a4ebab46b628490496839690bed85eb52815dde12b84700855551.md",
+    "review": "book/objects/1467b7cadf5e052446dcd6f4fd1103e4dff9fad4d8444708340e3ce4045a444b.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T17:11:45.576377+00:00",
+  "han_count": 9845,
+  "hashes": {
+    "memory": "c5afb12de2c90429e893697f5fe8bd7e9654c829a056cf3a96e0cddaaf783bbf",
+    "plan": "61dbde0c526a4ebab46b628490496839690bed85eb52815dde12b84700855551",
+    "review": "1467b7cadf5e052446dcd6f4fd1103e4dff9fad4d8444708340e3ce4045a444b",
+    "text": "98647a60a9e2e4bf1dee76445e637c49d216286aac822ee7623e25966b2c5b70"
+  },
+  "number": 79,
+  "previous_record_sha256": "c6cc45732029b325d68eb2ac14c2bfdbec66d375cb86455fcdcb9adb505fc8f7",
+  "request_id": "XS3-long-CH079-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH079_98647a60a9e2e4bf1dee76445e637c49d216286aac822ee7623e25966b2c5b70.txt",
+  "text_sha256": "98647a60a9e2e4bf1dee76445e637c49d216286aac822ee7623e25966b2c5b70",
+  "title": "客人要赢才肯来"
+}
