@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c9285baa2553413b0281b6688647d76684118819885db83d3304b883ab8cbbc9.json",
+  "assessment_sha256": "c9285baa2553413b0281b6688647d76684118819885db83d3304b883ab8cbbc9",
+  "attachments": {
+    "memory": "book/objects/536ff2bb96173b13cb9e66dbbd4017c4a7c88e6b0501e682e8ad8b8e16863797.md",
+    "plan": "book/objects/c3fac3dcb9c3b55bc1638cce13796bd6cfda9c8b116b366708325faea4da0caa.md",
+    "review": "book/objects/0fdea01b94e641c0e71ba99dccf6565348e01955cd2a80bf70f0a9bd25386b55.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T00:01:08.027186+00:00",
+  "han_count": 9027,
+  "hashes": {
+    "memory": "536ff2bb96173b13cb9e66dbbd4017c4a7c88e6b0501e682e8ad8b8e16863797",
+    "plan": "c3fac3dcb9c3b55bc1638cce13796bd6cfda9c8b116b366708325faea4da0caa",
+    "review": "0fdea01b94e641c0e71ba99dccf6565348e01955cd2a80bf70f0a9bd25386b55",
+    "text": "b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa"
+  },
+  "number": 74,
+  "previous_record_sha256": "f104b82c875048965820eecceb249ad6aa5887b606aecd7bdc32fa7a5445bc2e",
+  "request_id": "XS3-long-CH074-20261226",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH074_b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa.txt",
+  "text_sha256": "b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa",
+  "title": "那一台给你了"
+}

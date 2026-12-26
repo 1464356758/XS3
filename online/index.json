@@ -588,15 +588,23 @@
       "sha256": "b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f",
       "text_path": "book/chapters/CH073_b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f.txt",
       "title": "两点以后归她们"
+    },
+    {
+      "han_count": 9027,
+      "number": 74,
+      "publication_status": "unconfirmed",
+      "sha256": "b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa",
+      "text_path": "book/chapters/CH074_b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa.txt",
+      "title": "那一台给你了"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-24T23:45:47.405169+00:00",
+  "generated_at": "2026-12-26T00:01:08.027186+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 674511,
-    "adopted_chapters": 73,
+    "actual_han": 683538,
+    "adopted_chapters": 74,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -604,7 +612,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "748b3940a7c18867b5cf917ad635ae1dcff2068d4a97d2e7467567f66b5dfbdb"
+    "state_sha256": "465793f423f225acf2d6226e53146497bb621dfb18ec7a09fb0e46f2792144f5"
   },
   "task": {
     "label": "等待作者指令",

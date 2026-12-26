@@ -788,6 +788,17 @@
       "text_sha256": "b3ef779d9ca396bea7dfbd264abf6139fd70bb33bf44c2d452febe6d66fafd5f",
       "title": "两点以后归她们"
     },
+    "74": {
+      "frozen_at": "2026-12-26T00:01:08.027186+00:00",
+      "han_count": 9027,
+      "number": 74,
+      "record_path": "objects/1155bad27e1ac2dbccdc892d367bc64ff5546031b93a4f9ddbeb6cfa2cf27b0f.json",
+      "record_sha256": "1155bad27e1ac2dbccdc892d367bc64ff5546031b93a4f9ddbeb6cfa2cf27b0f",
+      "request_id": "XS3-long-CH074-20261226",
+      "text_path": "chapters/CH074_b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa.txt",
+      "text_sha256": "b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa",
+      "title": "那一台给你了"
+    },
     "8": {
       "frozen_at": "2026-12-03T04:39:23.107140+00:00",
       "han_count": 8937,
@@ -816,10 +827,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 73,
+  "revision": 74,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-24T23:45:47.405169+00:00",
+  "updated_at": "2026-12-26T00:01:08.027186+00:00",
   "version": "7.0.1"
 }
