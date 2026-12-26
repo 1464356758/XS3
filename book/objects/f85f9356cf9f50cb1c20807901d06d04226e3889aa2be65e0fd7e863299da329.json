@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5046efc916b45cd64b5b51b4ceddfeb3185e29d981e2db78a0151febb0b3e2e7.json",
+  "assessment_sha256": "5046efc916b45cd64b5b51b4ceddfeb3185e29d981e2db78a0151febb0b3e2e7",
+  "attachments": {
+    "memory": "book/objects/bd8df92c7f63ca3180a670600f64836733cba2e716cdfc7e778692ff6a770c48.md",
+    "plan": "book/objects/890a9223774899b88a2c6327a003a1a7f29f827562fbae6cdff96b88d982f903.md",
+    "review": "book/objects/b0af9bf99f8fa449e96d83320bcc832d9a76778f7e73546a811b214acd5985c8.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-26T00:40:55.431742+00:00",
+  "han_count": 9380,
+  "hashes": {
+    "memory": "bd8df92c7f63ca3180a670600f64836733cba2e716cdfc7e778692ff6a770c48",
+    "plan": "890a9223774899b88a2c6327a003a1a7f29f827562fbae6cdff96b88d982f903",
+    "review": "b0af9bf99f8fa449e96d83320bcc832d9a76778f7e73546a811b214acd5985c8",
+    "text": "0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58"
+  },
+  "number": 75,
+  "previous_record_sha256": "1155bad27e1ac2dbccdc892d367bc64ff5546031b93a4f9ddbeb6cfa2cf27b0f",
+  "request_id": "XS3-long-CH075-20261226",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH075_0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58.txt",
+  "text_sha256": "0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58",
+  "title": "寄给谁的第一笔钱"
+}

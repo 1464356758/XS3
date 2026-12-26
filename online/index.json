@@ -596,15 +596,23 @@
       "sha256": "b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa",
       "text_path": "book/chapters/CH074_b95988d03441722415bd7b7090c92e8d45558bf7b0af4302542e50247889d6aa.txt",
       "title": "那一台给你了"
+    },
+    {
+      "han_count": 9380,
+      "number": 75,
+      "publication_status": "unconfirmed",
+      "sha256": "0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58",
+      "text_path": "book/chapters/CH075_0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58.txt",
+      "title": "寄给谁的第一笔钱"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-26T00:01:08.027186+00:00",
+  "generated_at": "2026-12-26T00:40:55.431742+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 683538,
-    "adopted_chapters": 74,
+    "actual_han": 692918,
+    "adopted_chapters": 75,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -612,7 +620,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "465793f423f225acf2d6226e53146497bb621dfb18ec7a09fb0e46f2792144f5"
+    "state_sha256": "52f4e38cd743041cce82bef7eb99493186def2b25c126c1e09c2fa4cdb405e44"
   },
   "task": {
     "label": "等待作者指令",

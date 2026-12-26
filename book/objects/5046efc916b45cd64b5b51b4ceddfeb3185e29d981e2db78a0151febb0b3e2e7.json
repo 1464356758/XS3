@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-26T00:40:54.758083+00:00",
+  "chapter": 75,
+  "decision": "ready",
+  "hashes": {
+    "memory": "bd8df92c7f63ca3180a670600f64836733cba2e716cdfc7e778692ff6a770c48",
+    "plan": "890a9223774899b88a2c6327a003a1a7f29f827562fbae6cdff96b88d982f903",
+    "review": "b0af9bf99f8fa449e96d83320bcc832d9a76778f7e73546a811b214acd5985c8",
+    "text": "0919e0d7f73805e0e4c21347bca8a3a60c489c54e83243c8644f52243bea9b58"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "你们能自己开火？",
+      "why": "买鞋悬着时转进早市虾筐，保留为午饭和新队友埋线，回到三十块分法。"
+    },
+    "next": "出门有了落脚处，身为二门真正能踢几分钟？",
+    "payoff": {
+      "quote": "她改主意了。到时候把球抱高一点。",
+      "why": "原想藏起破鞋，寄过钱补好鞋，姚愿把那条线留在合影里。"
+    },
+    "previous": {
+      "quote": "我现在可没工钱了。",
+      "why": "交掉机台，头一笔津贴既要寄家用又得让自己跟得上队车。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "95722212831612aaab2b9a3d534e7e4ee0bdfe8b056f4542536dd07c5c57c5b1"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
