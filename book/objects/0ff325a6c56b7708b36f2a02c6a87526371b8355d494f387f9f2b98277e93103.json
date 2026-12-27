@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/03e0e242c3d81f61ce4de9c44d0dd2626c6ff39a355d1ef5911747e08c79b477.json",
+  "assessment_sha256": "03e0e242c3d81f61ce4de9c44d0dd2626c6ff39a355d1ef5911747e08c79b477",
+  "attachments": {
+    "memory": "book/objects/e9eb1c44bd81f6b0a9c621f8b86fad9d6cdc609f819a2cd5f72d861d5b3ad279.md",
+    "plan": "book/objects/b761c29c3c54fb961218b2dae2d54feb7ceb26cd6aff56e931a512357e3407db.md",
+    "review": "book/objects/7ee92d3d66818ff2a6eb8b0f4a10b68c54d459a5ed94823fc65ca911d4e162b7.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T05:40:47.886051+00:00",
+  "han_count": 9856,
+  "hashes": {
+    "memory": "e9eb1c44bd81f6b0a9c621f8b86fad9d6cdc609f819a2cd5f72d861d5b3ad279",
+    "plan": "b761c29c3c54fb961218b2dae2d54feb7ceb26cd6aff56e931a512357e3407db",
+    "review": "7ee92d3d66818ff2a6eb8b0f4a10b68c54d459a5ed94823fc65ca911d4e162b7",
+    "text": "d1e9299778000215d06116ec53a1061c9e26c816148a5c82dbda5d45fdaf3022"
+  },
+  "number": 83,
+  "previous_record_sha256": "03471133f5402fdb0cd76731274a8cd032e80972563a9d2e6e6aebbd03d0e7b7",
+  "request_id": "XS3-long-CH083-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH083_d1e9299778000215d06116ec53a1061c9e26c816148a5c82dbda5d45fdaf3022.txt",
+  "text_sha256": "d1e9299778000215d06116ec53a1061c9e26c816148a5c82dbda5d45fdaf3022",
+  "title": "为什么又是你"
+}

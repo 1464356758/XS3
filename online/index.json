@@ -660,15 +660,23 @@
       "sha256": "484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a",
       "text_path": "book/chapters/CH082_484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a.txt",
       "title": "教练问到我"
+    },
+    {
+      "han_count": 9856,
+      "number": 83,
+      "publication_status": "unconfirmed",
+      "sha256": "d1e9299778000215d06116ec53a1061c9e26c816148a5c82dbda5d45fdaf3022",
+      "text_path": "book/chapters/CH083_d1e9299778000215d06116ec53a1061c9e26c816148a5c82dbda5d45fdaf3022.txt",
+      "title": "为什么又是你"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T04:57:07.367536+00:00",
+  "generated_at": "2026-12-27T05:40:47.886051+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 760562,
-    "adopted_chapters": 82,
+    "actual_han": 770418,
+    "adopted_chapters": 83,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -676,7 +684,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "80580b55802b3fb0579dd259f1c0d3c9db45a179ef1715b3ef0d7e432b00e18c"
+    "state_sha256": "47438fc3eb2a7679200a8bbc4d90482adc43b0d73baec093cc59a2bdafb41a88"
   },
   "task": {
     "label": "等待作者指令",
