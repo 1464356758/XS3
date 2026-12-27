@@ -942,6 +942,17 @@
       "text_sha256": "62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5",
       "title": "没有人的下午"
     },
+    "87": {
+      "frozen_at": "2026-12-27T16:22:14.725467+00:00",
+      "han_count": 9651,
+      "number": 87,
+      "record_path": "objects/a95987d8505d2de14d72c26b217892f2060f825d28a50b1505c5beebed5a2f18.json",
+      "record_sha256": "a95987d8505d2de14d72c26b217892f2060f825d28a50b1505c5beebed5a2f18",
+      "request_id": "XS3-long-CH087-20261228",
+      "text_path": "chapters/CH087_1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f.txt",
+      "text_sha256": "1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f",
+      "title": "别给我留面子"
+    },
     "9": {
       "frozen_at": "2026-12-03T05:07:32.131979+00:00",
       "han_count": 8519,
@@ -959,10 +970,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 86,
+  "revision": 87,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-27T15:52:23.042619+00:00",
+  "updated_at": "2026-12-27T16:22:14.725467+00:00",
   "version": "7.0.1"
 }

@@ -692,15 +692,23 @@
       "sha256": "62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5",
       "text_path": "book/chapters/CH086_62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5.txt",
       "title": "没有人的下午"
+    },
+    {
+      "han_count": 9651,
+      "number": 87,
+      "publication_status": "unconfirmed",
+      "sha256": "1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f",
+      "text_path": "book/chapters/CH087_1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f.txt",
+      "title": "别给我留面子"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T15:52:23.042619+00:00",
+  "generated_at": "2026-12-27T16:22:14.725467+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 799657,
-    "adopted_chapters": 86,
+    "actual_han": 809308,
+    "adopted_chapters": 87,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -708,7 +716,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "9632f36eec8898f1470de0dac82d6e9e81e60cce7d7e78fc8053ce33c04efc01"
+    "state_sha256": "a2252816d2cac3991c9922b06dbb8947ea3ec002fda8140fbe89e9700801b91f"
   },
   "task": {
     "label": "等待作者指令",

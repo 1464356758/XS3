@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/c9cbb1d8db38c91951b12e437613b6518a6870ed061c743fb8bc8bcfc3f2479e.json",
+  "assessment_sha256": "c9cbb1d8db38c91951b12e437613b6518a6870ed061c743fb8bc8bcfc3f2479e",
+  "attachments": {
+    "memory": "book/objects/07cea2d018161a66a72c4c5e2d348323112c12459d17946c3c1d25650bf40252.md",
+    "plan": "book/objects/4b791a9ffef1eb008ba07d3b4f7a28c29fa765d4189047224de4acd35eb2292c.md",
+    "review": "book/objects/edb97a1bef520954520e8a0ca8bd9c57fb1060a0a8dd0838a4e9e29e9102142d.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T16:22:14.725467+00:00",
+  "han_count": 9651,
+  "hashes": {
+    "memory": "07cea2d018161a66a72c4c5e2d348323112c12459d17946c3c1d25650bf40252",
+    "plan": "4b791a9ffef1eb008ba07d3b4f7a28c29fa765d4189047224de4acd35eb2292c",
+    "review": "edb97a1bef520954520e8a0ca8bd9c57fb1060a0a8dd0838a4e9e29e9102142d",
+    "text": "1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f"
+  },
+  "number": 87,
+  "previous_record_sha256": "d5faadf4537d2e7656171706507d94f3b564d40417846a121e9e924d04e8f4bb",
+  "request_id": "XS3-long-CH087-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH087_1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f.txt",
+  "text_sha256": "1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f",
+  "title": "别给我留面子"
+}
