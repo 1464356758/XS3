@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/006271d64dec8e8e636580aeaa696209b8105b082b9023289a298e100e2554ed.json",
+  "assessment_sha256": "006271d64dec8e8e636580aeaa696209b8105b082b9023289a298e100e2554ed",
+  "attachments": {
+    "memory": "book/objects/294b7e7c52d4e73472e2ca0e9ec1fb81267d403db4a25eff06d7feaebbf7315a.md",
+    "plan": "book/objects/d01634a6945734f2ec65048f0145d57e31b3a8a1350eefd28e8c8c010f1e6f67.md",
+    "review": "book/objects/5cfa70ee9ae205f5ed3fa6acc67454d64c22bcbd6cc637c8ac5081158b32de95.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T04:46:28.862047+00:00",
+  "han_count": 9972,
+  "hashes": {
+    "memory": "294b7e7c52d4e73472e2ca0e9ec1fb81267d403db4a25eff06d7feaebbf7315a",
+    "plan": "d01634a6945734f2ec65048f0145d57e31b3a8a1350eefd28e8c8c010f1e6f67",
+    "review": "5cfa70ee9ae205f5ed3fa6acc67454d64c22bcbd6cc637c8ac5081158b32de95",
+    "text": "3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a"
+  },
+  "number": 81,
+  "previous_record_sha256": "ca5ea7e960b305e84ab0ce762d0a70f3e25f5a74ad3c51e3bc57632472050a03",
+  "request_id": "XS3-long-CH081-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH081_3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a.txt",
+  "text_sha256": "3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a",
+  "title": "吃她一脚假动作"
+}

@@ -644,15 +644,23 @@
       "sha256": "8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1",
       "text_path": "book/chapters/CH080_8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1.txt",
       "title": "我替你问了个好位置"
+    },
+    {
+      "han_count": 9972,
+      "number": 81,
+      "publication_status": "unconfirmed",
+      "sha256": "3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a",
+      "text_path": "book/chapters/CH081_3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a.txt",
+      "title": "吃她一脚假动作"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T03:31:20.388387+00:00",
+  "generated_at": "2026-12-27T04:46:28.862047+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 740659,
-    "adopted_chapters": 80,
+    "actual_han": 750631,
+    "adopted_chapters": 81,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -660,7 +668,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "08b6a391dcdbfc5c1b647b9e8a116b008595520fa9e118800be41822c301dbd7"
+    "state_sha256": "91428b7301e66710125caad3d72cf0132162f934c5f4f46fdd33dacfd769b3b3"
   },
   "task": {
     "label": "等待作者指令",
