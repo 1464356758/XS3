@@ -920,6 +920,17 @@
       "text_sha256": "cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c",
       "title": "另一把钥匙"
     },
+    "85": {
+      "frozen_at": "2026-12-27T14:04:07.463779+00:00",
+      "han_count": 9703,
+      "number": 85,
+      "record_path": "objects/04101f43abc05fa8d65e658b12f7a16f01d32ba106a7aee060ff47cbedc9dcc9.json",
+      "record_sha256": "04101f43abc05fa8d65e658b12f7a16f01d32ba106a7aee060ff47cbedc9dcc9",
+      "request_id": "XS3-long-CH085-20261227",
+      "text_path": "chapters/CH085_eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9.txt",
+      "text_sha256": "eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9",
+      "title": "给谁补这一下"
+    },
     "9": {
       "frozen_at": "2026-12-03T05:07:32.131979+00:00",
       "han_count": 8519,
@@ -937,10 +948,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 84,
+  "revision": 85,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-27T06:10:35.590224+00:00",
+  "updated_at": "2026-12-27T14:04:07.463779+00:00",
   "version": "7.0.1"
 }

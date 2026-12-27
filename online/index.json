@@ -676,15 +676,23 @@
       "sha256": "cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c",
       "text_path": "book/chapters/CH084_cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c.txt",
       "title": "另一把钥匙"
+    },
+    {
+      "han_count": 9703,
+      "number": 85,
+      "publication_status": "unconfirmed",
+      "sha256": "eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9",
+      "text_path": "book/chapters/CH085_eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9.txt",
+      "title": "给谁补这一下"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T06:10:35.590224+00:00",
+  "generated_at": "2026-12-27T14:04:07.463779+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 780319,
-    "adopted_chapters": 84,
+    "actual_han": 790022,
+    "adopted_chapters": 85,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -692,7 +700,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "807d266e926ab1c858e75b60befca5d7adbd032cc1d94f0a7a5d0e252961804f"
+    "state_sha256": "2b7fe42692b55b87fad8d0fe82bbd9b30af8aa40fdf29a44cf84858a0ef18483"
   },
   "task": {
     "label": "等待作者指令",

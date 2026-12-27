@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-27T14:04:07.136276+00:00",
+  "chapter": 85,
+  "decision": "ready",
+  "hashes": {
+    "memory": "fcd3b4a2650557bd028fe887ae3351b8961f24c2cb1ae2e103cfdf688751cb20",
+    "plan": "76be3a5bf0620c57d674581c7c81e9c4d96f493264f03eed382fc9b4205d64a8",
+    "review": "98becdc1e97e2ccd5992c43aca677a34d8f183e35dca93b95a675044db58be44",
+    "text": "eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "我瞧着你要是拿脚，连人带腿都得铲到那根竹竿上去。",
+      "why": "读者等谁回防，此处停一阵给兰英换鞋垫。两人得先把冲口的火气过完，才肯再把身后交给对方。保留按住手指的几秒。"
+    },
+    "next": "旧场最后一回踢球已经有了肯让她跑过去的人。真有机会跑到小芹跟前，白荻还能不能回到自己这边？",
+    "payoff": {
+      "quote": "梨子这才把球送了出去。",
+      "why": "她肯让白荻顶，却没放掉亲自选择给谁的权利。白荻如愿被她看了一眼，转身帮秀秀让出路，梨子母亲也看到这两步。"
+    },
+    "previous": {
+      "quote": "你往你那头跑，我自己拎着马扎跟你过去。",
+      "why": "上一章姐姐为看小芹换了班，白荻跟小芹分住。这一章梨子希望妈妈看到自己顶球，白荻也想让妈妈先看她，偏偏看她的人还得设法把球打去她空出来的门。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "b6b4f44475a2a5771ac96896ebd73372228e635efa1207bfb6652134c79343ca"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
