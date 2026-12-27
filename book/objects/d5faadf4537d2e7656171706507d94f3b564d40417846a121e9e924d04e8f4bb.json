@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/3757b8e31ffc23734bf7fcc500b3376df5461cb0bf0f6ab26349536b1091e135.json",
+  "assessment_sha256": "3757b8e31ffc23734bf7fcc500b3376df5461cb0bf0f6ab26349536b1091e135",
+  "attachments": {
+    "memory": "book/objects/3c390122a95afd151f995b9122158d606b41b5f9f39e80db9c44d0bb00da1116.md",
+    "plan": "book/objects/fc581a103aa7ac6f302860899aff2fd6c862ebc9d9f18922e89e3a55b087a136.md",
+    "review": "book/objects/5d93d9ee5104a2e5103a66e6c5eb8563349b1fad8b1a0857fb86591326fb35a9.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T15:52:23.042619+00:00",
+  "han_count": 9635,
+  "hashes": {
+    "memory": "3c390122a95afd151f995b9122158d606b41b5f9f39e80db9c44d0bb00da1116",
+    "plan": "fc581a103aa7ac6f302860899aff2fd6c862ebc9d9f18922e89e3a55b087a136",
+    "review": "5d93d9ee5104a2e5103a66e6c5eb8563349b1fad8b1a0857fb86591326fb35a9",
+    "text": "62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5"
+  },
+  "number": 86,
+  "previous_record_sha256": "04101f43abc05fa8d65e658b12f7a16f01d32ba106a7aee060ff47cbedc9dcc9",
+  "request_id": "XS3-long-CH086-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH086_62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5.txt",
+  "text_sha256": "62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5",
+  "title": "没有人的下午"
+}

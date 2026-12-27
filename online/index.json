@@ -684,15 +684,23 @@
       "sha256": "eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9",
       "text_path": "book/chapters/CH085_eab4dd42e166b4635c7b0fb90244ac1301a025640a37cd5cd185e9bc9826a7f9.txt",
       "title": "给谁补这一下"
+    },
+    {
+      "han_count": 9635,
+      "number": 86,
+      "publication_status": "unconfirmed",
+      "sha256": "62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5",
+      "text_path": "book/chapters/CH086_62e3090164b8348c4f76ef0eb8280e4498fec8c06dad12b04e74a697a5c566d5.txt",
+      "title": "没有人的下午"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T14:04:07.463779+00:00",
+  "generated_at": "2026-12-27T15:52:23.042619+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 790022,
-    "adopted_chapters": 85,
+    "actual_han": 799657,
+    "adopted_chapters": 86,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -700,7 +708,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "2b7fe42692b55b87fad8d0fe82bbd9b30af8aa40fdf29a44cf84858a0ef18483"
+    "state_sha256": "9632f36eec8898f1470de0dac82d6e9e81e60cce7d7e78fc8053ce33c04efc01"
   },
   "task": {
     "label": "等待作者指令",
