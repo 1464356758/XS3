@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/f7ed9632cd7b887bff1abec982f150b3ce48d3e54e0f2df960fdc965438b2c43.json",
+  "assessment_sha256": "f7ed9632cd7b887bff1abec982f150b3ce48d3e54e0f2df960fdc965438b2c43",
+  "attachments": {
+    "memory": "book/objects/b659980878135ab0d07d11d9d3335cfcaed013272c193d77e5411a5e1e2dd1f4.md",
+    "plan": "book/objects/ec3d133af47c4800592016d8b52c9cc9f64b553ae128bdc1f551ce68f5ce0bce.md",
+    "review": "book/objects/ddfb6ffc4d8ead2019a3c932bd3d54e379e9e69b01c6c4b24f8747cdf442541d.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T23:26:58.344846+00:00",
+  "han_count": 9532,
+  "hashes": {
+    "memory": "b659980878135ab0d07d11d9d3335cfcaed013272c193d77e5411a5e1e2dd1f4",
+    "plan": "ec3d133af47c4800592016d8b52c9cc9f64b553ae128bdc1f551ce68f5ce0bce",
+    "review": "ddfb6ffc4d8ead2019a3c932bd3d54e379e9e69b01c6c4b24f8747cdf442541d",
+    "text": "aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59"
+  },
+  "number": 88,
+  "previous_record_sha256": "a95987d8505d2de14d72c26b217892f2060f825d28a50b1505c5beebed5a2f18",
+  "request_id": "XS3-long-CH088-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH088_aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59.txt",
+  "text_sha256": "aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59",
+  "title": "门房里留两把椅子"
+}

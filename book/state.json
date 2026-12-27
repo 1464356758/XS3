@@ -953,6 +953,17 @@
       "text_sha256": "1404a76900a0e30a0bec59bf5ea757217894cde35c5943b7fceebeb90257044f",
       "title": "别给我留面子"
     },
+    "88": {
+      "frozen_at": "2026-12-27T23:26:58.344846+00:00",
+      "han_count": 9532,
+      "number": 88,
+      "record_path": "objects/5ba1e108c10cb391eddf4fd8da005600f357e5e58dfd186596a0ad49f4c39bd5.json",
+      "record_sha256": "5ba1e108c10cb391eddf4fd8da005600f357e5e58dfd186596a0ad49f4c39bd5",
+      "request_id": "XS3-long-CH088-20261228",
+      "text_path": "chapters/CH088_aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59.txt",
+      "text_sha256": "aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59",
+      "title": "门房里留两把椅子"
+    },
     "9": {
       "frozen_at": "2026-12-03T05:07:32.131979+00:00",
       "han_count": 8519,
@@ -970,10 +981,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 87,
+  "revision": 88,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-27T16:22:14.725467+00:00",
+  "updated_at": "2026-12-27T23:26:58.344846+00:00",
   "version": "7.0.1"
 }
