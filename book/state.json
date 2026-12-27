@@ -865,6 +865,17 @@
       "text_sha256": "fc934f1a24232a83ff0f81d30a780fb882617949c6e7ed4422f4aef5d96ab829",
       "title": "我就想要个好球"
     },
+    "80": {
+      "frozen_at": "2026-12-27T03:31:20.388387+00:00",
+      "han_count": 9754,
+      "number": 80,
+      "record_path": "objects/ca5ea7e960b305e84ab0ce762d0a70f3e25f5a74ad3c51e3bc57632472050a03.json",
+      "record_sha256": "ca5ea7e960b305e84ab0ce762d0a70f3e25f5a74ad3c51e3bc57632472050a03",
+      "request_id": "XS3-long-CH080-20261227",
+      "text_path": "chapters/CH080_8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1.txt",
+      "text_sha256": "8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1",
+      "title": "我替你问了个好位置"
+    },
     "9": {
       "frozen_at": "2026-12-03T05:07:32.131979+00:00",
       "han_count": 8519,
@@ -882,10 +893,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 79,
+  "revision": 80,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-26T17:11:45.576377+00:00",
+  "updated_at": "2026-12-27T03:31:20.388387+00:00",
   "version": "7.0.1"
 }

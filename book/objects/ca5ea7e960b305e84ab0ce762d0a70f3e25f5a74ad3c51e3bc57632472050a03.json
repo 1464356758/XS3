@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/096611ff09340a4c0b96cd423335bd2b5f447773ed7f3f2f81de7e6a7ded7a11.json",
+  "assessment_sha256": "096611ff09340a4c0b96cd423335bd2b5f447773ed7f3f2f81de7e6a7ded7a11",
+  "attachments": {
+    "memory": "book/objects/1e349c9899312c5d08f676a2f1b01b18287768af6bc7382d40451ee00713771b.md",
+    "plan": "book/objects/16c8045a4d2830cc3f3d1237a542b901a44667fbcef3cc1c31e5a9bea0ff995c.md",
+    "review": "book/objects/b32c6d787344ef00d9d18d30619d0f99f9e059d4cdfad4ca3efad8cfbd98429d.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T03:31:20.388387+00:00",
+  "han_count": 9754,
+  "hashes": {
+    "memory": "1e349c9899312c5d08f676a2f1b01b18287768af6bc7382d40451ee00713771b",
+    "plan": "16c8045a4d2830cc3f3d1237a542b901a44667fbcef3cc1c31e5a9bea0ff995c",
+    "review": "b32c6d787344ef00d9d18d30619d0f99f9e059d4cdfad4ca3efad8cfbd98429d",
+    "text": "8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1"
+  },
+  "number": 80,
+  "previous_record_sha256": "26e668974c3efe036c24a66e65e3af1d8f815915ad5f737ef99222c60c602156",
+  "request_id": "XS3-long-CH080-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH080_8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1.txt",
+  "text_sha256": "8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1",
+  "title": "我替你问了个好位置"
+}

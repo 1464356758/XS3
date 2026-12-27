@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-27T03:31:19.921330+00:00",
+  "chapter": 80,
+  "decision": "ready",
+  "hashes": {
+    "memory": "1e349c9899312c5d08f676a2f1b01b18287768af6bc7382d40451ee00713771b",
+    "plan": "16c8045a4d2830cc3f3d1237a542b901a44667fbcef3cc1c31e5a9bea0ff995c",
+    "review": "b32c6d787344ef00d9d18d30619d0f99f9e059d4cdfad4ca3efad8cfbd98429d",
+    "text": "8ec7360171a084433a9d9dca10590e1a6b436217cbe94f9918a9bde4d0c0b5b1"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "你怎么还随身带这个？",
+      "why": "等罗静反应时停在镊子上，保留这几秒让她先拔刺再问责，不再加旁人的评语。"
+    },
+    "next": "学会让人给自己传球，面对脚下更快的人，白荻还能不能守住？",
+    "payoff": {
+      "quote": "我就说你舍不得吧！",
+      "why": "白荻从跑空四趟到真看见双喜怎么跑得自己非给不可，随后换回来拿到了球。"
+    },
+    "previous": {
+      "quote": "我才不去。她也不能去接。",
+      "why": "上一回白荻要和双喜都留在队里，这回放掉更快的对手，先替双喜跑。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "ee1d7efbbddf3118139b0a9feee5c3322522076c94a771cb48a75684a5ff388a"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
