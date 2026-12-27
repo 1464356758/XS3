@@ -652,15 +652,23 @@
       "sha256": "3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a",
       "text_path": "book/chapters/CH081_3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a.txt",
       "title": "吃她一脚假动作"
+    },
+    {
+      "han_count": 9931,
+      "number": 82,
+      "publication_status": "unconfirmed",
+      "sha256": "484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a",
+      "text_path": "book/chapters/CH082_484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a.txt",
+      "title": "教练问到我"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T04:46:28.862047+00:00",
+  "generated_at": "2026-12-27T04:57:07.367536+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 750631,
-    "adopted_chapters": 81,
+    "actual_han": 760562,
+    "adopted_chapters": 82,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -668,7 +676,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "91428b7301e66710125caad3d72cf0132162f934c5f4f46fdd33dacfd769b3b3"
+    "state_sha256": "80580b55802b3fb0579dd259f1c0d3c9db45a179ef1715b3ef0d7e432b00e18c"
   },
   "task": {
     "label": "等待作者指令",

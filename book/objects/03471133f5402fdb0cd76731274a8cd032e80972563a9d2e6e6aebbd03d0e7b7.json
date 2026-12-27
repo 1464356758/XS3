@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/9d9f6a31715bec267b067770bab8966a58da45f9b614a7d80cbf435266920fbc.json",
+  "assessment_sha256": "9d9f6a31715bec267b067770bab8966a58da45f9b614a7d80cbf435266920fbc",
+  "attachments": {
+    "memory": "book/objects/fa61701e5c115d0a8d7a6743058df165dfe33d0f703bf9c352ab2d677fc17a01.md",
+    "plan": "book/objects/9ab8a677a9880408a4bdd607a0464a51f0ac451a0b76ff093212c0fba278a31d.md",
+    "review": "book/objects/f428b9dc97ad8800e3734486891f0e9560022d58aaecd3de6bf13cad9902b52d.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T04:57:07.367536+00:00",
+  "han_count": 9931,
+  "hashes": {
+    "memory": "fa61701e5c115d0a8d7a6743058df165dfe33d0f703bf9c352ab2d677fc17a01",
+    "plan": "9ab8a677a9880408a4bdd607a0464a51f0ac451a0b76ff093212c0fba278a31d",
+    "review": "f428b9dc97ad8800e3734486891f0e9560022d58aaecd3de6bf13cad9902b52d",
+    "text": "484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a"
+  },
+  "number": 82,
+  "previous_record_sha256": "3e41ce191d7562e76e6f9fcf3bea10651c8898e83df7d572621ba10b7e94bc02",
+  "request_id": "XS3-long-CH082-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH082_484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a.txt",
+  "text_sha256": "484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a",
+  "title": "教练问到我"
+}

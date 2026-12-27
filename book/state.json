@@ -887,6 +887,17 @@
       "text_sha256": "3479d280ee7fd24e5058de702010e38a3e5553b5a6b22c00ae25d28dbc31d75a",
       "title": "吃她一脚假动作"
     },
+    "82": {
+      "frozen_at": "2026-12-27T04:57:07.367536+00:00",
+      "han_count": 9931,
+      "number": 82,
+      "record_path": "objects/03471133f5402fdb0cd76731274a8cd032e80972563a9d2e6e6aebbd03d0e7b7.json",
+      "record_sha256": "03471133f5402fdb0cd76731274a8cd032e80972563a9d2e6e6aebbd03d0e7b7",
+      "request_id": "XS3-long-CH082-20261227",
+      "text_path": "chapters/CH082_484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a.txt",
+      "text_sha256": "484429e853287e2d1a855ed5a4c2194b8ee8b930087b0caf865d8a0d02f8f16a",
+      "title": "教练问到我"
+    },
     "9": {
       "frozen_at": "2026-12-03T05:07:32.131979+00:00",
       "han_count": 8519,
@@ -904,10 +915,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 81,
+  "revision": 82,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-27T04:46:28.862047+00:00",
+  "updated_at": "2026-12-27T04:57:07.367536+00:00",
   "version": "7.0.1"
 }
