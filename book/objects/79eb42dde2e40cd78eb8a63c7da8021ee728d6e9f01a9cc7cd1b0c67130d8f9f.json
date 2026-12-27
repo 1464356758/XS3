@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/be2a6bc9249f42967a84e53431177e33982d9238b0798d972be3f67006cfb5af.json",
+  "assessment_sha256": "be2a6bc9249f42967a84e53431177e33982d9238b0798d972be3f67006cfb5af",
+  "attachments": {
+    "memory": "book/objects/5c791c8a11ddd6ec9ff1d1c0588c5e4d11a3bee7ea16733c4f25907b392aab37.md",
+    "plan": "book/objects/b5f8cee9d53c73d90fab68601eb8ce08e503fed5f1bce11dbbebe0824d8ea07b.md",
+    "review": "book/objects/73dda8b94c680bfeeca90f0364f0a889b5db331fe8cab5382fc1e1b7dd782017.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-27T06:10:35.590224+00:00",
+  "han_count": 9901,
+  "hashes": {
+    "memory": "5c791c8a11ddd6ec9ff1d1c0588c5e4d11a3bee7ea16733c4f25907b392aab37",
+    "plan": "b5f8cee9d53c73d90fab68601eb8ce08e503fed5f1bce11dbbebe0824d8ea07b",
+    "review": "73dda8b94c680bfeeca90f0364f0a889b5db331fe8cab5382fc1e1b7dd782017",
+    "text": "cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c"
+  },
+  "number": 84,
+  "previous_record_sha256": "0ff325a6c56b7708b36f2a02c6a87526371b8355d494f387f9f2b98277e93103",
+  "request_id": "XS3-long-CH084-20261227",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH084_cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c.txt",
+  "text_sha256": "cbecb6d30b3ebc3cf881b5e8fd13cbb5ed7cf9a8a5b646fc7beefc0cfc46437c",
+  "title": "另一把钥匙"
+}
