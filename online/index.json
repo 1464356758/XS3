@@ -780,15 +780,23 @@
       "sha256": "f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57",
       "text_path": "book/chapters/CH097_f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57.txt",
       "title": "就差哪一次"
+    },
+    {
+      "han_count": 9644,
+      "number": 98,
+      "publication_status": "unconfirmed",
+      "sha256": "55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe",
+      "text_path": "book/chapters/CH098_55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe.txt",
+      "title": "你那天听见我了吗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T08:14:13.840256+00:00",
+  "generated_at": "2026-12-28T15:04:09.188417+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 904068,
-    "adopted_chapters": 97,
+    "actual_han": 913712,
+    "adopted_chapters": 98,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -796,7 +804,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "17553044e23024e04e074a5ecbc2b180bce70c4873aef40909cbc1906b8bdbee"
+    "state_sha256": "95d34b2b436e775a9141fc0bd9bacd0a2f753f0a888ad4f7c15d35bc4438c954"
   },
   "task": {
     "label": "等待作者指令",

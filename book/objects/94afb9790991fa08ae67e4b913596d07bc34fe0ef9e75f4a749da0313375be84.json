@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/58ffca627bdca81bf0f0f0428bf4f4000fd7fef357c467d74ec2dade2d37a80f.json",
+  "assessment_sha256": "58ffca627bdca81bf0f0f0428bf4f4000fd7fef357c467d74ec2dade2d37a80f",
+  "attachments": {
+    "memory": "book/objects/f6ef8c0db179e1f21dd8f33eebcccf0042445656f9bd64c67bee8c1eed9a0a8c.md",
+    "plan": "book/objects/331233ff3764a0db46b6d2d83e0734553fd91162ed8ea483542ca6d6adbd2241.md",
+    "review": "book/objects/a07798b9e8e23754992324d3227e9ace79fadc88f3b34b29205dd5a0cc501d2c.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T15:04:09.188417+00:00",
+  "han_count": 9644,
+  "hashes": {
+    "memory": "f6ef8c0db179e1f21dd8f33eebcccf0042445656f9bd64c67bee8c1eed9a0a8c",
+    "plan": "331233ff3764a0db46b6d2d83e0734553fd91162ed8ea483542ca6d6adbd2241",
+    "review": "a07798b9e8e23754992324d3227e9ace79fadc88f3b34b29205dd5a0cc501d2c",
+    "text": "55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe"
+  },
+  "number": 98,
+  "previous_record_sha256": "5ca18ce40bf7263095537de54e37a9566204c3e39096a092d064a0390fc22fd0",
+  "request_id": "XS3-long-CH098-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH098_55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe.txt",
+  "text_sha256": "55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe",
+  "title": "你那天听见我了吗"
+}
