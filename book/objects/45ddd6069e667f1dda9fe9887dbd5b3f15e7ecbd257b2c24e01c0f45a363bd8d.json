@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/fe72e07520e13cb01e12deb9b5985099cd801a1231aaae5c838e913880aed2c2.json",
+  "assessment_sha256": "fe72e07520e13cb01e12deb9b5985099cd801a1231aaae5c838e913880aed2c2",
+  "attachments": {
+    "memory": "book/objects/64c8d03e33d3897c1a2f8f202df88cfc9f2a3024fa0793b0aa2ef3a505e632ea.md",
+    "plan": "book/objects/e889e77881dc0653434e6aedb056393f22896cdecbc909e704813ae745f22d95.md",
+    "review": "book/objects/b966283e89ea42a741965ae5155b49c92a864d8638fc7f5f992001966514470e.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T07:55:33.839203+00:00",
+  "han_count": 9502,
+  "hashes": {
+    "memory": "64c8d03e33d3897c1a2f8f202df88cfc9f2a3024fa0793b0aa2ef3a505e632ea",
+    "plan": "e889e77881dc0653434e6aedb056393f22896cdecbc909e704813ae745f22d95",
+    "review": "b966283e89ea42a741965ae5155b49c92a864d8638fc7f5f992001966514470e",
+    "text": "0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d"
+  },
+  "number": 95,
+  "previous_record_sha256": "86e24a26aaa790becff8f236267abd6dcc6b28731c9499a415f5894a1d856d0e",
+  "request_id": "XS3-long-CH095-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH095_0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d.txt",
+  "text_sha256": "0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d",
+  "title": "球还在滚"
+}

@@ -756,15 +756,23 @@
       "sha256": "958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc",
       "text_path": "book/chapters/CH094_958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc.txt",
       "title": "再跟一年车"
+    },
+    {
+      "han_count": 9502,
+      "number": 95,
+      "publication_status": "unconfirmed",
+      "sha256": "0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d",
+      "text_path": "book/chapters/CH095_0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d.txt",
+      "title": "球还在滚"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T07:47:08.432890+00:00",
+  "generated_at": "2026-12-28T07:55:33.839203+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 874786,
-    "adopted_chapters": 94,
+    "actual_han": 884288,
+    "adopted_chapters": 95,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -772,7 +780,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "70489dc4a7e51adaa4833a8ae1af4e60d1748432416aa5077c9a6f65c3959e0e"
+    "state_sha256": "6cd6dd108e1825453f9ce2f01663c01a486c05e8759faef9bf6e2cff0990c79c"
   },
   "task": {
     "label": "等待作者指令",

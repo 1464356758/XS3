@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-28T07:55:33.257215+00:00",
+  "chapter": 95,
+  "decision": "ready",
+  "hashes": {
+    "memory": "64c8d03e33d3897c1a2f8f202df88cfc9f2a3024fa0793b0aa2ef3a505e632ea",
+    "plan": "e889e77881dc0653434e6aedb056393f22896cdecbc909e704813ae745f22d95",
+    "review": "b966283e89ea42a741965ae5155b49c92a864d8638fc7f5f992001966514470e",
+    "text": "0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "你来摸摸我。",
+      "why": "等的是母女读信，这时还要分神认梨子。她被替报过平安，得让她先亲口对一个队友说已经找到妈妈。"
+    },
+    "next": "母亲说要等到今天才肯回来，她究竟是哪年认出来的？",
+    "payoff": {
+      "quote": "以后，鱼一上来，你就把碗端过来啦。",
+      "why": "糖封的收信人终于亲自回答，女儿腾出手请她跳那一次舞。"
+    },
+    "previous": {
+      "quote": "她还真想有那么一回。",
+      "why": "小芹想有一日被女儿问自己可不可以去，真当上妈妈，先得听见她当年没写下的想叫她来接。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "4b5ecb40067d0de49656e3dbb229ce4969e3f6de8ecf004478db90088bc7a1c4"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}
