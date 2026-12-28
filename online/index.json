@@ -708,15 +708,23 @@
       "sha256": "aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59",
       "text_path": "book/chapters/CH088_aeed028df52db5f29a0f8b54e171f5c4163d7d6f38ec57fb16afdc9fb8075f59.txt",
       "title": "门房里留两把椅子"
+    },
+    {
+      "han_count": 9714,
+      "number": 89,
+      "publication_status": "unconfirmed",
+      "sha256": "baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b",
+      "text_path": "book/chapters/CH089_baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b.txt",
+      "title": "那天下午我也有球"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-27T23:26:58.344846+00:00",
+  "generated_at": "2026-12-28T00:44:35.125896+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 818840,
-    "adopted_chapters": 88,
+    "actual_han": 828554,
+    "adopted_chapters": 89,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -724,7 +732,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "f6a5a019ab95746e0a7dcfeb80b4ce6a5c1172e9cfdfddc248f2083097c5d5c0"
+    "state_sha256": "999c55436fb80a56c056467b6b8d79beb53a84e9d8b443673f18dc0beab6e094"
   },
   "task": {
     "label": "等待作者指令",

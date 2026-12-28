@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/746b8355edc2a4dddd37f001fd9a85f255ee9f20ab6f45094e61643d97c238d0.json",
+  "assessment_sha256": "746b8355edc2a4dddd37f001fd9a85f255ee9f20ab6f45094e61643d97c238d0",
+  "attachments": {
+    "memory": "book/objects/ec6595864100a37fd28c79b7168ce02ae454ac97bd593d98d0b1d7463ef386e0.md",
+    "plan": "book/objects/3bcbbc5580ff7fab95dcf14071e7e147184e450107dfcdc6cb1634a0e3bd02d5.md",
+    "review": "book/objects/8ad3b2af28a8f645400d900d1761b7c9f07a145c85eaced28bdab5239ffa0d5d.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T00:44:35.125896+00:00",
+  "han_count": 9714,
+  "hashes": {
+    "memory": "ec6595864100a37fd28c79b7168ce02ae454ac97bd593d98d0b1d7463ef386e0",
+    "plan": "3bcbbc5580ff7fab95dcf14071e7e147184e450107dfcdc6cb1634a0e3bd02d5",
+    "review": "8ad3b2af28a8f645400d900d1761b7c9f07a145c85eaced28bdab5239ffa0d5d",
+    "text": "baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b"
+  },
+  "number": 89,
+  "previous_record_sha256": "5ba1e108c10cb391eddf4fd8da005600f357e5e58dfd186596a0ad49f4c39bd5",
+  "request_id": "XS3-long-CH089-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH089_baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b.txt",
+  "text_sha256": "baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b",
+  "title": "那天下午我也有球"
+}
