@@ -764,15 +764,23 @@
       "sha256": "0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d",
       "text_path": "book/chapters/CH095_0474804b3e4db0dae809428f9e11e70d4213e1876d67b6c9df7da63f0ded7e3d.txt",
       "title": "球还在滚"
+    },
+    {
+      "han_count": 9894,
+      "number": 96,
+      "publication_status": "unconfirmed",
+      "sha256": "b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5",
+      "text_path": "book/chapters/CH096_b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5.txt",
+      "title": "你是哪年认出我的"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T07:55:33.839203+00:00",
+  "generated_at": "2026-12-28T08:05:24.348338+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 884288,
-    "adopted_chapters": 95,
+    "actual_han": 894182,
+    "adopted_chapters": 96,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -780,7 +788,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "6cd6dd108e1825453f9ce2f01663c01a486c05e8759faef9bf6e2cff0990c79c"
+    "state_sha256": "6164774d4ee68c28a0d065b36327f7eaf12e9c0000548c398b71d81d5ca5760d"
   },
   "task": {
     "label": "等待作者指令",

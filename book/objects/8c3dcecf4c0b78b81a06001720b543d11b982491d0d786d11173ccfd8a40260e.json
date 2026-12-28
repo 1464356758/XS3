@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/3937bd6c364aee4b723e72160b8091840d9f542a0cc7d7acf846ce439f1f44b9.json",
+  "assessment_sha256": "3937bd6c364aee4b723e72160b8091840d9f542a0cc7d7acf846ce439f1f44b9",
+  "attachments": {
+    "memory": "book/objects/3e8139d5b62563b73cdf41a9f489a48dd3e5911d1ac276453dd919e10027e25a.md",
+    "plan": "book/objects/2f768bb5a8bc0c22db2122988b3229e2270ff24e2cec2ef82171606739d6ccc4.md",
+    "review": "book/objects/011dfa5ce29f6761a3aa307356142128d7020b38334a51a3853f2ff8e0b87386.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T08:05:24.348338+00:00",
+  "han_count": 9894,
+  "hashes": {
+    "memory": "3e8139d5b62563b73cdf41a9f489a48dd3e5911d1ac276453dd919e10027e25a",
+    "plan": "2f768bb5a8bc0c22db2122988b3229e2270ff24e2cec2ef82171606739d6ccc4",
+    "review": "011dfa5ce29f6761a3aa307356142128d7020b38334a51a3853f2ff8e0b87386",
+    "text": "b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5"
+  },
+  "number": 96,
+  "previous_record_sha256": "45ddd6069e667f1dda9fe9887dbd5b3f15e7ecbd257b2c24e01c0f45a363bd8d",
+  "request_id": "XS3-long-CH096-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH096_b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5.txt",
+  "text_sha256": "b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5",
+  "title": "你是哪年认出我的"
+}
