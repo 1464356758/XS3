@@ -1062,6 +1062,17 @@
       "text_path": "chapters/CH096_b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5.txt",
       "text_sha256": "b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5",
       "title": "你是哪年认出我的"
+    },
+    "97": {
+      "frozen_at": "2026-12-28T08:14:13.840256+00:00",
+      "han_count": 9886,
+      "number": 97,
+      "record_path": "objects/5ca18ce40bf7263095537de54e37a9566204c3e39096a092d064a0390fc22fd0.json",
+      "record_sha256": "5ca18ce40bf7263095537de54e37a9566204c3e39096a092d064a0390fc22fd0",
+      "request_id": "XS3-long-CH097-20261228",
+      "text_path": "chapters/CH097_f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57.txt",
+      "text_sha256": "f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57",
+      "title": "就差哪一次"
     }
   },
   "edition": "novel-a7",
@@ -1069,10 +1080,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 96,
+  "revision": 97,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-28T08:05:24.348338+00:00",
+  "updated_at": "2026-12-28T08:14:13.840256+00:00",
   "version": "7.0.1"
 }

@@ -772,15 +772,23 @@
       "sha256": "b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5",
       "text_path": "book/chapters/CH096_b76ea7d1b53363b0916f6aa219b07b82c90bb082a07a05237a9bbc48b7cecef5.txt",
       "title": "你是哪年认出我的"
+    },
+    {
+      "han_count": 9886,
+      "number": 97,
+      "publication_status": "unconfirmed",
+      "sha256": "f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57",
+      "text_path": "book/chapters/CH097_f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57.txt",
+      "title": "就差哪一次"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T08:05:24.348338+00:00",
+  "generated_at": "2026-12-28T08:14:13.840256+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 894182,
-    "adopted_chapters": 96,
+    "actual_han": 904068,
+    "adopted_chapters": 97,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -788,7 +796,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "6164774d4ee68c28a0d065b36327f7eaf12e9c0000548c398b71d81d5ca5760d"
+    "state_sha256": "17553044e23024e04e074a5ecbc2b180bce70c4873aef40909cbc1906b8bdbee"
   },
   "task": {
     "label": "等待作者指令",

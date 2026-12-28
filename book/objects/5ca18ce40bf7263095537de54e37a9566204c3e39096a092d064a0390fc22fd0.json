@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/da9b7105a24ae3e15f6240caad09074b656b85cef25470c1431a727e824b8ffb.json",
+  "assessment_sha256": "da9b7105a24ae3e15f6240caad09074b656b85cef25470c1431a727e824b8ffb",
+  "attachments": {
+    "memory": "book/objects/65784d0289922e073d166f286ab746a728647bf979cb8e288b0bcc3eebd9efbf.md",
+    "plan": "book/objects/301434b54c5facb4036c3424b5fc8be7fbd5de95d7dbe8fd9464885e83c17a98.md",
+    "review": "book/objects/4fdabe19674288e7e6db51fdee4a8cd351f5c32df86cf2fb6046d796c21d378a.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T08:14:13.840256+00:00",
+  "han_count": 9886,
+  "hashes": {
+    "memory": "65784d0289922e073d166f286ab746a728647bf979cb8e288b0bcc3eebd9efbf",
+    "plan": "301434b54c5facb4036c3424b5fc8be7fbd5de95d7dbe8fd9464885e83c17a98",
+    "review": "4fdabe19674288e7e6db51fdee4a8cd351f5c32df86cf2fb6046d796c21d378a",
+    "text": "f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57"
+  },
+  "number": 97,
+  "previous_record_sha256": "8c3dcecf4c0b78b81a06001720b543d11b982491d0d786d11173ccfd8a40260e",
+  "request_id": "XS3-long-CH097-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH097_f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57.txt",
+  "text_sha256": "f65532c7efb98c1f7eda6f6405b22a851ce4731708a2f2f1ad46b475f6278b57",
+  "title": "就差哪一次"
+}
