@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/9f7585ce5e26fab43c83f01d4cd780df2fe408266f21dd14aec7a93be60e91bf.json",
+  "assessment_sha256": "9f7585ce5e26fab43c83f01d4cd780df2fe408266f21dd14aec7a93be60e91bf",
+  "attachments": {
+    "memory": "book/objects/0654545923b20e1b650f774e9809eb7cff4710b958a0088d1fd46c93513a0a02.md",
+    "plan": "book/objects/7ee59fc9869c49c018ce9b649ee185e6ac57586c92b6f89443bc150667effed0.md",
+    "review": "book/objects/0040d4dabe9ad586e7cf8e1479e1e4f337c64e825bd41220f95276f4fdb54384.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T07:47:08.432890+00:00",
+  "han_count": 9612,
+  "hashes": {
+    "memory": "0654545923b20e1b650f774e9809eb7cff4710b958a0088d1fd46c93513a0a02",
+    "plan": "7ee59fc9869c49c018ce9b649ee185e6ac57586c92b6f89443bc150667effed0",
+    "review": "0040d4dabe9ad586e7cf8e1479e1e4f337c64e825bd41220f95276f4fdb54384",
+    "text": "958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc"
+  },
+  "number": 94,
+  "previous_record_sha256": "3d7f155867c1d8a00297d617f2a11b6c90e2ff8082df0fde614ade1f74bdbfb7",
+  "request_id": "XS3-long-CH094-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH094_958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc.txt",
+  "text_sha256": "958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc",
+  "title": "再跟一年车"
+}

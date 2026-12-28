@@ -748,15 +748,23 @@
       "sha256": "b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392",
       "text_path": "book/chapters/CH093_b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392.txt",
       "title": "小芹第二天照常上车"
+    },
+    {
+      "han_count": 9612,
+      "number": 94,
+      "publication_status": "unconfirmed",
+      "sha256": "958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc",
+      "text_path": "book/chapters/CH094_958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc.txt",
+      "title": "再跟一年车"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T07:38:53.046267+00:00",
+  "generated_at": "2026-12-28T07:47:08.432890+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 865174,
-    "adopted_chapters": 93,
+    "actual_han": 874786,
+    "adopted_chapters": 94,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -764,7 +772,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "108e8faaa8d1487d287393aa512be7d7039ab403ed799ce15f2b073b7e221152"
+    "state_sha256": "70489dc4a7e51adaa4833a8ae1af4e60d1748432416aa5077c9a6f65c3959e0e"
   },
   "task": {
     "label": "等待作者指令",

@@ -1029,6 +1029,17 @@
       "text_path": "chapters/CH093_b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392.txt",
       "text_sha256": "b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392",
       "title": "小芹第二天照常上车"
+    },
+    "94": {
+      "frozen_at": "2026-12-28T07:47:08.432890+00:00",
+      "han_count": 9612,
+      "number": 94,
+      "record_path": "objects/86e24a26aaa790becff8f236267abd6dcc6b28731c9499a415f5894a1d856d0e.json",
+      "record_sha256": "86e24a26aaa790becff8f236267abd6dcc6b28731c9499a415f5894a1d856d0e",
+      "request_id": "XS3-long-CH094-20261228",
+      "text_path": "chapters/CH094_958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc.txt",
+      "text_sha256": "958e1a5f2e7b3b99385ebf7996997b40354a3a3d7a96e7cafd925aa9eb2532cc",
+      "title": "再跟一年车"
     }
   },
   "edition": "novel-a7",
@@ -1036,10 +1047,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 93,
+  "revision": 94,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-28T07:38:53.046267+00:00",
+  "updated_at": "2026-12-28T07:47:08.432890+00:00",
   "version": "7.0.1"
 }
