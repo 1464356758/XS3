@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/5d6fdf07197af90db00a125292c30a25c879465173f2a34fc9567e70b36b63d1.json",
+  "assessment_sha256": "5d6fdf07197af90db00a125292c30a25c879465173f2a34fc9567e70b36b63d1",
+  "attachments": {
+    "memory": "book/objects/6edf504b866dcbc4759a893eb16028f3d05dc4cbfd1c872789940ce4f541a26c.md",
+    "plan": "book/objects/de7300cf1ed1053bd489385cfe12414cca134a1d57f34b8311c3d0bf18d5a8d6.md",
+    "review": "book/objects/a762e5c9a92ca1780cde9e78553b20d198269b8f345841e337a815103577b211.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T06:59:32.817955+00:00",
+  "han_count": 9637,
+  "hashes": {
+    "memory": "6edf504b866dcbc4759a893eb16028f3d05dc4cbfd1c872789940ce4f541a26c",
+    "plan": "de7300cf1ed1053bd489385cfe12414cca134a1d57f34b8311c3d0bf18d5a8d6",
+    "review": "a762e5c9a92ca1780cde9e78553b20d198269b8f345841e337a815103577b211",
+    "text": "a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d"
+  },
+  "number": 91,
+  "previous_record_sha256": "ddf53dd72032b349ee61ed9274101022426787a9a4419fc1f3c0959d8591c738",
+  "request_id": "XS3-long-CH091-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH091_a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d.txt",
+  "text_sha256": "a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d",
+  "title": "她知道我朝哪边踢"
+}
