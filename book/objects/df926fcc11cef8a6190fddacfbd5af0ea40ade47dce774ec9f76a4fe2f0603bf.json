@@ -1,0 +1,35 @@
+{
+  "assessed_at": "2026-12-28T01:27:38.732054+00:00",
+  "chapter": 90,
+  "decision": "ready",
+  "hashes": {
+    "memory": "28ca66519ef0732647d5fecb0690eeefb23dd0da2de06b3b8bcb04e876830ac5",
+    "plan": "c040fa7eaf65e816566895a4b738d4a199c56bbdd574591f8b3719163ff2597d",
+    "review": "be9333bf4498df91eb45e6467bcc0a75e2192e919e398660e06fc8357d4375d7",
+    "text": "f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "你连自己要买什么都不记得，我晓得喊你起来干什么？",
+      "why": "等小芹答复时，回宿舍的琐事会拖一步。撤掉来回买鸭蛋，留罗静想不起梳子。前一晚缺了齿，第二天小芹拿新梳子收拾好，白荻一把揉乱。"
+    },
+    "next": "小芹肯教白荻打自己左脚，也教过丁葵怎样跑赢白荻。隔开整块晒场，各有队友等她们出球，还能看见对方先往哪边动吗？",
+    "payoff": {
+      "quote": "妈，姚小芹刚才耍赖。",
+      "why": "练了半晚的邀请刚出口，她先当了一回要告状的孩子。听她告状的就是被告，还肯把自己的慢脚指给她打。"
+    },
+    "previous": {
+      "quote": "等你们讲完了，我也想有个球，轮到我给你们讲。",
+      "why": "白荻留下守完夏赛，果真抢着讲了一晚。轮到小芹点名想听她赢妈妈，女儿手里只有两张合影，只得趁两人都在自己讨一个来踢。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "0be6800891ac127cb5233a56c28cb02e8b96fa33384c8022e8ed05937b212fa7",
+    "306a2835fac1badc7250a074fd537d8e31a3c20ecf601df02ee610e656a25da2"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

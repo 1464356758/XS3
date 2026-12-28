@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/df926fcc11cef8a6190fddacfbd5af0ea40ade47dce774ec9f76a4fe2f0603bf.json",
+  "assessment_sha256": "df926fcc11cef8a6190fddacfbd5af0ea40ade47dce774ec9f76a4fe2f0603bf",
+  "attachments": {
+    "memory": "book/objects/28ca66519ef0732647d5fecb0690eeefb23dd0da2de06b3b8bcb04e876830ac5.md",
+    "plan": "book/objects/c040fa7eaf65e816566895a4b738d4a199c56bbdd574591f8b3719163ff2597d.md",
+    "review": "book/objects/be9333bf4498df91eb45e6467bcc0a75e2192e919e398660e06fc8357d4375d7.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T01:27:39.187532+00:00",
+  "han_count": 9632,
+  "hashes": {
+    "memory": "28ca66519ef0732647d5fecb0690eeefb23dd0da2de06b3b8bcb04e876830ac5",
+    "plan": "c040fa7eaf65e816566895a4b738d4a199c56bbdd574591f8b3719163ff2597d",
+    "review": "be9333bf4498df91eb45e6467bcc0a75e2192e919e398660e06fc8357d4375d7",
+    "text": "f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b"
+  },
+  "number": 90,
+  "previous_record_sha256": "5c3cddf3c07e975d784fdbd7f2b5c313bff7dd5f21ecb6f467deb88734b2ba4f",
+  "request_id": "XS3-long-CH090-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH090_f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b.txt",
+  "text_sha256": "f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b",
+  "title": "四十八岁还想踢吗"
+}

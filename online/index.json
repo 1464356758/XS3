@@ -716,15 +716,23 @@
       "sha256": "baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b",
       "text_path": "book/chapters/CH089_baf8f62c332bf5c7a6e7c3bdb451c39143b588c34c4a78e9ff0eba50d15a603b.txt",
       "title": "那天下午我也有球"
+    },
+    {
+      "han_count": 9632,
+      "number": 90,
+      "publication_status": "unconfirmed",
+      "sha256": "f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b",
+      "text_path": "book/chapters/CH090_f008825500cd2cde1b081e71a1f83c0dae686babdda623e301a911598a1a536b.txt",
+      "title": "四十八岁还想踢吗"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T00:44:35.125896+00:00",
+  "generated_at": "2026-12-28T01:27:39.187532+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 828554,
-    "adopted_chapters": 89,
+    "actual_han": 838186,
+    "adopted_chapters": 90,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -732,7 +740,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "999c55436fb80a56c056467b6b8d79beb53a84e9d8b443673f18dc0beab6e094"
+    "state_sha256": "a8c054ef3865566a63f2ef8662603bc30d55bcc4afe8ced41daed2b0d836454c"
   },
   "task": {
     "label": "等待作者指令",
