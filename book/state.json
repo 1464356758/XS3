@@ -1084,6 +1084,17 @@
       "text_path": "chapters/CH098_55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe.txt",
       "text_sha256": "55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe",
       "title": "你那天听见我了吗"
+    },
+    "99": {
+      "frozen_at": "2026-12-28T15:36:53.276160+00:00",
+      "han_count": 9864,
+      "number": 99,
+      "record_path": "objects/837641c68d200d56c3fcc4a419fc4e57e25867a6b625da16c4be063ae7ed4746.json",
+      "record_sha256": "837641c68d200d56c3fcc4a419fc4e57e25867a6b625da16c4be063ae7ed4746",
+      "request_id": "XS3-long-CH099-20261228",
+      "text_path": "chapters/CH099_89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5.txt",
+      "text_sha256": "89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5",
+      "title": "这一组我跟她"
     }
   },
   "edition": "novel-a7",
@@ -1091,10 +1102,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 98,
+  "revision": 99,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-28T15:04:09.188417+00:00",
+  "updated_at": "2026-12-28T15:36:53.276160+00:00",
   "version": "7.0.1"
 }

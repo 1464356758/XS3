@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/d449bb058053fd6abd3a5eb4e51858f83524d2da9aec04103dd2f54dfd0b436b.json",
+  "assessment_sha256": "d449bb058053fd6abd3a5eb4e51858f83524d2da9aec04103dd2f54dfd0b436b",
+  "attachments": {
+    "memory": "book/objects/d10232d4f3a6f20fbc2a2ed3d81dd611c058e4094347ba81025fd327a9255c00.md",
+    "plan": "book/objects/85c39a86dfcfe1654f017ed331c1dfbb6b0a6a03a9d022d931223ea1a66fc10e.md",
+    "review": "book/objects/04feb49420624d639b16b3e9209d21466c0e24f182c584f00e46d118677107e1.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T15:36:53.276160+00:00",
+  "han_count": 9864,
+  "hashes": {
+    "memory": "d10232d4f3a6f20fbc2a2ed3d81dd611c058e4094347ba81025fd327a9255c00",
+    "plan": "85c39a86dfcfe1654f017ed331c1dfbb6b0a6a03a9d022d931223ea1a66fc10e",
+    "review": "04feb49420624d639b16b3e9209d21466c0e24f182c584f00e46d118677107e1",
+    "text": "89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5"
+  },
+  "number": 99,
+  "previous_record_sha256": "94afb9790991fa08ae67e4b913596d07bc34fe0ef9e75f4a749da0313375be84",
+  "request_id": "XS3-long-CH099-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH099_89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5.txt",
+  "text_sha256": "89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5",
+  "title": "这一组我跟她"
+}

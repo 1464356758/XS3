@@ -788,15 +788,23 @@
       "sha256": "55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe",
       "text_path": "book/chapters/CH098_55d5b76b2f86d056d1fcdcc115ce03915bbb93a68bef985fec1c3b371ebb9bfe.txt",
       "title": "你那天听见我了吗"
+    },
+    {
+      "han_count": 9864,
+      "number": 99,
+      "publication_status": "unconfirmed",
+      "sha256": "89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5",
+      "text_path": "book/chapters/CH099_89365cb133a91adae6e9610c15fb2b73ee94ea7e49e5fbc7d7cecfa47f4f94f5.txt",
+      "title": "这一组我跟她"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T15:04:09.188417+00:00",
+  "generated_at": "2026-12-28T15:36:53.276160+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 913712,
-    "adopted_chapters": 98,
+    "actual_han": 923576,
+    "adopted_chapters": 99,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -804,7 +812,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "95d34b2b436e775a9141fc0bd9bacd0a2f753f0a888ad4f7c15d35bc4438c954"
+    "state_sha256": "8a4eb531c336a77e766b1037cfa05008413b34aaf2d25a9d5a198f20a569aefd"
   },
   "task": {
     "label": "等待作者指令",
