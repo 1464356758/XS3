@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/e4ffd4dd02e5efc66b815072d9493678616ed7f3ca83b8c1699437ffeecc0f7f.json",
+  "assessment_sha256": "e4ffd4dd02e5efc66b815072d9493678616ed7f3ca83b8c1699437ffeecc0f7f",
+  "attachments": {
+    "memory": "book/objects/4d9694b67572c40796c8028d43314f5deb10fd27b0ca0e7147d75f74eae1363b.md",
+    "plan": "book/objects/2c8c193872cd716faa7b58d1740b3c72ae055494f1481260a6ad5273690d91a8.md",
+    "review": "book/objects/bc0884d8bf6251db937a2c319f61b30a4cabf72067a604a05c070c3de0984875.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T07:38:53.046267+00:00",
+  "han_count": 8537,
+  "hashes": {
+    "memory": "4d9694b67572c40796c8028d43314f5deb10fd27b0ca0e7147d75f74eae1363b",
+    "plan": "2c8c193872cd716faa7b58d1740b3c72ae055494f1481260a6ad5273690d91a8",
+    "review": "bc0884d8bf6251db937a2c319f61b30a4cabf72067a604a05c070c3de0984875",
+    "text": "b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392"
+  },
+  "number": 93,
+  "previous_record_sha256": "e9e802e4c1f8b2c25e329a619a02b3ef7adaf37973aae2fc8f8e05d05f27ec58",
+  "request_id": "XS3-long-CH093-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH093_b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392.txt",
+  "text_sha256": "b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392",
+  "title": "小芹第二天照常上车"
+}

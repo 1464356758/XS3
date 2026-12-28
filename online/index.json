@@ -740,15 +740,23 @@
       "sha256": "e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a",
       "text_path": "book/chapters/CH092_e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a.txt",
       "title": "门前多了一个人"
+    },
+    {
+      "han_count": 8537,
+      "number": 93,
+      "publication_status": "unconfirmed",
+      "sha256": "b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392",
+      "text_path": "book/chapters/CH093_b809b220b8a2593309b6325ac2758e221d2c0825bb2efc39026919d5e1fe1392.txt",
+      "title": "小芹第二天照常上车"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T07:28:57.256320+00:00",
+  "generated_at": "2026-12-28T07:38:53.046267+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 856637,
-    "adopted_chapters": 92,
+    "actual_han": 865174,
+    "adopted_chapters": 93,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -756,7 +764,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "f6baae809b41972c1b07fb2a42062b3184eb4b902ab9b8341de7832c42955e55"
+    "state_sha256": "108e8faaa8d1487d287393aa512be7d7039ab403ed799ce15f2b073b7e221152"
   },
   "task": {
     "label": "等待作者指令",
