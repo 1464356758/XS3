@@ -1,0 +1,34 @@
+{
+  "assessed_at": "2026-12-28T23:25:17.356518+00:00",
+  "chapter": 100,
+  "decision": "ready",
+  "hashes": {
+    "memory": "a529fe5408fef33e13dd5254ceed4a516121330cbfa487136291cc31c95d817e",
+    "plan": "92f325a608a9cad4037320757f9717d8f87fbd9f9175e2799bd25e42e2e51abe",
+    "review": "e79d4f30d8f7522fee3a2f13504015f94b57f2073cc6d190af3ec5ad991aaf37",
+    "text": "cf12094161c3c5e4881291ec21b6e56622cbb48551f2c25b5c4e74f383d86ade"
+  },
+  "note": "编辑判断不等于平台签约或独立读者评价",
+  "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
+  "reading": {
+    "friction": {
+      "quote": "这个桃字底下那一行，我妈说找人给描一遍，我不敢。",
+      "why": "等了近一本书想看袖子后头的人，先给看相片背面，最容易在这里着急。只留下两行字，母女得一起挪到窗前才读得出想给她们留的话，拿到正面便动手抽开小相片。"
+    },
+    "next": "完结。小时候站在一级台阶上，还要妈妈站近一点。如今白荻敢跑远，背后有人嫌她跑得还不够远。",
+    "payoff": {
+      "quote": "这回，姚小芹抓住了。",
+      "why": "女儿在同一处把右手伸回来。母亲终于抓到她，接下去还肯先松手，等她自己绕过来。两个人真能在这个门前玩到尽兴了。"
+    },
+    "previous": {
+      "quote": "我那一路光顾着看你了。",
+      "why": "先前只顾看妈妈，白荻讲不出车外小狗的颜色。这一次说到曲苗起跑，才知道当年对手连她多看小芹一眼的工夫也要用上。她终于肯自己去跑这一路。"
+    },
+    "verdict": "ready"
+  },
+  "returned_drafts": [
+    "19341d924500cb5ceb4b4e129752ed29bcd9290d8a07d8c7114610da31d71e75"
+  ],
+  "reviewer": "same-context-model",
+  "schema": "novel-v6-assessment"
+}

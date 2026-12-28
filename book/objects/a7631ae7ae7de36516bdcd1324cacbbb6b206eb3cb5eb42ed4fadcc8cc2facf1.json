@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/232e47e9a50ade1d2b82c68acae6d49c15614ffbb5205a56b717c369ccc9b9f4.json",
+  "assessment_sha256": "232e47e9a50ade1d2b82c68acae6d49c15614ffbb5205a56b717c369ccc9b9f4",
+  "attachments": {
+    "memory": "book/objects/a529fe5408fef33e13dd5254ceed4a516121330cbfa487136291cc31c95d817e.md",
+    "plan": "book/objects/92f325a608a9cad4037320757f9717d8f87fbd9f9175e2799bd25e42e2e51abe.md",
+    "review": "book/objects/e79d4f30d8f7522fee3a2f13504015f94b57f2073cc6d190af3ec5ad991aaf37.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T23:25:17.964166+00:00",
+  "han_count": 9835,
+  "hashes": {
+    "memory": "a529fe5408fef33e13dd5254ceed4a516121330cbfa487136291cc31c95d817e",
+    "plan": "92f325a608a9cad4037320757f9717d8f87fbd9f9175e2799bd25e42e2e51abe",
+    "review": "e79d4f30d8f7522fee3a2f13504015f94b57f2073cc6d190af3ec5ad991aaf37",
+    "text": "cf12094161c3c5e4881291ec21b6e56622cbb48551f2c25b5c4e74f383d86ade"
+  },
+  "number": 100,
+  "previous_record_sha256": "837641c68d200d56c3fcc4a419fc4e57e25867a6b625da16c4be063ae7ed4746",
+  "request_id": "XS3-long-CH100-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH100_cf12094161c3c5e4881291ec21b6e56622cbb48551f2c25b5c4e74f383d86ade.txt",
+  "text_sha256": "cf12094161c3c5e4881291ec21b6e56622cbb48551f2c25b5c4e74f383d86ade",
+  "title": "你那一球我看见了"
+}
