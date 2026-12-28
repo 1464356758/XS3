@@ -1,0 +1,25 @@
+{
+  "assessment_path": "book/objects/d45534d8646dd96f77f4b25b54c053044b01ed2b40909ade4cfaeefe2f558bd1.json",
+  "assessment_sha256": "d45534d8646dd96f77f4b25b54c053044b01ed2b40909ade4cfaeefe2f558bd1",
+  "attachments": {
+    "memory": "book/objects/3403def70b441d85b6b8a57297b1f61753ac02cdeb5b6b0ab699764a84a8f263.md",
+    "plan": "book/objects/2ccba74c96f25927af87963ab33ab1548186866aaccd4e0c85ab77208f460c37.md",
+    "review": "book/objects/8725c9b77c71653bbcd1f0e1f6336cc6bb2a0436514166a8d3a002ea45c62c1e.md"
+  },
+  "book_id": "8cccda21-3836-4487-9fe7-4fbcb480e27f",
+  "frozen_at": "2026-12-28T07:28:57.256320+00:00",
+  "han_count": 8814,
+  "hashes": {
+    "memory": "3403def70b441d85b6b8a57297b1f61753ac02cdeb5b6b0ab699764a84a8f263",
+    "plan": "2ccba74c96f25927af87963ab33ab1548186866aaccd4e0c85ab77208f460c37",
+    "review": "8725c9b77c71653bbcd1f0e1f6336cc6bb2a0436514166a8d3a002ea45c62c1e",
+    "text": "e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a"
+  },
+  "number": 92,
+  "previous_record_sha256": "d09d15f6dc865e1060ce538007d21bd2702cfea1e46ac839183642fcc9ef126a",
+  "request_id": "XS3-long-CH092-20261228",
+  "schema": "novel-v6-chapter",
+  "text_path": "book/chapters/CH092_e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a.txt",
+  "text_sha256": "e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a",
+  "title": "门前多了一个人"
+}

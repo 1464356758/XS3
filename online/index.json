@@ -732,15 +732,23 @@
       "sha256": "a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d",
       "text_path": "book/chapters/CH091_a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d.txt",
       "title": "她知道我朝哪边踢"
+    },
+    {
+      "han_count": 8814,
+      "number": 92,
+      "publication_status": "unconfirmed",
+      "sha256": "e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a",
+      "text_path": "book/chapters/CH092_e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a.txt",
+      "title": "门前多了一个人"
     }
   ],
   "edition": "novel-a7",
   "engine": "novel-v6",
-  "generated_at": "2026-12-28T06:59:32.817955+00:00",
+  "generated_at": "2026-12-28T07:28:57.256320+00:00",
   "initialized": true,
   "progress": {
-    "actual_han": 847823,
-    "adopted_chapters": 91,
+    "actual_han": 856637,
+    "adopted_chapters": 92,
     "target_chapters": 100,
     "target_han": 900000
   },
@@ -748,7 +756,7 @@
   "source": {
     "branch": "main",
     "repository_url": "https://github.com/1464356758/XS3",
-    "state_sha256": "4c8073ee53c012fa9c0a1d124211c38d2f86e6dcc6e18b5bb8c39f94c3bd09cc"
+    "state_sha256": "f6baae809b41972c1b07fb2a42062b3184eb4b902ab9b8341de7832c42955e55"
   },
   "task": {
     "label": "等待作者指令",

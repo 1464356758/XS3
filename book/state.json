@@ -1007,6 +1007,17 @@
       "text_path": "chapters/CH091_a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d.txt",
       "text_sha256": "a6c7b974ea0503b7e9cc8968c031bdea8751c0223f8ded5ff72b7018685ed30d",
       "title": "她知道我朝哪边踢"
+    },
+    "92": {
+      "frozen_at": "2026-12-28T07:28:57.256320+00:00",
+      "han_count": 8814,
+      "number": 92,
+      "record_path": "objects/e9e802e4c1f8b2c25e329a619a02b3ef7adaf37973aae2fc8f8e05d05f27ec58.json",
+      "record_sha256": "e9e802e4c1f8b2c25e329a619a02b3ef7adaf37973aae2fc8f8e05d05f27ec58",
+      "request_id": "XS3-long-CH092-20261228",
+      "text_path": "chapters/CH092_e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a.txt",
+      "text_sha256": "e151d58e09548541c6068c5f74024a6ac4278bd2a7a5e2d6752cfc0440ee770a",
+      "title": "门前多了一个人"
     }
   },
   "edition": "novel-a7",
@@ -1014,10 +1025,10 @@
   "opening_path": "book/objects/b49b7f048884894a53fee26c5298fcf6c0b28297b9bf510051f83528af340812.json",
   "platform": "七猫中文网",
   "repository_url": "https://github.com/1464356758/XS3",
-  "revision": 91,
+  "revision": 92,
   "schema": "novel-v6",
   "target_chapters": 100,
   "title": "我妈十八岁，非要跟我争首发",
-  "updated_at": "2026-12-28T06:59:32.817955+00:00",
+  "updated_at": "2026-12-28T07:28:57.256320+00:00",
   "version": "7.0.1"
 }
